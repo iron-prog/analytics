@@ -47,224 +47,784 @@
  ],
  "rows": [
   {
-   "contributor": "viniciusjssouza",
-   "prs_opened": 37,
-   "reviews_given": 313,
-   "merges_done": 20,
+   "contributor": "devxsubh",
+   "prs_opened": 7,
+   "reviews_given": 6,
+   "merges_done": 0,
+   "issues_opened": 5,
+   "labels_applied": 0,
+   "repos_touched": 2,
+   "last_active": "2026-12-02 06:35:23+00:00"
+  },
+  {
+   "contributor": "jsync-swirlds",
+   "prs_opened": 181,
+   "reviews_given": 5843,
+   "merges_done": 239,
+   "issues_opened": 294,
+   "labels_applied": 177,
+   "repos_touched": 14,
+   "last_active": "2026-12-02 02:14:11+00:00"
+  },
+  {
+   "contributor": "kutluhaneth46",
+   "prs_opened": 9,
+   "reviews_given": 8,
+   "merges_done": 0,
+   "issues_opened": 0,
+   "labels_applied": 0,
+   "repos_touched": 2,
+   "last_active": "2026-12-02 00:01:09+00:00"
+  },
+  {
+   "contributor": "aceppaluni",
+   "prs_opened": 129,
+   "reviews_given": 765,
+   "merges_done": 165,
+   "issues_opened": 156,
+   "labels_applied": 222,
+   "repos_touched": 13,
+   "last_active": "2026-12-01 23:06:08+00:00"
+  },
+  {
+   "contributor": "AlfredoG87",
+   "prs_opened": 610,
+   "reviews_given": 3510,
+   "merges_done": 977,
+   "issues_opened": 642,
+   "labels_applied": 935,
+   "repos_touched": 11,
+   "last_active": "2026-12-01 22:54:59+00:00"
+  },
+  {
+   "contributor": "aderevets",
+   "prs_opened": 151,
+   "reviews_given": 237,
+   "merges_done": 79,
+   "issues_opened": 46,
+   "labels_applied": 18,
+   "repos_touched": 3,
+   "last_active": "2026-12-01 22:27:26+00:00"
+  },
+  {
+   "contributor": "manishdait",
+   "prs_opened": 152,
+   "reviews_given": 1449,
+   "merges_done": 295,
+   "issues_opened": 174,
+   "labels_applied": 312,
+   "repos_touched": 11,
+   "last_active": "2026-12-01 22:21:00+00:00"
+  },
+  {
+   "contributor": "steven-sheehy",
+   "prs_opened": 1542,
+   "reviews_given": 11991,
+   "merges_done": 5441,
+   "issues_opened": 1374,
+   "labels_applied": 4719,
+   "repos_touched": 17,
+   "last_active": "2026-12-01 22:15:39+00:00"
+  },
+  {
+   "contributor": "akdev",
+   "prs_opened": 43,
+   "reviews_given": 232,
+   "merges_done": 17,
    "issues_opened": 24,
-   "labels_applied": 21,
+   "labels_applied": 15,
+   "repos_touched": 3,
+   "last_active": "2026-12-01 21:42:34+00:00"
+  },
+  {
+   "contributor": "rbarker-dev",
+   "prs_opened": 634,
+   "reviews_given": 2169,
+   "merges_done": 862,
+   "issues_opened": 646,
+   "labels_applied": 769,
+   "repos_touched": 38,
+   "last_active": "2026-12-01 21:38:53+00:00"
+  },
+  {
+   "contributor": "bilyana-gospodinova",
+   "prs_opened": 256,
+   "reviews_given": 1918,
+   "merges_done": 28,
+   "issues_opened": 137,
+   "labels_applied": 290,
    "repos_touched": 4,
-   "last_active": "2026-11-26 18:45:25+00:00"
+   "last_active": "2026-12-01 21:33:08+00:00"
+  },
+  {
+   "contributor": "xin-hedera",
+   "prs_opened": 1086,
+   "reviews_given": 8290,
+   "merges_done": 2543,
+   "issues_opened": 661,
+   "labels_applied": 1382,
+   "repos_touched": 11,
+   "last_active": "2026-12-01 21:31:19+00:00"
+  },
+  {
+   "contributor": "alex-kuzmin-hg",
+   "prs_opened": 105,
+   "reviews_given": 262,
+   "merges_done": 78,
+   "issues_opened": 348,
+   "labels_applied": 123,
+   "repos_touched": 4,
+   "last_active": "2026-12-01 21:27:58+00:00"
+  },
+  {
+   "contributor": "brunodam",
+   "prs_opened": 6,
+   "reviews_given": 41,
+   "merges_done": 4,
+   "issues_opened": 8,
+   "labels_applied": 1,
+   "repos_touched": 11,
+   "last_active": "2026-12-01 21:20:16+00:00"
+  },
+  {
+   "contributor": "rockysingh",
+   "prs_opened": 134,
+   "reviews_given": 508,
+   "merges_done": 69,
+   "issues_opened": 152,
+   "labels_applied": 193,
+   "repos_touched": 5,
+   "last_active": "2026-12-01 20:58:17+00:00"
+  },
+  {
+   "contributor": "nathanklick",
+   "prs_opened": 371,
+   "reviews_given": 1440,
+   "merges_done": 593,
+   "issues_opened": 305,
+   "labels_applied": 629,
+   "repos_touched": 24,
+   "last_active": "2026-12-01 20:34:59+00:00"
+  },
+  {
+   "contributor": "tinker-michaelj",
+   "prs_opened": 1573,
+   "reviews_given": 5272,
+   "merges_done": 1490,
+   "issues_opened": 1321,
+   "labels_applied": 1131,
+   "repos_touched": 10,
+   "last_active": "2026-12-01 20:30:38+00:00"
+  },
+  {
+   "contributor": "ashumahajan",
+   "prs_opened": 74,
+   "reviews_given": 260,
+   "merges_done": 29,
+   "issues_opened": 29,
+   "labels_applied": 38,
+   "repos_touched": 4,
+   "last_active": "2026-12-01 20:25:10+00:00"
+  },
+  {
+   "contributor": "IvanKavaldzhiev",
+   "prs_opened": 300,
+   "reviews_given": 3169,
+   "merges_done": 78,
+   "issues_opened": 345,
+   "labels_applied": 800,
+   "repos_touched": 5,
+   "last_active": "2026-12-01 19:47:02+00:00"
+  },
+  {
+   "contributor": "anthony-swirldslabs",
+   "prs_opened": 239,
+   "reviews_given": 1807,
+   "merges_done": 217,
+   "issues_opened": 289,
+   "labels_applied": 35,
+   "repos_touched": 5,
+   "last_active": "2026-12-01 18:58:24+00:00"
+  },
+  {
+   "contributor": "poulok",
+   "prs_opened": 345,
+   "reviews_given": 2601,
+   "merges_done": 396,
+   "issues_opened": 698,
+   "labels_applied": 1103,
+   "repos_touched": 6,
+   "last_active": "2026-12-01 18:54:13+00:00"
+  },
+  {
+   "contributor": "petreze",
+   "prs_opened": 382,
+   "reviews_given": 1241,
+   "merges_done": 301,
+   "issues_opened": 156,
+   "labels_applied": 189,
+   "repos_touched": 10,
+   "last_active": "2026-12-01 18:28:58+00:00"
+  },
+  {
+   "contributor": "Neeharika-Sompalli",
+   "prs_opened": 859,
+   "reviews_given": 6399,
+   "merges_done": 772,
+   "issues_opened": 623,
+   "labels_applied": 536,
+   "repos_touched": 6,
+   "last_active": "2026-12-01 18:27:02+00:00"
+  },
+  {
+   "contributor": "ibankov",
+   "prs_opened": 238,
+   "reviews_given": 837,
+   "merges_done": 187,
+   "issues_opened": 93,
+   "labels_applied": 53,
+   "repos_touched": 5,
+   "last_active": "2026-12-01 18:06:52+00:00"
+  },
+  {
+   "contributor": "thenswan",
+   "prs_opened": 250,
+   "reviews_given": 1643,
+   "merges_done": 225,
+   "issues_opened": 195,
+   "labels_applied": 217,
+   "repos_touched": 8,
+   "last_active": "2026-12-01 17:53:43+00:00"
+  },
+  {
+   "contributor": "Jeffrey-morgan34",
+   "prs_opened": 33,
+   "reviews_given": 74,
+   "merges_done": 8,
+   "issues_opened": 126,
+   "labels_applied": 65,
+   "repos_touched": 4,
+   "last_active": "2026-12-01 17:22:04+00:00"
+  },
+  {
+   "contributor": "svienot",
+   "prs_opened": 553,
+   "reviews_given": 1177,
+   "merges_done": 1180,
+   "issues_opened": 187,
+   "labels_applied": 222,
+   "repos_touched": 6,
+   "last_active": "2026-12-01 17:18:22+00:00"
+  },
+  {
+   "contributor": "ericleponner",
+   "prs_opened": 384,
+   "reviews_given": 751,
+   "merges_done": 576,
+   "issues_opened": 118,
+   "labels_applied": 134,
+   "repos_touched": 5,
+   "last_active": "2026-12-01 17:17:37+00:00"
   },
   {
    "contributor": "deshmukhpranali",
-   "prs_opened": 224,
-   "reviews_given": 127,
+   "prs_opened": 227,
+   "reviews_given": 135,
    "merges_done": 155,
    "issues_opened": 134,
    "labels_applied": 198,
    "repos_touched": 6,
-   "last_active": "2026-11-26 18:44:37+00:00"
+   "last_active": "2026-12-01 16:38:15+00:00"
   },
   {
-   "contributor": "petreze",
-   "prs_opened": 379,
-   "reviews_given": 1222,
-   "merges_done": 300,
-   "issues_opened": 156,
-   "labels_applied": 189,
-   "repos_touched": 10,
-   "last_active": "2026-11-26 18:01:14+00:00"
-  },
-  {
-   "contributor": "svienot",
-   "prs_opened": 550,
-   "reviews_given": 1171,
-   "merges_done": 1173,
-   "issues_opened": 187,
-   "labels_applied": 222,
+   "contributor": "derektriley",
+   "prs_opened": 299,
+   "reviews_given": 1000,
+   "merges_done": 207,
+   "issues_opened": 437,
+   "labels_applied": 124,
    "repos_touched": 6,
-   "last_active": "2026-11-26 17:48:36+00:00"
+   "last_active": "2026-12-01 16:35:36+00:00"
+  },
+  {
+   "contributor": "mhess-swl",
+   "prs_opened": 352,
+   "reviews_given": 3220,
+   "merges_done": 356,
+   "issues_opened": 355,
+   "labels_applied": 266,
+   "repos_touched": 5,
+   "last_active": "2026-12-01 16:30:26+00:00"
+  },
+  {
+   "contributor": "timfn-hg",
+   "prs_opened": 88,
+   "reviews_given": 788,
+   "merges_done": 63,
+   "issues_opened": 60,
+   "labels_applied": 3,
+   "repos_touched": 4,
+   "last_active": "2026-12-01 15:46:57+00:00"
+  },
+  {
+   "contributor": "popowycz",
+   "prs_opened": 6,
+   "reviews_given": 27,
+   "merges_done": 0,
+   "issues_opened": 4,
+   "labels_applied": 3,
+   "repos_touched": 9,
+   "last_active": "2026-12-01 15:35:16+00:00"
+  },
+  {
+   "contributor": "Ivo-Yankov",
+   "prs_opened": 453,
+   "reviews_given": 543,
+   "merges_done": 138,
+   "issues_opened": 222,
+   "labels_applied": 401,
+   "repos_touched": 13,
+   "last_active": "2026-12-01 15:10:17+00:00"
+  },
+  {
+   "contributor": "ivannov",
+   "prs_opened": 85,
+   "reviews_given": 312,
+   "merges_done": 44,
+   "issues_opened": 73,
+   "labels_applied": 193,
+   "repos_touched": 2,
+   "last_active": "2026-12-01 15:08:00+00:00"
+  },
+  {
+   "contributor": "jan-milenkov",
+   "prs_opened": 245,
+   "reviews_given": 1579,
+   "merges_done": 475,
+   "issues_opened": 148,
+   "labels_applied": 304,
+   "repos_touched": 9,
+   "last_active": "2026-12-01 14:48:51+00:00"
+  },
+  {
+   "contributor": "martingeorgiev1",
+   "prs_opened": 60,
+   "reviews_given": 192,
+   "merges_done": 0,
+   "issues_opened": 22,
+   "labels_applied": 28,
+   "repos_touched": 2,
+   "last_active": "2026-12-01 14:42:40+00:00"
+  },
+  {
+   "contributor": "ValentinVPK",
+   "prs_opened": 45,
+   "reviews_given": 237,
+   "merges_done": 59,
+   "issues_opened": 48,
+   "labels_applied": 47,
+   "repos_touched": 4,
+   "last_active": "2026-12-01 14:27:37+00:00"
   },
   {
    "contributor": "gkozyryatskyy",
-   "prs_opened": 76,
-   "reviews_given": 499,
-   "merges_done": 37,
+   "prs_opened": 77,
+   "reviews_given": 502,
+   "merges_done": 38,
    "issues_opened": 75,
-   "labels_applied": 85,
+   "labels_applied": 89,
    "repos_touched": 7,
-   "last_active": "2026-11-26 17:33:33+00:00"
+   "last_active": "2026-12-01 14:27:01+00:00"
   },
   {
-   "contributor": "ericleponner",
-   "prs_opened": 378,
-   "reviews_given": 746,
-   "merges_done": 574,
-   "issues_opened": 118,
-   "labels_applied": 134,
-   "repos_touched": 5,
-   "last_active": "2026-11-26 17:29:20+00:00"
+   "contributor": "Dosik13",
+   "prs_opened": 171,
+   "reviews_given": 380,
+   "merges_done": 184,
+   "issues_opened": 87,
+   "labels_applied": 68,
+   "repos_touched": 8,
+   "last_active": "2026-12-01 14:07:45+00:00"
+  },
+  {
+   "contributor": "stoyanov-st",
+   "prs_opened": 187,
+   "reviews_given": 823,
+   "merges_done": 138,
+   "issues_opened": 177,
+   "labels_applied": 112,
+   "repos_touched": 8,
+   "last_active": "2026-12-01 14:02:56+00:00"
+  },
+  {
+   "contributor": "Adityarya11",
+   "prs_opened": 58,
+   "reviews_given": 66,
+   "merges_done": 1,
+   "issues_opened": 8,
+   "labels_applied": 15,
+   "repos_touched": 3,
+   "last_active": "2026-12-01 13:59:59+00:00"
+  },
+  {
+   "contributor": "Fantomasa",
+   "prs_opened": 205,
+   "reviews_given": 708,
+   "merges_done": 427,
+   "issues_opened": 109,
+   "labels_applied": 174,
+   "repos_touched": 15,
+   "last_active": "2026-12-01 13:54:30+00:00"
+  },
+  {
+   "contributor": "ata-nas",
+   "prs_opened": 115,
+   "reviews_given": 2305,
+   "merges_done": 108,
+   "issues_opened": 234,
+   "labels_applied": 591,
+   "repos_touched": 1,
+   "last_active": "2026-12-01 13:18:28+00:00"
+  },
+  {
+   "contributor": "timo0",
+   "prs_opened": 175,
+   "reviews_given": 787,
+   "merges_done": 137,
+   "issues_opened": 101,
+   "labels_applied": 21,
+   "repos_touched": 7,
+   "last_active": "2026-12-01 13:16:06+00:00"
   },
   {
    "contributor": "netopyr",
-   "prs_opened": 672,
-   "reviews_given": 1971,
-   "merges_done": 620,
-   "issues_opened": 875,
+   "prs_opened": 678,
+   "reviews_given": 1973,
+   "merges_done": 623,
+   "issues_opened": 876,
    "labels_applied": 634,
    "repos_touched": 3,
-   "last_active": "2026-11-26 17:18:32+00:00"
+   "last_active": "2026-12-01 13:15:03+00:00"
+  },
+  {
+   "contributor": "tgntr",
+   "prs_opened": 39,
+   "reviews_given": 117,
+   "merges_done": 23,
+   "issues_opened": 23,
+   "labels_applied": 41,
+   "repos_touched": 2,
+   "last_active": "2026-12-01 13:10:16+00:00"
+  },
+  {
+   "contributor": "Ferparishuertas",
+   "prs_opened": 34,
+   "reviews_given": 394,
+   "merges_done": 24,
+   "issues_opened": 179,
+   "labels_applied": 162,
+   "repos_touched": 9,
+   "last_active": "2026-12-01 12:46:26+00:00"
+  },
+  {
+   "contributor": "danielmarv",
+   "prs_opened": 109,
+   "reviews_given": 435,
+   "merges_done": 223,
+   "issues_opened": 50,
+   "labels_applied": 82,
+   "repos_touched": 18,
+   "last_active": "2026-12-01 12:25:30+00:00"
+  },
+  {
+   "contributor": "ruslanvelkov-beep",
+   "prs_opened": 44,
+   "reviews_given": 113,
+   "merges_done": 0,
+   "issues_opened": 1,
+   "labels_applied": 0,
+   "repos_touched": 1,
+   "last_active": "2026-12-01 12:04:13+00:00"
+  },
+  {
+   "contributor": "ddeskov-limechain",
+   "prs_opened": 191,
+   "reviews_given": 326,
+   "merges_done": 59,
+   "issues_opened": 171,
+   "labels_applied": 54,
+   "repos_touched": 14,
+   "last_active": "2026-12-01 11:00:37+00:00"
+  },
+  {
+   "contributor": "abies",
+   "prs_opened": 133,
+   "reviews_given": 600,
+   "merges_done": 103,
+   "issues_opened": 143,
+   "labels_applied": 8,
+   "repos_touched": 3,
+   "last_active": "2026-12-01 10:51:57+00:00"
+  },
+  {
+   "contributor": "AlexanderShenshin",
+   "prs_opened": 94,
+   "reviews_given": 235,
+   "merges_done": 207,
+   "issues_opened": 14,
+   "labels_applied": 19,
+   "repos_touched": 12,
+   "last_active": "2026-12-01 08:56:55+00:00"
+  },
+  {
+   "contributor": "mustafauzunn",
+   "prs_opened": 266,
+   "reviews_given": 1235,
+   "merges_done": 392,
+   "issues_opened": 245,
+   "labels_applied": 248,
+   "repos_touched": 16,
+   "last_active": "2026-12-01 08:03:10+00:00"
+  },
+  {
+   "contributor": "artemananiev",
+   "prs_opened": 266,
+   "reviews_given": 2251,
+   "merges_done": 187,
+   "issues_opened": 426,
+   "labels_applied": 1421,
+   "repos_touched": 3,
+   "last_active": "2026-12-01 00:20:53+00:00"
+  },
+  {
+   "contributor": "viniciusjssouza",
+   "prs_opened": 37,
+   "reviews_given": 346,
+   "merges_done": 21,
+   "issues_opened": 24,
+   "labels_applied": 21,
+   "repos_touched": 4,
+   "last_active": "2026-11-30 23:27:22+00:00"
+  },
+  {
+   "contributor": "JivkoKelchev",
+   "prs_opened": 169,
+   "reviews_given": 371,
+   "merges_done": 73,
+   "issues_opened": 66,
+   "labels_applied": 55,
+   "repos_touched": 3,
+   "last_active": "2026-11-30 22:18:08+00:00"
+  },
+  {
+   "contributor": "MonaaEid",
+   "prs_opened": 42,
+   "reviews_given": 296,
+   "merges_done": 50,
+   "issues_opened": 30,
+   "labels_applied": 57,
+   "repos_touched": 5,
+   "last_active": "2026-11-30 22:07:52+00:00"
+  },
+  {
+   "contributor": "nirbosl",
+   "prs_opened": 97,
+   "reviews_given": 134,
+   "merges_done": 38,
+   "issues_opened": 36,
+   "labels_applied": 68,
+   "repos_touched": 2,
+   "last_active": "2026-11-30 20:04:45+00:00"
+  },
+  {
+   "contributor": "waterbo",
+   "prs_opened": 0,
+   "reviews_given": 0,
+   "merges_done": 0,
+   "issues_opened": 1,
+   "labels_applied": 1,
+   "repos_touched": 1,
+   "last_active": "2026-11-30 19:04:17+00:00"
+  },
+  {
+   "contributor": "achintya2k5",
+   "prs_opened": 23,
+   "reviews_given": 13,
+   "merges_done": 0,
+   "issues_opened": 0,
+   "labels_applied": 0,
+   "repos_touched": 3,
+   "last_active": "2026-11-30 16:44:03+00:00"
+  },
+  {
+   "contributor": "maptuhec",
+   "prs_opened": 4,
+   "reviews_given": 0,
+   "merges_done": 0,
+   "issues_opened": 0,
+   "labels_applied": 0,
+   "repos_touched": 1,
+   "last_active": "2026-11-30 16:14:11+00:00"
+  },
+  {
+   "contributor": "sdimitrov9",
+   "prs_opened": 155,
+   "reviews_given": 747,
+   "merges_done": 0,
+   "issues_opened": 17,
+   "labels_applied": 25,
+   "repos_touched": 2,
+   "last_active": "2026-11-30 16:00:05+00:00"
+  },
+  {
+   "contributor": "Kare100",
+   "prs_opened": 6,
+   "reviews_given": 0,
+   "merges_done": 0,
+   "issues_opened": 2,
+   "labels_applied": 2,
+   "repos_touched": 2,
+   "last_active": "2026-11-30 12:07:40+00:00"
+  },
+  {
+   "contributor": "github-advanced-security",
+   "prs_opened": 0,
+   "reviews_given": 135,
+   "merges_done": 0,
+   "issues_opened": 0,
+   "labels_applied": 0,
+   "repos_touched": 17,
+   "last_active": "2026-11-30 09:00:17+00:00"
+  },
+  {
+   "contributor": "anchit-goel",
+   "prs_opened": 15,
+   "reviews_given": 7,
+   "merges_done": 0,
+   "issues_opened": 0,
+   "labels_applied": 0,
+   "repos_touched": 1,
+   "last_active": "2026-11-29 18:12:23+00:00"
+  },
+  {
+   "contributor": "Ndacyayisenga-droid",
+   "prs_opened": 84,
+   "reviews_given": 207,
+   "merges_done": 125,
+   "issues_opened": 40,
+   "labels_applied": 38,
+   "repos_touched": 13,
+   "last_active": "2026-11-29 11:16:40+00:00"
+  },
+  {
+   "contributor": "Neurone",
+   "prs_opened": 88,
+   "reviews_given": 131,
+   "merges_done": 3,
+   "issues_opened": 69,
+   "labels_applied": 67,
+   "repos_touched": 13,
+   "last_active": "2026-11-29 11:07:51+00:00"
+  },
+  {
+   "contributor": "hendrikebbers",
+   "prs_opened": 530,
+   "reviews_given": 1413,
+   "merges_done": 507,
+   "issues_opened": 363,
+   "labels_applied": 473,
+   "repos_touched": 33,
+   "last_active": "2026-11-29 10:36:38+00:00"
+  },
+  {
+   "contributor": "mayanksinha17",
+   "prs_opened": 17,
+   "reviews_given": 30,
+   "merges_done": 0,
+   "issues_opened": 0,
+   "labels_applied": 0,
+   "repos_touched": 4,
+   "last_active": "2026-11-28 18:55:52+00:00"
+  },
+  {
+   "contributor": "hidingmyname",
+   "prs_opened": 1,
+   "reviews_given": 0,
+   "merges_done": 0,
+   "issues_opened": 6,
+   "labels_applied": 0,
+   "repos_touched": 1,
+   "last_active": "2026-11-28 08:43:51+00:00"
+  },
+  {
+   "contributor": "adityamukesh",
+   "prs_opened": 1,
+   "reviews_given": 0,
+   "merges_done": 0,
+   "issues_opened": 0,
+   "labels_applied": 0,
+   "repos_touched": 1,
+   "last_active": "2026-11-27 17:38:44+00:00"
+  },
+  {
+   "contributor": "Vineet-Tripathi21",
+   "prs_opened": 1,
+   "reviews_given": 0,
+   "merges_done": 0,
+   "issues_opened": 0,
+   "labels_applied": 0,
+   "repos_touched": 1,
+   "last_active": "2026-11-27 17:24:21+00:00"
+  },
+  {
+   "contributor": "RupeshMaster",
+   "prs_opened": 0,
+   "reviews_given": 1,
+   "merges_done": 0,
+   "issues_opened": 3,
+   "labels_applied": 0,
+   "repos_touched": 1,
+   "last_active": "2026-11-27 16:48:24+00:00"
+  },
+  {
+   "contributor": "Lemeri123",
+   "prs_opened": 21,
+   "reviews_given": 1,
+   "merges_done": 0,
+   "issues_opened": 0,
+   "labels_applied": 0,
+   "repos_touched": 2,
+   "last_active": "2026-11-27 14:59:04+00:00"
+  },
+  {
+   "contributor": "natanasow",
+   "prs_opened": 401,
+   "reviews_given": 1574,
+   "merges_done": 422,
+   "issues_opened": 197,
+   "labels_applied": 216,
+   "repos_touched": 7,
+   "last_active": "2026-11-27 13:42:21+00:00"
+  },
+  {
+   "contributor": "Dhie-boop",
+   "prs_opened": 4,
+   "reviews_given": 4,
+   "merges_done": 0,
+   "issues_opened": 0,
+   "labels_applied": 0,
+   "repos_touched": 1,
+   "last_active": "2026-11-27 12:06:52+00:00"
   },
   {
    "contributor": "Medhansh-741",
-   "prs_opened": 6,
+   "prs_opened": 9,
    "reviews_given": 2,
    "merges_done": 0,
    "issues_opened": 2,
    "labels_applied": 0,
    "repos_touched": 2,
-   "last_active": "2026-11-26 16:39:43+00:00"
-  },
-  {
-   "contributor": "steven-sheehy",
-   "prs_opened": 1541,
-   "reviews_given": 11958,
-   "merges_done": 5425,
-   "issues_opened": 1374,
-   "labels_applied": 4719,
-   "repos_touched": 17,
-   "last_active": "2026-11-26 16:05:37+00:00"
-  },
-  {
-   "contributor": "bilyana-gospodinova",
-   "prs_opened": 255,
-   "reviews_given": 1907,
-   "merges_done": 28,
-   "issues_opened": 137,
-   "labels_applied": 290,
-   "repos_touched": 4,
-   "last_active": "2026-11-26 15:58:02+00:00"
-  },
-  {
-   "contributor": "IvanKavaldzhiev",
-   "prs_opened": 297,
-   "reviews_given": 3162,
-   "merges_done": 78,
-   "issues_opened": 345,
-   "labels_applied": 800,
-   "repos_touched": 5,
-   "last_active": "2026-11-26 15:17:56+00:00"
-  },
-  {
-   "contributor": "ibankov",
-   "prs_opened": 235,
-   "reviews_given": 832,
-   "merges_done": 184,
-   "issues_opened": 93,
-   "labels_applied": 53,
-   "repos_touched": 5,
-   "last_active": "2026-11-26 14:00:07+00:00"
-  },
-  {
-   "contributor": "Fantomasa",
-   "prs_opened": 205,
-   "reviews_given": 693,
-   "merges_done": 419,
-   "issues_opened": 109,
-   "labels_applied": 174,
-   "repos_touched": 14,
-   "last_active": "2026-11-26 13:42:34+00:00"
-  },
-  {
-   "contributor": "github-advanced-security",
-   "prs_opened": 0,
-   "reviews_given": 134,
-   "merges_done": 0,
-   "issues_opened": 0,
-   "labels_applied": 0,
-   "repos_touched": 17,
-   "last_active": "2026-11-26 13:42:25+00:00"
-  },
-  {
-   "contributor": "Ivo-Yankov",
-   "prs_opened": 449,
-   "reviews_given": 539,
-   "merges_done": 138,
-   "issues_opened": 221,
-   "labels_applied": 398,
-   "repos_touched": 13,
-   "last_active": "2026-11-26 13:40:34+00:00"
-  },
-  {
-   "contributor": "ivannov",
-   "prs_opened": 84,
-   "reviews_given": 307,
-   "merges_done": 44,
-   "issues_opened": 73,
-   "labels_applied": 193,
-   "repos_touched": 2,
-   "last_active": "2026-11-26 13:32:25+00:00"
-  },
-  {
-   "contributor": "tgntr",
-   "prs_opened": 37,
-   "reviews_given": 115,
-   "merges_done": 23,
-   "issues_opened": 21,
-   "labels_applied": 39,
-   "repos_touched": 2,
-   "last_active": "2026-11-26 13:09:04+00:00"
-  },
-  {
-   "contributor": "natanasow",
-   "prs_opened": 400,
-   "reviews_given": 1574,
-   "merges_done": 422,
-   "issues_opened": 195,
-   "labels_applied": 214,
-   "repos_touched": 7,
-   "last_active": "2026-11-26 13:07:19+00:00"
-  },
-  {
-   "contributor": "ata-nas",
-   "prs_opened": 115,
-   "reviews_given": 2298,
-   "merges_done": 108,
-   "issues_opened": 232,
-   "labels_applied": 584,
-   "repos_touched": 1,
-   "last_active": "2026-11-26 12:11:01+00:00"
-  },
-  {
-   "contributor": "Ferparishuertas",
-   "prs_opened": 34,
-   "reviews_given": 393,
-   "merges_done": 24,
-   "issues_opened": 179,
-   "labels_applied": 162,
-   "repos_touched": 9,
-   "last_active": "2026-11-26 11:40:50+00:00"
-  },
-  {
-   "contributor": "ValentinVPK",
-   "prs_opened": 43,
-   "reviews_given": 231,
-   "merges_done": 58,
-   "issues_opened": 47,
-   "labels_applied": 46,
-   "repos_touched": 4,
-   "last_active": "2026-11-26 11:38:28+00:00"
-  },
-  {
-   "contributor": "abies",
-   "prs_opened": 131,
-   "reviews_given": 594,
-   "merges_done": 102,
-   "issues_opened": 143,
-   "labels_applied": 8,
-   "repos_touched": 3,
-   "last_active": "2026-11-26 10:53:55+00:00"
+   "last_active": "2026-11-27 09:52:00+00:00"
   },
   {
    "contributor": "leninmehedy",
@@ -277,46 +837,6 @@
    "last_active": "2026-11-26 10:42:36+00:00"
   },
   {
-   "contributor": "JivkoKelchev",
-   "prs_opened": 169,
-   "reviews_given": 343,
-   "merges_done": 73,
-   "issues_opened": 65,
-   "labels_applied": 55,
-   "repos_touched": 3,
-   "last_active": "2026-11-26 10:12:42+00:00"
-  },
-  {
-   "contributor": "manishdait",
-   "prs_opened": 151,
-   "reviews_given": 1442,
-   "merges_done": 294,
-   "issues_opened": 173,
-   "labels_applied": 309,
-   "repos_touched": 11,
-   "last_active": "2026-11-26 10:06:55+00:00"
-  },
-  {
-   "contributor": "jan-milenkov",
-   "prs_opened": 243,
-   "reviews_given": 1552,
-   "merges_done": 455,
-   "issues_opened": 148,
-   "labels_applied": 292,
-   "repos_touched": 9,
-   "last_active": "2026-11-26 09:45:38+00:00"
-  },
-  {
-   "contributor": "maptuhec",
-   "prs_opened": 3,
-   "reviews_given": 0,
-   "merges_done": 0,
-   "issues_opened": 0,
-   "labels_applied": 0,
-   "repos_touched": 1,
-   "last_active": "2026-11-26 09:28:35+00:00"
-  },
-  {
    "contributor": "exploreriii",
    "prs_opened": 223,
    "reviews_given": 2961,
@@ -327,166 +847,6 @@
    "last_active": "2026-11-26 08:53:55+00:00"
   },
   {
-   "contributor": "sdimitrov9",
-   "prs_opened": 153,
-   "reviews_given": 747,
-   "merges_done": 0,
-   "issues_opened": 17,
-   "labels_applied": 25,
-   "repos_touched": 2,
-   "last_active": "2026-11-26 06:39:34+00:00"
-  },
-  {
-   "contributor": "xin-hedera",
-   "prs_opened": 1082,
-   "reviews_given": 8278,
-   "merges_done": 2534,
-   "issues_opened": 661,
-   "labels_applied": 1382,
-   "repos_touched": 11,
-   "last_active": "2026-11-26 05:37:39+00:00"
-  },
-  {
-   "contributor": "devxsubh",
-   "prs_opened": 6,
-   "reviews_given": 6,
-   "merges_done": 0,
-   "issues_opened": 3,
-   "labels_applied": 0,
-   "repos_touched": 2,
-   "last_active": "2026-11-26 05:21:50+00:00"
-  },
-  {
-   "contributor": "nathanklick",
-   "prs_opened": 368,
-   "reviews_given": 1440,
-   "merges_done": 591,
-   "issues_opened": 305,
-   "labels_applied": 629,
-   "repos_touched": 24,
-   "last_active": "2026-11-26 02:21:29+00:00"
-  },
-  {
-   "contributor": "derektriley",
-   "prs_opened": 299,
-   "reviews_given": 996,
-   "merges_done": 207,
-   "issues_opened": 436,
-   "labels_applied": 124,
-   "repos_touched": 6,
-   "last_active": "2026-11-26 01:58:03+00:00"
-  },
-  {
-   "contributor": "AlfredoG87",
-   "prs_opened": 610,
-   "reviews_given": 3492,
-   "merges_done": 976,
-   "issues_opened": 638,
-   "labels_applied": 920,
-   "repos_touched": 11,
-   "last_active": "2026-11-25 23:47:27+00:00"
-  },
-  {
-   "contributor": "alex-kuzmin-hg",
-   "prs_opened": 105,
-   "reviews_given": 261,
-   "merges_done": 78,
-   "issues_opened": 346,
-   "labels_applied": 123,
-   "repos_touched": 4,
-   "last_active": "2026-11-25 23:38:30+00:00"
-  },
-  {
-   "contributor": "AlexanderShenshin",
-   "prs_opened": 91,
-   "reviews_given": 233,
-   "merges_done": 205,
-   "issues_opened": 14,
-   "labels_applied": 19,
-   "repos_touched": 12,
-   "last_active": "2026-11-25 22:51:13+00:00"
-  },
-  {
-   "contributor": "brunodam",
-   "prs_opened": 6,
-   "reviews_given": 38,
-   "merges_done": 4,
-   "issues_opened": 8,
-   "labels_applied": 1,
-   "repos_touched": 11,
-   "last_active": "2026-11-25 22:15:31+00:00"
-  },
-  {
-   "contributor": "aderevets",
-   "prs_opened": 151,
-   "reviews_given": 237,
-   "merges_done": 78,
-   "issues_opened": 46,
-   "labels_applied": 18,
-   "repos_touched": 3,
-   "last_active": "2026-11-25 21:34:13+00:00"
-  },
-  {
-   "contributor": "akdev",
-   "prs_opened": 43,
-   "reviews_given": 230,
-   "merges_done": 17,
-   "issues_opened": 24,
-   "labels_applied": 15,
-   "repos_touched": 3,
-   "last_active": "2026-11-25 21:29:03+00:00"
-  },
-  {
-   "contributor": "ashumahajan",
-   "prs_opened": 74,
-   "reviews_given": 259,
-   "merges_done": 29,
-   "issues_opened": 29,
-   "labels_applied": 38,
-   "repos_touched": 4,
-   "last_active": "2026-11-25 21:22:02+00:00"
-  },
-  {
-   "contributor": "rbarker-dev",
-   "prs_opened": 631,
-   "reviews_given": 2159,
-   "merges_done": 857,
-   "issues_opened": 642,
-   "labels_applied": 769,
-   "repos_touched": 38,
-   "last_active": "2026-11-25 21:03:16+00:00"
-  },
-  {
-   "contributor": "ruslanvelkov-beep",
-   "prs_opened": 42,
-   "reviews_given": 113,
-   "merges_done": 0,
-   "issues_opened": 1,
-   "labels_applied": 0,
-   "repos_touched": 1,
-   "last_active": "2026-11-25 20:28:36+00:00"
-  },
-  {
-   "contributor": "Neurone",
-   "prs_opened": 88,
-   "reviews_given": 130,
-   "merges_done": 2,
-   "issues_opened": 69,
-   "labels_applied": 67,
-   "repos_touched": 13,
-   "last_active": "2026-11-25 19:37:09+00:00"
-  },
-  {
-   "contributor": "jsync-swirlds",
-   "prs_opened": 181,
-   "reviews_given": 5832,
-   "merges_done": 238,
-   "issues_opened": 294,
-   "labels_applied": 177,
-   "repos_touched": 14,
-   "last_active": "2026-11-25 19:33:26+00:00"
-  },
-  {
    "contributor": "mxtartaglia-sl",
    "prs_opened": 220,
    "reviews_given": 1356,
@@ -495,26 +855,6 @@
    "labels_applied": 68,
    "repos_touched": 2,
    "last_active": "2026-11-25 19:06:21+00:00"
-  },
-  {
-   "contributor": "mayanksinha17",
-   "prs_opened": 16,
-   "reviews_given": 30,
-   "merges_done": 0,
-   "issues_opened": 0,
-   "labels_applied": 0,
-   "repos_touched": 3,
-   "last_active": "2026-11-25 18:41:48+00:00"
-  },
-  {
-   "contributor": "timfn-hg",
-   "prs_opened": 88,
-   "reviews_given": 783,
-   "merges_done": 63,
-   "issues_opened": 60,
-   "labels_applied": 3,
-   "repos_touched": 4,
-   "last_active": "2026-11-25 18:26:16+00:00"
   },
   {
    "contributor": "ayushkrsingh946",
@@ -557,26 +897,6 @@
    "last_active": "2026-11-25 15:28:17+00:00"
   },
   {
-   "contributor": "danielmarv",
-   "prs_opened": 108,
-   "reviews_given": 427,
-   "merges_done": 216,
-   "issues_opened": 50,
-   "labels_applied": 82,
-   "repos_touched": 18,
-   "last_active": "2026-11-25 15:23:30+00:00"
-  },
-  {
-   "contributor": "hendrikebbers",
-   "prs_opened": 530,
-   "reviews_given": 1412,
-   "merges_done": 507,
-   "issues_opened": 363,
-   "labels_applied": 473,
-   "repos_touched": 33,
-   "last_active": "2026-11-25 15:12:01+00:00"
-  },
-  {
    "contributor": "MFA-G",
    "prs_opened": 2,
    "reviews_given": 0,
@@ -595,66 +915,6 @@
    "labels_applied": 43,
    "repos_touched": 2,
    "last_active": "2026-11-25 14:11:05+00:00"
-  },
-  {
-   "contributor": "martingeorgiev1",
-   "prs_opened": 59,
-   "reviews_given": 178,
-   "merges_done": 0,
-   "issues_opened": 21,
-   "labels_applied": 26,
-   "repos_touched": 2,
-   "last_active": "2026-11-25 13:50:11+00:00"
-  },
-  {
-   "contributor": "ddeskov-limechain",
-   "prs_opened": 188,
-   "reviews_given": 324,
-   "merges_done": 57,
-   "issues_opened": 171,
-   "labels_applied": 54,
-   "repos_touched": 14,
-   "last_active": "2026-11-25 13:46:17+00:00"
-  },
-  {
-   "contributor": "mustafauzunn",
-   "prs_opened": 266,
-   "reviews_given": 1228,
-   "merges_done": 386,
-   "issues_opened": 245,
-   "labels_applied": 248,
-   "repos_touched": 16,
-   "last_active": "2026-11-25 12:42:10+00:00"
-  },
-  {
-   "contributor": "Dosik13",
-   "prs_opened": 171,
-   "reviews_given": 376,
-   "merges_done": 182,
-   "issues_opened": 87,
-   "labels_applied": 68,
-   "repos_touched": 8,
-   "last_active": "2026-11-25 09:59:06+00:00"
-  },
-  {
-   "contributor": "kutluhaneth46",
-   "prs_opened": 8,
-   "reviews_given": 7,
-   "merges_done": 0,
-   "issues_opened": 0,
-   "labels_applied": 0,
-   "repos_touched": 1,
-   "last_active": "2026-11-25 09:41:47+00:00"
-  },
-  {
-   "contributor": "Dhie-boop",
-   "prs_opened": 3,
-   "reviews_given": 3,
-   "merges_done": 0,
-   "issues_opened": 0,
-   "labels_applied": 0,
-   "repos_touched": 1,
-   "last_active": "2026-11-25 09:29:21+00:00"
   },
   {
    "contributor": "GarvSaxena",
@@ -677,16 +937,6 @@
    "last_active": "2026-11-25 07:40:14+00:00"
   },
   {
-   "contributor": "aceppaluni",
-   "prs_opened": 129,
-   "reviews_given": 761,
-   "merges_done": 164,
-   "issues_opened": 156,
-   "labels_applied": 222,
-   "repos_touched": 13,
-   "last_active": "2026-11-24 23:12:24+00:00"
-  },
-  {
    "contributor": "jjohannes",
    "prs_opened": 371,
    "reviews_given": 765,
@@ -695,16 +945,6 @@
    "labels_applied": 30,
    "repos_touched": 7,
    "last_active": "2026-11-24 22:22:11+00:00"
-  },
-  {
-   "contributor": "tinker-michaelj",
-   "prs_opened": 1571,
-   "reviews_given": 5266,
-   "merges_done": 1489,
-   "issues_opened": 1313,
-   "labels_applied": 1131,
-   "repos_touched": 10,
-   "last_active": "2026-11-24 21:24:57+00:00"
   },
   {
    "contributor": "jnels124",
@@ -717,16 +957,6 @@
    "last_active": "2026-11-24 20:36:13+00:00"
   },
   {
-   "contributor": "thenswan",
-   "prs_opened": 250,
-   "reviews_given": 1641,
-   "merges_done": 225,
-   "issues_opened": 195,
-   "labels_applied": 217,
-   "repos_touched": 8,
-   "last_active": "2026-11-24 19:44:02+00:00"
-  },
-  {
    "contributor": "prascli",
    "prs_opened": 1,
    "reviews_given": 0,
@@ -735,46 +965,6 @@
    "labels_applied": 0,
    "repos_touched": 1,
    "last_active": "2026-11-24 19:35:32+00:00"
-  },
-  {
-   "contributor": "Neeharika-Sompalli",
-   "prs_opened": 858,
-   "reviews_given": 6395,
-   "merges_done": 771,
-   "issues_opened": 623,
-   "labels_applied": 536,
-   "repos_touched": 6,
-   "last_active": "2026-11-24 19:07:48+00:00"
-  },
-  {
-   "contributor": "poulok",
-   "prs_opened": 345,
-   "reviews_given": 2594,
-   "merges_done": 396,
-   "issues_opened": 696,
-   "labels_applied": 1103,
-   "repos_touched": 6,
-   "last_active": "2026-11-24 18:22:13+00:00"
-  },
-  {
-   "contributor": "artemananiev",
-   "prs_opened": 266,
-   "reviews_given": 2250,
-   "merges_done": 187,
-   "issues_opened": 426,
-   "labels_applied": 1421,
-   "repos_touched": 3,
-   "last_active": "2026-11-24 18:17:51+00:00"
-  },
-  {
-   "contributor": "timo0",
-   "prs_opened": 175,
-   "reviews_given": 787,
-   "merges_done": 136,
-   "issues_opened": 101,
-   "labels_applied": 21,
-   "repos_touched": 7,
-   "last_active": "2026-11-24 18:07:21+00:00"
   },
   {
    "contributor": "mgarbs",
@@ -787,16 +977,6 @@
    "last_active": "2026-11-24 16:32:14+00:00"
   },
   {
-   "contributor": "stoyanov-st",
-   "prs_opened": 186,
-   "reviews_given": 821,
-   "merges_done": 137,
-   "issues_opened": 176,
-   "labels_applied": 111,
-   "repos_touched": 8,
-   "last_active": "2026-11-24 12:23:34+00:00"
-  },
-  {
    "contributor": "AntonioCeppellini",
    "prs_opened": 17,
    "reviews_given": 196,
@@ -805,26 +985,6 @@
    "labels_applied": 35,
    "repos_touched": 3,
    "last_active": "2026-11-24 07:56:07+00:00"
-  },
-  {
-   "contributor": "mhess-swl",
-   "prs_opened": 351,
-   "reviews_given": 3215,
-   "merges_done": 355,
-   "issues_opened": 355,
-   "labels_applied": 266,
-   "repos_touched": 5,
-   "last_active": "2026-11-24 07:28:49+00:00"
-  },
-  {
-   "contributor": "Ndacyayisenga-droid",
-   "prs_opened": 84,
-   "reviews_given": 201,
-   "merges_done": 122,
-   "issues_opened": 40,
-   "labels_applied": 38,
-   "repos_touched": 13,
-   "last_active": "2026-11-24 06:02:01+00:00"
   },
   {
    "contributor": "akshat-lakhera",
@@ -845,16 +1005,6 @@
    "labels_applied": 307,
    "repos_touched": 23,
    "last_active": "2026-11-23 21:57:53+00:00"
-  },
-  {
-   "contributor": "Jeffrey-morgan34",
-   "prs_opened": 31,
-   "reviews_given": 74,
-   "merges_done": 7,
-   "issues_opened": 124,
-   "labels_applied": 65,
-   "repos_touched": 4,
-   "last_active": "2026-11-23 19:00:45+00:00"
   },
   {
    "contributor": "Aditya123-bot-boop",
@@ -887,36 +1037,6 @@
    "last_active": "2026-11-23 10:36:17+00:00"
   },
   {
-   "contributor": "MonaaEid",
-   "prs_opened": 42,
-   "reviews_given": 294,
-   "merges_done": 48,
-   "issues_opened": 30,
-   "labels_applied": 57,
-   "repos_touched": 5,
-   "last_active": "2026-11-21 19:08:39+00:00"
-  },
-  {
-   "contributor": "Kare100",
-   "prs_opened": 5,
-   "reviews_given": 0,
-   "merges_done": 0,
-   "issues_opened": 1,
-   "labels_applied": 1,
-   "repos_touched": 2,
-   "last_active": "2026-11-21 11:14:02+00:00"
-  },
-  {
-   "contributor": "anthony-swirldslabs",
-   "prs_opened": 239,
-   "reviews_given": 1803,
-   "merges_done": 215,
-   "issues_opened": 288,
-   "labels_applied": 35,
-   "repos_touched": 5,
-   "last_active": "2026-11-20 23:39:46+00:00"
-  },
-  {
    "contributor": "georgi-l95",
    "prs_opened": 357,
    "reviews_given": 1306,
@@ -925,16 +1045,6 @@
    "labels_applied": 607,
    "repos_touched": 14,
    "last_active": "2026-11-20 21:20:11+00:00"
-  },
-  {
-   "contributor": "nirbosl",
-   "prs_opened": 96,
-   "reviews_given": 134,
-   "merges_done": 37,
-   "issues_opened": 35,
-   "labels_applied": 66,
-   "repos_touched": 2,
-   "last_active": "2026-11-20 20:08:16+00:00"
   },
   {
    "contributor": "jeromy-cannon",
@@ -962,7 +1072,7 @@
    "reviews_given": 761,
    "merges_done": 109,
    "issues_opened": 104,
-   "labels_applied": 116,
+   "labels_applied": 118,
    "repos_touched": 3,
    "last_active": "2026-11-19 14:36:24+00:00"
   },
@@ -995,16 +1105,6 @@
    "labels_applied": 421,
    "repos_touched": 2,
    "last_active": "2026-11-19 05:21:42+00:00"
-  },
-  {
-   "contributor": "rockysingh",
-   "prs_opened": 134,
-   "reviews_given": 497,
-   "merges_done": 68,
-   "issues_opened": 152,
-   "labels_applied": 193,
-   "repos_touched": 5,
-   "last_active": "2026-11-18 23:49:17+00:00"
   },
   {
    "contributor": "kantorcodes",
@@ -1042,7 +1142,7 @@
    "reviews_given": 9588,
    "merges_done": 817,
    "issues_opened": 989,
-   "labels_applied": 2255,
+   "labels_applied": 2257,
    "repos_touched": 15,
    "last_active": "2026-11-17 02:03:18+00:00"
   },
@@ -1117,16 +1217,6 @@
    "last_active": "2026-11-15 11:23:32+00:00"
   },
   {
-   "contributor": "achintya2k5",
-   "prs_opened": 21,
-   "reviews_given": 12,
-   "merges_done": 0,
-   "issues_opened": 0,
-   "labels_applied": 0,
-   "repos_touched": 3,
-   "last_active": "2026-11-13 14:12:26+00:00"
-  },
-  {
    "contributor": "armnkumar321-spec",
    "prs_opened": 3,
    "reviews_given": 0,
@@ -1155,16 +1245,6 @@
    "labels_applied": 1,
    "repos_touched": 3,
    "last_active": "2026-11-11 11:37:01+00:00"
-  },
-  {
-   "contributor": "Lemeri123",
-   "prs_opened": 21,
-   "reviews_given": 0,
-   "merges_done": 0,
-   "issues_opened": 0,
-   "labels_applied": 0,
-   "repos_touched": 2,
-   "last_active": "2026-11-11 10:06:58+00:00"
   },
   {
    "contributor": "radkomih",
@@ -1447,16 +1527,6 @@
    "last_active": "2026-11-03 19:04:36+00:00"
   },
   {
-   "contributor": "anchit-goel",
-   "prs_opened": 14,
-   "reviews_given": 7,
-   "merges_done": 0,
-   "issues_opened": 0,
-   "labels_applied": 0,
-   "repos_touched": 1,
-   "last_active": "2026-11-03 17:25:09+00:00"
-  },
-  {
    "contributor": "Debrajx77",
    "prs_opened": 1,
    "reviews_given": 0,
@@ -1525,16 +1595,6 @@
    "labels_applied": 1,
    "repos_touched": 2,
    "last_active": "2026-11-01 20:01:09+00:00"
-  },
-  {
-   "contributor": "hidingmyname",
-   "prs_opened": 0,
-   "reviews_given": 0,
-   "merges_done": 0,
-   "issues_opened": 6,
-   "labels_applied": 0,
-   "repos_touched": 1,
-   "last_active": "2026-10-30 10:27:24+00:00"
   },
   {
    "contributor": "tanmaynolkha",
@@ -1795,16 +1855,6 @@
    "labels_applied": 0,
    "repos_touched": 1,
    "last_active": "2026-10-15 08:17:21+00:00"
-  },
-  {
-   "contributor": "Adityarya11",
-   "prs_opened": 57,
-   "reviews_given": 66,
-   "merges_done": 1,
-   "issues_opened": 8,
-   "labels_applied": 15,
-   "repos_touched": 3,
-   "last_active": "2026-10-15 05:44:43+00:00"
   },
   {
    "contributor": "Utkarsh-rwt",
@@ -2275,16 +2325,6 @@
    "labels_applied": 0,
    "repos_touched": 1,
    "last_active": "2026-09-10 17:53:37+00:00"
-  },
-  {
-   "contributor": "popowycz",
-   "prs_opened": 6,
-   "reviews_given": 26,
-   "merges_done": 0,
-   "issues_opened": 4,
-   "labels_applied": 3,
-   "repos_touched": 8,
-   "last_active": "2026-09-10 15:03:55+00:00"
   },
   {
    "contributor": "dr20240304",
@@ -15457,455 +15497,815 @@
    "last_active": "2018-10-10 21:58:55+00:00"
   }
  ],
- "row_count": 1541,
- "generated_at": "2026-11-26T18:55:07.163313+00:00",
+ "row_count": 1545,
+ "generated_at": "2026-12-02T06:38:21.377621+00:00",
  "stale": false,
  "periods": {
   "7d": [
    {
-    "contributor": "viniciusjssouza",
-    "prs_opened": 5,
-    "reviews_given": 21,
-    "merges_done": 3,
-    "issues_opened": 3,
-    "labels_applied": 5,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 18:45:25+00:00"
-   },
-   {
-    "contributor": "deshmukhpranali",
-    "prs_opened": 2,
-    "reviews_given": 6,
-    "merges_done": 2,
-    "issues_opened": 0,
+    "contributor": "devxsubh",
+    "prs_opened": 1,
+    "reviews_given": 1,
+    "merges_done": 0,
+    "issues_opened": 2,
     "labels_applied": 0,
     "repos_touched": 2,
-    "last_active": "2026-11-26 18:44:37+00:00"
+    "last_active": "2026-12-02 06:35:23+00:00"
    },
    {
-    "contributor": "petreze",
-    "prs_opened": 2,
-    "reviews_given": 26,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 18:01:14+00:00"
-   },
-   {
-    "contributor": "svienot",
-    "prs_opened": 2,
-    "reviews_given": 22,
-    "merges_done": 22,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 17:48:36+00:00"
-   },
-   {
-    "contributor": "gkozyryatskyy",
-    "prs_opened": 0,
-    "reviews_given": 6,
-    "merges_done": 1,
-    "issues_opened": 1,
-    "labels_applied": 2,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 17:33:33+00:00"
-   },
-   {
-    "contributor": "ericleponner",
-    "prs_opened": 0,
-    "reviews_given": 4,
-    "merges_done": 2,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 17:29:20+00:00"
-   },
-   {
-    "contributor": "netopyr",
-    "prs_opened": 5,
+    "contributor": "jsync-swirlds",
+    "prs_opened": 1,
     "reviews_given": 12,
     "merges_done": 6,
-    "issues_opened": 30,
-    "labels_applied": 4,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 17:18:32+00:00"
-   },
-   {
-    "contributor": "Medhansh-741",
-    "prs_opened": 4,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 2,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 16:39:43+00:00"
-   },
-   {
-    "contributor": "steven-sheehy",
-    "prs_opened": 6,
-    "reviews_given": 40,
-    "merges_done": 27,
     "issues_opened": 0,
     "labels_applied": 0,
     "repos_touched": 1,
-    "last_active": "2026-11-26 16:05:37+00:00"
+    "last_active": "2026-12-02 02:14:11+00:00"
    },
    {
-    "contributor": "bilyana-gospodinova",
-    "prs_opened": 1,
-    "reviews_given": 12,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 15:58:02+00:00"
-   },
-   {
-    "contributor": "IvanKavaldzhiev",
-    "prs_opened": 10,
-    "reviews_given": 27,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 15:17:56+00:00"
-   },
-   {
-    "contributor": "ibankov",
-    "prs_opened": 7,
-    "reviews_given": 15,
-    "merges_done": 2,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 14:00:07+00:00"
-   },
-   {
-    "contributor": "Fantomasa",
-    "prs_opened": 1,
-    "reviews_given": 36,
-    "merges_done": 15,
-    "issues_opened": 6,
-    "labels_applied": 9,
-    "repos_touched": 3,
-    "last_active": "2026-11-26 13:42:34+00:00"
-   },
-   {
-    "contributor": "github-advanced-security",
-    "prs_opened": 0,
-    "reviews_given": 4,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-26 13:42:25+00:00"
-   },
-   {
-    "contributor": "Ivo-Yankov",
-    "prs_opened": 9,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 2,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-26 13:40:34+00:00"
-   },
-   {
-    "contributor": "ivannov",
-    "prs_opened": 1,
-    "reviews_given": 11,
-    "merges_done": 2,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 13:32:25+00:00"
-   },
-   {
-    "contributor": "tgntr",
-    "prs_opened": 0,
-    "reviews_given": 10,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 1,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 13:09:04+00:00"
-   },
-   {
-    "contributor": "natanasow",
-    "prs_opened": 7,
-    "reviews_given": 7,
-    "merges_done": 10,
-    "issues_opened": 3,
-    "labels_applied": 3,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 13:07:19+00:00"
-   },
-   {
-    "contributor": "ata-nas",
-    "prs_opened": 1,
-    "reviews_given": 16,
-    "merges_done": 2,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 12:11:01+00:00"
-   },
-   {
-    "contributor": "Ferparishuertas",
-    "prs_opened": 0,
-    "reviews_given": 4,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-26 11:40:50+00:00"
-   },
-   {
-    "contributor": "ValentinVPK",
-    "prs_opened": 1,
-    "reviews_given": 16,
-    "merges_done": 1,
-    "issues_opened": 3,
-    "labels_applied": 2,
-    "repos_touched": 2,
-    "last_active": "2026-11-26 11:38:28+00:00"
-   },
-   {
-    "contributor": "abies",
-    "prs_opened": 0,
-    "reviews_given": 12,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 10:53:55+00:00"
-   },
-   {
-    "contributor": "leninmehedy",
-    "prs_opened": 1,
-    "reviews_given": 5,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-26 10:42:36+00:00"
-   },
-   {
-    "contributor": "JivkoKelchev",
-    "prs_opened": 5,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 10:12:42+00:00"
-   },
-   {
-    "contributor": "manishdait",
-    "prs_opened": 0,
-    "reviews_given": 25,
-    "merges_done": 10,
-    "issues_opened": 3,
-    "labels_applied": 5,
-    "repos_touched": 4,
-    "last_active": "2026-11-26 10:06:55+00:00"
-   },
-   {
-    "contributor": "jan-milenkov",
-    "prs_opened": 3,
-    "reviews_given": 18,
-    "merges_done": 14,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 09:45:38+00:00"
-   },
-   {
-    "contributor": "maptuhec",
-    "prs_opened": 1,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 09:28:35+00:00"
-   },
-   {
-    "contributor": "exploreriii",
-    "prs_opened": 0,
-    "reviews_given": 4,
-    "merges_done": 1,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-26 08:53:55+00:00"
-   },
-   {
-    "contributor": "sdimitrov9",
+    "contributor": "kutluhaneth46",
     "prs_opened": 2,
-    "reviews_given": 5,
+    "reviews_given": 4,
     "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 06:39:34+00:00"
-   },
-   {
-    "contributor": "xin-hedera",
-    "prs_opened": 7,
-    "reviews_given": 16,
-    "merges_done": 7,
-    "issues_opened": 4,
-    "labels_applied": 8,
     "repos_touched": 2,
-    "last_active": "2026-11-26 05:37:39+00:00"
+    "last_active": "2026-12-02 00:01:09+00:00"
    },
    {
-    "contributor": "devxsubh",
+    "contributor": "aceppaluni",
     "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 2,
+    "reviews_given": 4,
+    "merges_done": 1,
+    "issues_opened": 0,
     "labels_applied": 0,
     "repos_touched": 2,
-    "last_active": "2026-11-26 05:21:50+00:00"
-   },
-   {
-    "contributor": "nathanklick",
-    "prs_opened": 4,
-    "reviews_given": 2,
-    "merges_done": 3,
-    "issues_opened": 1,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-26 02:21:29+00:00"
-   },
-   {
-    "contributor": "derektriley",
-    "prs_opened": 4,
-    "reviews_given": 12,
-    "merges_done": 4,
-    "issues_opened": 5,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 01:58:03+00:00"
+    "last_active": "2026-12-01 23:06:08+00:00"
    },
    {
     "contributor": "AlfredoG87",
-    "prs_opened": 2,
-    "reviews_given": 26,
-    "merges_done": 1,
-    "issues_opened": 6,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-25 23:47:27+00:00"
-   },
-   {
-    "contributor": "alex-kuzmin-hg",
-    "prs_opened": 3,
-    "reviews_given": 0,
-    "merges_done": 3,
-    "issues_opened": 3,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-25 23:38:30+00:00"
-   },
-   {
-    "contributor": "AlexanderShenshin",
-    "prs_opened": 3,
-    "reviews_given": 12,
-    "merges_done": 3,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-25 22:51:13+00:00"
-   },
-   {
-    "contributor": "brunodam",
     "prs_opened": 0,
-    "reviews_given": 8,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
+    "reviews_given": 20,
+    "merges_done": 1,
+    "issues_opened": 4,
+    "labels_applied": 11,
     "repos_touched": 1,
-    "last_active": "2026-11-25 22:15:31+00:00"
+    "last_active": "2026-12-01 22:54:59+00:00"
    },
    {
     "contributor": "aderevets",
     "prs_opened": 0,
-    "reviews_given": 8,
-    "merges_done": 0,
+    "reviews_given": 6,
+    "merges_done": 1,
     "issues_opened": 0,
     "labels_applied": 0,
     "repos_touched": 1,
-    "last_active": "2026-11-25 21:34:13+00:00"
+    "last_active": "2026-12-01 22:27:26+00:00"
+   },
+   {
+    "contributor": "manishdait",
+    "prs_opened": 1,
+    "reviews_given": 20,
+    "merges_done": 8,
+    "issues_opened": 3,
+    "labels_applied": 6,
+    "repos_touched": 6,
+    "last_active": "2026-12-01 22:21:00+00:00"
+   },
+   {
+    "contributor": "steven-sheehy",
+    "prs_opened": 3,
+    "reviews_given": 42,
+    "merges_done": 22,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 22:15:39+00:00"
    },
    {
     "contributor": "akdev",
-    "prs_opened": 0,
-    "reviews_given": 5,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-25 21:29:03+00:00"
-   },
-   {
-    "contributor": "ashumahajan",
     "prs_opened": 0,
     "reviews_given": 3,
     "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-25 21:22:02+00:00"
+    "repos_touched": 2,
+    "last_active": "2026-12-01 21:42:34+00:00"
    },
    {
     "contributor": "rbarker-dev",
-    "prs_opened": 9,
-    "reviews_given": 8,
-    "merges_done": 8,
-    "issues_opened": 9,
-    "labels_applied": 6,
-    "repos_touched": 2,
-    "last_active": "2026-11-25 21:03:16+00:00"
+    "prs_opened": 5,
+    "reviews_given": 10,
+    "merges_done": 7,
+    "issues_opened": 6,
+    "labels_applied": 2,
+    "repos_touched": 3,
+    "last_active": "2026-12-01 21:38:53+00:00"
    },
    {
-    "contributor": "ruslanvelkov-beep",
-    "prs_opened": 6,
+    "contributor": "bilyana-gospodinova",
+    "prs_opened": 2,
     "reviews_given": 12,
     "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
     "repos_touched": 1,
-    "last_active": "2026-11-25 20:28:36+00:00"
+    "last_active": "2026-12-01 21:33:08+00:00"
    },
    {
-    "contributor": "Neurone",
+    "contributor": "xin-hedera",
+    "prs_opened": 6,
+    "reviews_given": 14,
+    "merges_done": 9,
+    "issues_opened": 1,
+    "labels_applied": 2,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 21:31:19+00:00"
+   },
+   {
+    "contributor": "alex-kuzmin-hg",
+    "prs_opened": 1,
+    "reviews_given": 1,
+    "merges_done": 1,
+    "issues_opened": 4,
+    "labels_applied": 0,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 21:27:58+00:00"
+   },
+   {
+    "contributor": "brunodam",
+    "prs_opened": 0,
+    "reviews_given": 6,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 21:20:16+00:00"
+   },
+   {
+    "contributor": "rockysingh",
+    "prs_opened": 0,
+    "reviews_given": 11,
+    "merges_done": 1,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 20:58:17+00:00"
+   },
+   {
+    "contributor": "nathanklick",
+    "prs_opened": 4,
+    "reviews_given": 0,
+    "merges_done": 2,
+    "issues_opened": 1,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 20:34:59+00:00"
+   },
+   {
+    "contributor": "tinker-michaelj",
+    "prs_opened": 2,
+    "reviews_given": 6,
+    "merges_done": 1,
+    "issues_opened": 8,
+    "labels_applied": 0,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 20:30:38+00:00"
+   },
+   {
+    "contributor": "ashumahajan",
+    "prs_opened": 0,
+    "reviews_given": 2,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 20:25:10+00:00"
+   },
+   {
+    "contributor": "IvanKavaldzhiev",
+    "prs_opened": 10,
+    "reviews_given": 9,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 19:47:02+00:00"
+   },
+   {
+    "contributor": "anthony-swirldslabs",
+    "prs_opened": 0,
+    "reviews_given": 4,
+    "merges_done": 2,
+    "issues_opened": 1,
+    "labels_applied": 0,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 18:58:24+00:00"
+   },
+   {
+    "contributor": "poulok",
+    "prs_opened": 0,
+    "reviews_given": 7,
+    "merges_done": 0,
+    "issues_opened": 2,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 18:54:13+00:00"
+   },
+   {
+    "contributor": "petreze",
+    "prs_opened": 5,
+    "reviews_given": 25,
+    "merges_done": 1,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 18:28:58+00:00"
+   },
+   {
+    "contributor": "Neeharika-Sompalli",
+    "prs_opened": 1,
+    "reviews_given": 4,
+    "merges_done": 1,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 18:27:02+00:00"
+   },
+   {
+    "contributor": "ibankov",
+    "prs_opened": 7,
+    "reviews_given": 12,
+    "merges_done": 3,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 18:06:52+00:00"
+   },
+   {
+    "contributor": "thenswan",
+    "prs_opened": 0,
+    "reviews_given": 2,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 17:53:43+00:00"
+   },
+   {
+    "contributor": "Jeffrey-morgan34",
+    "prs_opened": 2,
+    "reviews_given": 0,
+    "merges_done": 1,
+    "issues_opened": 2,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 17:22:04+00:00"
+   },
+   {
+    "contributor": "svienot",
+    "prs_opened": 5,
+    "reviews_given": 17,
+    "merges_done": 17,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 17:18:22+00:00"
+   },
+   {
+    "contributor": "ericleponner",
+    "prs_opened": 6,
+    "reviews_given": 7,
+    "merges_done": 4,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 17:17:37+00:00"
+   },
+   {
+    "contributor": "deshmukhpranali",
+    "prs_opened": 3,
+    "reviews_given": 12,
+    "merges_done": 1,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 16:38:15+00:00"
+   },
+   {
+    "contributor": "derektriley",
+    "prs_opened": 0,
+    "reviews_given": 5,
+    "merges_done": 0,
+    "issues_opened": 2,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 16:35:36+00:00"
+   },
+   {
+    "contributor": "mhess-swl",
+    "prs_opened": 1,
+    "reviews_given": 5,
+    "merges_done": 1,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 16:30:26+00:00"
+   },
+   {
+    "contributor": "timfn-hg",
+    "prs_opened": 0,
+    "reviews_given": 14,
+    "merges_done": 1,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 15:46:57+00:00"
+   },
+   {
+    "contributor": "popowycz",
+    "prs_opened": 0,
+    "reviews_given": 1,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 15:35:16+00:00"
+   },
+   {
+    "contributor": "Ivo-Yankov",
+    "prs_opened": 7,
+    "reviews_given": 4,
+    "merges_done": 0,
+    "issues_opened": 1,
+    "labels_applied": 3,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 15:10:17+00:00"
+   },
+   {
+    "contributor": "ivannov",
+    "prs_opened": 2,
+    "reviews_given": 14,
+    "merges_done": 1,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 15:08:00+00:00"
+   },
+   {
+    "contributor": "jan-milenkov",
+    "prs_opened": 3,
+    "reviews_given": 35,
+    "merges_done": 26,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 3,
+    "last_active": "2026-12-01 14:48:51+00:00"
+   },
+   {
+    "contributor": "martingeorgiev1",
+    "prs_opened": 1,
+    "reviews_given": 30,
+    "merges_done": 0,
+    "issues_opened": 1,
+    "labels_applied": 2,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 14:42:40+00:00"
+   },
+   {
+    "contributor": "ValentinVPK",
+    "prs_opened": 2,
+    "reviews_given": 11,
+    "merges_done": 1,
+    "issues_opened": 2,
+    "labels_applied": 1,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 14:27:37+00:00"
+   },
+   {
+    "contributor": "gkozyryatskyy",
+    "prs_opened": 1,
+    "reviews_given": 9,
+    "merges_done": 1,
+    "issues_opened": 0,
+    "labels_applied": 4,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 14:27:01+00:00"
+   },
+   {
+    "contributor": "Dosik13",
+    "prs_opened": 0,
+    "reviews_given": 5,
+    "merges_done": 3,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 14:07:45+00:00"
+   },
+   {
+    "contributor": "stoyanov-st",
+    "prs_opened": 1,
+    "reviews_given": 2,
+    "merges_done": 1,
+    "issues_opened": 1,
+    "labels_applied": 1,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 14:02:56+00:00"
+   },
+   {
+    "contributor": "Adityarya11",
+    "prs_opened": 1,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 13:59:59+00:00"
+   },
+   {
+    "contributor": "Fantomasa",
+    "prs_opened": 0,
+    "reviews_given": 30,
+    "merges_done": 14,
+    "issues_opened": 6,
+    "labels_applied": 9,
+    "repos_touched": 4,
+    "last_active": "2026-12-01 13:54:30+00:00"
+   },
+   {
+    "contributor": "ata-nas",
+    "prs_opened": 1,
+    "reviews_given": 17,
+    "merges_done": 2,
+    "issues_opened": 2,
+    "labels_applied": 5,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 13:18:28+00:00"
+   },
+   {
+    "contributor": "timo0",
     "prs_opened": 0,
     "reviews_given": 0,
+    "merges_done": 1,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 13:16:06+00:00"
+   },
+   {
+    "contributor": "netopyr",
+    "prs_opened": 9,
+    "reviews_given": 3,
+    "merges_done": 5,
+    "issues_opened": 30,
+    "labels_applied": 4,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 13:15:03+00:00"
+   },
+   {
+    "contributor": "tgntr",
+    "prs_opened": 2,
+    "reviews_given": 5,
+    "merges_done": 0,
+    "issues_opened": 2,
+    "labels_applied": 2,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 13:10:16+00:00"
+   },
+   {
+    "contributor": "Ferparishuertas",
+    "prs_opened": 0,
+    "reviews_given": 3,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 12:46:26+00:00"
+   },
+   {
+    "contributor": "danielmarv",
+    "prs_opened": 1,
+    "reviews_given": 11,
+    "merges_done": 9,
+    "issues_opened": 1,
+    "labels_applied": 0,
+    "repos_touched": 4,
+    "last_active": "2026-12-01 12:25:30+00:00"
+   },
+   {
+    "contributor": "ruslanvelkov-beep",
+    "prs_opened": 4,
+    "reviews_given": 4,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 12:04:13+00:00"
+   },
+   {
+    "contributor": "ddeskov-limechain",
+    "prs_opened": 4,
+    "reviews_given": 6,
+    "merges_done": 2,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 3,
+    "last_active": "2026-12-01 11:00:37+00:00"
+   },
+   {
+    "contributor": "abies",
+    "prs_opened": 2,
+    "reviews_given": 10,
+    "merges_done": 1,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 10:51:57+00:00"
+   },
+   {
+    "contributor": "AlexanderShenshin",
+    "prs_opened": 5,
+    "reviews_given": 2,
+    "merges_done": 2,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 08:56:55+00:00"
+   },
+   {
+    "contributor": "mustafauzunn",
+    "prs_opened": 1,
+    "reviews_given": 7,
+    "merges_done": 6,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 08:03:10+00:00"
+   },
+   {
+    "contributor": "artemananiev",
+    "prs_opened": 0,
+    "reviews_given": 1,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 00:20:53+00:00"
+   },
+   {
+    "contributor": "viniciusjssouza",
+    "prs_opened": 2,
+    "reviews_given": 34,
+    "merges_done": 1,
+    "issues_opened": 1,
+    "labels_applied": 1,
+    "repos_touched": 1,
+    "last_active": "2026-11-30 23:27:22+00:00"
+   },
+   {
+    "contributor": "JivkoKelchev",
+    "prs_opened": 2,
+    "reviews_given": 28,
     "merges_done": 0,
     "issues_opened": 1,
     "labels_applied": 0,
     "repos_touched": 1,
-    "last_active": "2026-11-25 19:37:09+00:00"
+    "last_active": "2026-11-30 22:18:08+00:00"
    },
    {
-    "contributor": "jsync-swirlds",
-    "prs_opened": 2,
-    "reviews_given": 7,
-    "merges_done": 6,
-    "issues_opened": 1,
+    "contributor": "MonaaEid",
+    "prs_opened": 0,
+    "reviews_given": 2,
+    "merges_done": 2,
+    "issues_opened": 0,
     "labels_applied": 0,
     "repos_touched": 1,
-    "last_active": "2026-11-25 19:33:26+00:00"
+    "last_active": "2026-11-30 22:07:52+00:00"
+   },
+   {
+    "contributor": "nirbosl",
+    "prs_opened": 1,
+    "reviews_given": 0,
+    "merges_done": 1,
+    "issues_opened": 1,
+    "labels_applied": 2,
+    "repos_touched": 1,
+    "last_active": "2026-11-30 20:04:45+00:00"
+   },
+   {
+    "contributor": "waterbo",
+    "prs_opened": 0,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 1,
+    "labels_applied": 1,
+    "repos_touched": 1,
+    "last_active": "2026-11-30 19:04:17+00:00"
+   },
+   {
+    "contributor": "achintya2k5",
+    "prs_opened": 2,
+    "reviews_given": 1,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-30 16:44:03+00:00"
+   },
+   {
+    "contributor": "maptuhec",
+    "prs_opened": 2,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-30 16:14:11+00:00"
+   },
+   {
+    "contributor": "sdimitrov9",
+    "prs_opened": 2,
+    "reviews_given": 1,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-30 16:00:05+00:00"
+   },
+   {
+    "contributor": "Kare100",
+    "prs_opened": 1,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 1,
+    "labels_applied": 1,
+    "repos_touched": 1,
+    "last_active": "2026-11-30 12:07:40+00:00"
+   },
+   {
+    "contributor": "github-advanced-security",
+    "prs_opened": 0,
+    "reviews_given": 3,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 2,
+    "last_active": "2026-11-30 09:00:17+00:00"
+   },
+   {
+    "contributor": "anchit-goel",
+    "prs_opened": 1,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-29 18:12:23+00:00"
+   },
+   {
+    "contributor": "Ndacyayisenga-droid",
+    "prs_opened": 0,
+    "reviews_given": 6,
+    "merges_done": 3,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 3,
+    "last_active": "2026-11-29 11:16:40+00:00"
+   },
+   {
+    "contributor": "Neurone",
+    "prs_opened": 0,
+    "reviews_given": 1,
+    "merges_done": 1,
+    "issues_opened": 1,
+    "labels_applied": 0,
+    "repos_touched": 2,
+    "last_active": "2026-11-29 11:07:51+00:00"
+   },
+   {
+    "contributor": "hendrikebbers",
+    "prs_opened": 1,
+    "reviews_given": 1,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 2,
+    "last_active": "2026-11-29 10:36:38+00:00"
+   },
+   {
+    "contributor": "mayanksinha17",
+    "prs_opened": 1,
+    "reviews_given": 5,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 2,
+    "last_active": "2026-11-28 18:55:52+00:00"
+   },
+   {
+    "contributor": "hidingmyname",
+    "prs_opened": 1,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-28 08:43:51+00:00"
+   },
+   {
+    "contributor": "adityamukesh",
+    "prs_opened": 1,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-27 17:38:44+00:00"
+   },
+   {
+    "contributor": "Vineet-Tripathi21",
+    "prs_opened": 1,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-27 17:24:21+00:00"
+   },
+   {
+    "contributor": "RupeshMaster",
+    "prs_opened": 0,
+    "reviews_given": 1,
+    "merges_done": 0,
+    "issues_opened": 3,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-27 16:48:24+00:00"
+   },
+   {
+    "contributor": "Lemeri123",
+    "prs_opened": 0,
+    "reviews_given": 1,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-27 14:59:04+00:00"
+   },
+   {
+    "contributor": "natanasow",
+    "prs_opened": 3,
+    "reviews_given": 4,
+    "merges_done": 4,
+    "issues_opened": 3,
+    "labels_applied": 3,
+    "repos_touched": 1,
+    "last_active": "2026-11-27 13:42:21+00:00"
+   },
+   {
+    "contributor": "Dhie-boop",
+    "prs_opened": 1,
+    "reviews_given": 2,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-27 12:06:52+00:00"
+   },
+   {
+    "contributor": "Medhansh-741",
+    "prs_opened": 7,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 2,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-27 09:52:00+00:00"
+   },
+   {
+    "contributor": "leninmehedy",
+    "prs_opened": 1,
+    "reviews_given": 2,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-26 10:42:36+00:00"
+   },
+   {
+    "contributor": "exploreriii",
+    "prs_opened": 0,
+    "reviews_given": 1,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-26 08:53:55+00:00"
    },
    {
     "contributor": "mxtartaglia-sl",
     "prs_opened": 1,
-    "reviews_given": 4,
+    "reviews_given": 0,
     "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -15913,28 +16313,8 @@
     "last_active": "2026-11-25 19:06:21+00:00"
    },
    {
-    "contributor": "mayanksinha17",
-    "prs_opened": 0,
-    "reviews_given": 10,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-25 18:41:48+00:00"
-   },
-   {
-    "contributor": "timfn-hg",
-    "prs_opened": 1,
-    "reviews_given": 17,
-    "merges_done": 1,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-25 18:26:16+00:00"
-   },
-   {
     "contributor": "ayushkrsingh946",
-    "prs_opened": 4,
+    "prs_opened": 3,
     "reviews_given": 0,
     "merges_done": 0,
     "issues_opened": 0,
@@ -15973,26 +16353,6 @@
     "last_active": "2026-11-25 15:28:17+00:00"
    },
    {
-    "contributor": "danielmarv",
-    "prs_opened": 4,
-    "reviews_given": 16,
-    "merges_done": 6,
-    "issues_opened": 1,
-    "labels_applied": 0,
-    "repos_touched": 3,
-    "last_active": "2026-11-25 15:23:30+00:00"
-   },
-   {
-    "contributor": "hendrikebbers",
-    "prs_opened": 1,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-25 15:12:01+00:00"
-   },
-   {
     "contributor": "MFA-G",
     "prs_opened": 2,
     "reviews_given": 0,
@@ -16013,66 +16373,6 @@
     "last_active": "2026-11-25 14:11:05+00:00"
    },
    {
-    "contributor": "martingeorgiev1",
-    "prs_opened": 0,
-    "reviews_given": 16,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-25 13:50:11+00:00"
-   },
-   {
-    "contributor": "ddeskov-limechain",
-    "prs_opened": 1,
-    "reviews_given": 13,
-    "merges_done": 1,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-25 13:46:17+00:00"
-   },
-   {
-    "contributor": "mustafauzunn",
-    "prs_opened": 4,
-    "reviews_given": 13,
-    "merges_done": 11,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 3,
-    "last_active": "2026-11-25 12:42:10+00:00"
-   },
-   {
-    "contributor": "Dosik13",
-    "prs_opened": 1,
-    "reviews_given": 9,
-    "merges_done": 6,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-25 09:59:06+00:00"
-   },
-   {
-    "contributor": "kutluhaneth46",
-    "prs_opened": 1,
-    "reviews_given": 3,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-25 09:41:47+00:00"
-   },
-   {
-    "contributor": "Dhie-boop",
-    "prs_opened": 1,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-25 09:29:21+00:00"
-   },
-   {
     "contributor": "GarvSaxena",
     "prs_opened": 1,
     "reviews_given": 2,
@@ -16084,720 +16384,820 @@
    },
    {
     "contributor": "Jexsie",
-    "prs_opened": 2,
+    "prs_opened": 1,
     "reviews_given": 0,
     "merges_done": 0,
-    "issues_opened": 4,
-    "labels_applied": 4,
-    "repos_touched": 2,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
     "last_active": "2026-11-25 07:40:14+00:00"
-   },
-   {
-    "contributor": "aceppaluni",
-    "prs_opened": 2,
-    "reviews_given": 10,
-    "merges_done": 5,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 3,
-    "last_active": "2026-11-24 23:12:24+00:00"
-   },
-   {
-    "contributor": "jjohannes",
-    "prs_opened": 1,
-    "reviews_given": 5,
-    "merges_done": 6,
-    "issues_opened": 1,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-24 22:22:11+00:00"
-   },
-   {
-    "contributor": "tinker-michaelj",
-    "prs_opened": 2,
-    "reviews_given": 23,
-    "merges_done": 2,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-24 21:24:57+00:00"
-   },
-   {
-    "contributor": "jnels124",
-    "prs_opened": 1,
-    "reviews_given": 17,
-    "merges_done": 0,
-    "issues_opened": 1,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-24 20:36:13+00:00"
-   },
-   {
-    "contributor": "thenswan",
-    "prs_opened": 0,
-    "reviews_given": 2,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-24 19:44:02+00:00"
-   },
-   {
-    "contributor": "prascli",
-    "prs_opened": 1,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-24 19:35:32+00:00"
-   },
-   {
-    "contributor": "Neeharika-Sompalli",
-    "prs_opened": 5,
-    "reviews_given": 15,
-    "merges_done": 4,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-24 19:07:48+00:00"
-   },
-   {
-    "contributor": "poulok",
-    "prs_opened": 5,
-    "reviews_given": 5,
-    "merges_done": 4,
-    "issues_opened": 5,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-24 18:22:13+00:00"
-   },
-   {
-    "contributor": "artemananiev",
-    "prs_opened": 0,
-    "reviews_given": 8,
-    "merges_done": 1,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-24 18:17:51+00:00"
-   },
-   {
-    "contributor": "timo0",
-    "prs_opened": 1,
-    "reviews_given": 5,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-24 18:07:21+00:00"
-   },
-   {
-    "contributor": "mgarbs",
-    "prs_opened": 1,
-    "reviews_given": 8,
-    "merges_done": 7,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-24 16:32:14+00:00"
-   },
-   {
-    "contributor": "stoyanov-st",
-    "prs_opened": 1,
-    "reviews_given": 5,
-    "merges_done": 1,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-24 12:23:34+00:00"
-   },
-   {
-    "contributor": "AntonioCeppellini",
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-24 07:56:07+00:00"
-   },
-   {
-    "contributor": "mhess-swl",
-    "prs_opened": 3,
-    "reviews_given": 8,
-    "merges_done": 3,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-24 07:28:49+00:00"
-   },
-   {
-    "contributor": "Ndacyayisenga-droid",
-    "prs_opened": 1,
-    "reviews_given": 1,
-    "merges_done": 2,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-24 06:02:01+00:00"
-   },
-   {
-    "contributor": "akshat-lakhera",
-    "prs_opened": 1,
-    "reviews_given": 2,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-24 05:46:32+00:00"
-   },
-   {
-    "contributor": "Reccetech",
-    "prs_opened": 0,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 1,
-    "labels_applied": 1,
-    "repos_touched": 1,
-    "last_active": "2026-11-23 21:57:53+00:00"
-   },
-   {
-    "contributor": "Jeffrey-morgan34",
-    "prs_opened": 0,
-    "reviews_given": 2,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-23 19:00:45+00:00"
-   },
-   {
-    "contributor": "Aditya123-bot-boop",
-    "prs_opened": 2,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-23 17:22:20+00:00"
-   },
-   {
-    "contributor": "AnanshSrivastava",
-    "prs_opened": 1,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-23 14:15:22+00:00"
-   },
-   {
-    "contributor": "Agaba-derrick",
-    "prs_opened": 1,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-23 10:36:17+00:00"
-   },
-   {
-    "contributor": "MonaaEid",
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 1,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-21 19:08:39+00:00"
-   },
-   {
-    "contributor": "Kare100",
-    "prs_opened": 1,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-21 11:14:02+00:00"
-   },
-   {
-    "contributor": "anthony-swirldslabs",
-    "prs_opened": 2,
-    "reviews_given": 11,
-    "merges_done": 2,
-    "issues_opened": 2,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-20 23:39:46+00:00"
-   },
-   {
-    "contributor": "georgi-l95",
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-20 21:20:11+00:00"
-   },
-   {
-    "contributor": "nirbosl",
-    "prs_opened": 1,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-20 20:08:16+00:00"
    }
   ],
   "30d": [
    {
-    "contributor": "viniciusjssouza",
-    "prs_opened": 14,
-    "reviews_given": 163,
-    "merges_done": 9,
-    "issues_opened": 20,
-    "labels_applied": 20,
+    "contributor": "devxsubh",
+    "prs_opened": 7,
+    "reviews_given": 6,
+    "merges_done": 0,
+    "issues_opened": 5,
+    "labels_applied": 0,
     "repos_touched": 2,
-    "last_active": "2026-11-26 18:45:25+00:00"
+    "last_active": "2026-12-02 06:35:23+00:00"
    },
    {
-    "contributor": "deshmukhpranali",
-    "prs_opened": 10,
-    "reviews_given": 11,
+    "contributor": "jsync-swirlds",
+    "prs_opened": 2,
+    "reviews_given": 68,
     "merges_done": 8,
-    "issues_opened": 10,
-    "labels_applied": 15,
-    "repos_touched": 3,
-    "last_active": "2026-11-26 18:44:37+00:00"
-   },
-   {
-    "contributor": "petreze",
-    "prs_opened": 13,
-    "reviews_given": 105,
-    "merges_done": 11,
-    "issues_opened": 9,
+    "issues_opened": 4,
     "labels_applied": 0,
     "repos_touched": 1,
-    "last_active": "2026-11-26 18:01:14+00:00"
+    "last_active": "2026-12-02 02:14:11+00:00"
    },
    {
-    "contributor": "svienot",
-    "prs_opened": 10,
-    "reviews_given": 46,
-    "merges_done": 46,
-    "issues_opened": 12,
-    "labels_applied": 12,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 17:48:36+00:00"
-   },
-   {
-    "contributor": "gkozyryatskyy",
-    "prs_opened": 4,
-    "reviews_given": 22,
-    "merges_done": 3,
-    "issues_opened": 4,
-    "labels_applied": 4,
-    "repos_touched": 2,
-    "last_active": "2026-11-26 17:33:33+00:00"
-   },
-   {
-    "contributor": "ericleponner",
-    "prs_opened": 0,
-    "reviews_given": 14,
-    "merges_done": 8,
+    "contributor": "kutluhaneth46",
+    "prs_opened": 6,
+    "reviews_given": 8,
+    "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 17:29:20+00:00"
-   },
-   {
-    "contributor": "netopyr",
-    "prs_opened": 39,
-    "reviews_given": 75,
-    "merges_done": 36,
-    "issues_opened": 43,
-    "labels_applied": 5,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 17:18:32+00:00"
-   },
-   {
-    "contributor": "Medhansh-741",
-    "prs_opened": 6,
-    "reviews_given": 2,
-    "merges_done": 0,
-    "issues_opened": 2,
-    "labels_applied": 0,
     "repos_touched": 2,
-    "last_active": "2026-11-26 16:39:43+00:00"
+    "last_active": "2026-12-02 00:01:09+00:00"
+   },
+   {
+    "contributor": "aceppaluni",
+    "prs_opened": 6,
+    "reviews_given": 27,
+    "merges_done": 9,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 3,
+    "last_active": "2026-12-01 23:06:08+00:00"
+   },
+   {
+    "contributor": "AlfredoG87",
+    "prs_opened": 20,
+    "reviews_given": 199,
+    "merges_done": 22,
+    "issues_opened": 45,
+    "labels_applied": 107,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 22:54:59+00:00"
+   },
+   {
+    "contributor": "aderevets",
+    "prs_opened": 6,
+    "reviews_given": 18,
+    "merges_done": 4,
+    "issues_opened": 10,
+    "labels_applied": 12,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 22:27:26+00:00"
+   },
+   {
+    "contributor": "manishdait",
+    "prs_opened": 11,
+    "reviews_given": 94,
+    "merges_done": 37,
+    "issues_opened": 19,
+    "labels_applied": 35,
+    "repos_touched": 6,
+    "last_active": "2026-12-01 22:21:00+00:00"
    },
    {
     "contributor": "steven-sheehy",
     "prs_opened": 19,
-    "reviews_given": 186,
-    "merges_done": 99,
-    "issues_opened": 7,
-    "labels_applied": 26,
+    "reviews_given": 193,
+    "merges_done": 97,
+    "issues_opened": 4,
+    "labels_applied": 18,
     "repos_touched": 3,
-    "last_active": "2026-11-26 16:05:37+00:00"
-   },
-   {
-    "contributor": "bilyana-gospodinova",
-    "prs_opened": 6,
-    "reviews_given": 68,
-    "merges_done": 0,
-    "issues_opened": 1,
-    "labels_applied": 3,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 15:58:02+00:00"
-   },
-   {
-    "contributor": "IvanKavaldzhiev",
-    "prs_opened": 29,
-    "reviews_given": 125,
-    "merges_done": 11,
-    "issues_opened": 6,
-    "labels_applied": 14,
-    "repos_touched": 2,
-    "last_active": "2026-11-26 15:17:56+00:00"
-   },
-   {
-    "contributor": "ibankov",
-    "prs_opened": 21,
-    "reviews_given": 42,
-    "merges_done": 14,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 14:00:07+00:00"
-   },
-   {
-    "contributor": "Fantomasa",
-    "prs_opened": 26,
-    "reviews_given": 213,
-    "merges_done": 143,
-    "issues_opened": 12,
-    "labels_applied": 15,
-    "repos_touched": 4,
-    "last_active": "2026-11-26 13:42:34+00:00"
-   },
-   {
-    "contributor": "github-advanced-security",
-    "prs_opened": 0,
-    "reviews_given": 9,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-26 13:42:25+00:00"
-   },
-   {
-    "contributor": "Ivo-Yankov",
-    "prs_opened": 31,
-    "reviews_given": 25,
-    "merges_done": 3,
-    "issues_opened": 7,
-    "labels_applied": 11,
-    "repos_touched": 4,
-    "last_active": "2026-11-26 13:40:34+00:00"
-   },
-   {
-    "contributor": "ivannov",
-    "prs_opened": 9,
-    "reviews_given": 58,
-    "merges_done": 7,
-    "issues_opened": 8,
-    "labels_applied": 22,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 13:32:25+00:00"
-   },
-   {
-    "contributor": "tgntr",
-    "prs_opened": 8,
-    "reviews_given": 42,
-    "merges_done": 7,
-    "issues_opened": 2,
-    "labels_applied": 5,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 13:09:04+00:00"
-   },
-   {
-    "contributor": "natanasow",
-    "prs_opened": 29,
-    "reviews_given": 42,
-    "merges_done": 44,
-    "issues_opened": 16,
-    "labels_applied": 17,
-    "repos_touched": 2,
-    "last_active": "2026-11-26 13:07:19+00:00"
-   },
-   {
-    "contributor": "ata-nas",
-    "prs_opened": 3,
-    "reviews_given": 57,
-    "merges_done": 3,
-    "issues_opened": 3,
-    "labels_applied": 2,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 12:11:01+00:00"
-   },
-   {
-    "contributor": "Ferparishuertas",
-    "prs_opened": 1,
-    "reviews_given": 23,
-    "merges_done": 1,
-    "issues_opened": 3,
-    "labels_applied": 1,
-    "repos_touched": 3,
-    "last_active": "2026-11-26 11:40:50+00:00"
-   },
-   {
-    "contributor": "ValentinVPK",
-    "prs_opened": 10,
-    "reviews_given": 65,
-    "merges_done": 14,
-    "issues_opened": 13,
-    "labels_applied": 13,
-    "repos_touched": 4,
-    "last_active": "2026-11-26 11:38:28+00:00"
-   },
-   {
-    "contributor": "abies",
-    "prs_opened": 10,
-    "reviews_given": 67,
-    "merges_done": 6,
-    "issues_opened": 6,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 10:53:55+00:00"
-   },
-   {
-    "contributor": "leninmehedy",
-    "prs_opened": 3,
-    "reviews_given": 10,
-    "merges_done": 0,
-    "issues_opened": 1,
-    "labels_applied": 2,
-    "repos_touched": 3,
-    "last_active": "2026-11-26 10:42:36+00:00"
-   },
-   {
-    "contributor": "JivkoKelchev",
-    "prs_opened": 20,
-    "reviews_given": 28,
-    "merges_done": 8,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 10:12:42+00:00"
-   },
-   {
-    "contributor": "manishdait",
-    "prs_opened": 13,
-    "reviews_given": 108,
-    "merges_done": 46,
-    "issues_opened": 19,
-    "labels_applied": 32,
-    "repos_touched": 6,
-    "last_active": "2026-11-26 10:06:55+00:00"
-   },
-   {
-    "contributor": "jan-milenkov",
-    "prs_opened": 4,
-    "reviews_given": 131,
-    "merges_done": 94,
-    "issues_opened": 24,
-    "labels_applied": 30,
-    "repos_touched": 3,
-    "last_active": "2026-11-26 09:45:38+00:00"
-   },
-   {
-    "contributor": "maptuhec",
-    "prs_opened": 3,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 09:28:35+00:00"
-   },
-   {
-    "contributor": "exploreriii",
-    "prs_opened": 0,
-    "reviews_given": 12,
-    "merges_done": 2,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 3,
-    "last_active": "2026-11-26 08:53:55+00:00"
-   },
-   {
-    "contributor": "sdimitrov9",
-    "prs_opened": 16,
-    "reviews_given": 47,
-    "merges_done": 0,
-    "issues_opened": 2,
-    "labels_applied": 4,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 06:39:34+00:00"
-   },
-   {
-    "contributor": "xin-hedera",
-    "prs_opened": 24,
-    "reviews_given": 112,
-    "merges_done": 27,
-    "issues_opened": 12,
-    "labels_applied": 24,
-    "repos_touched": 3,
-    "last_active": "2026-11-26 05:37:39+00:00"
-   },
-   {
-    "contributor": "devxsubh",
-    "prs_opened": 6,
-    "reviews_given": 6,
-    "merges_done": 0,
-    "issues_opened": 3,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-26 05:21:50+00:00"
-   },
-   {
-    "contributor": "nathanklick",
-    "prs_opened": 5,
-    "reviews_given": 17,
-    "merges_done": 7,
-    "issues_opened": 2,
-    "labels_applied": 1,
-    "repos_touched": 6,
-    "last_active": "2026-11-26 02:21:29+00:00"
-   },
-   {
-    "contributor": "derektriley",
-    "prs_opened": 8,
-    "reviews_given": 44,
-    "merges_done": 10,
-    "issues_opened": 15,
-    "labels_applied": 4,
-    "repos_touched": 3,
-    "last_active": "2026-11-26 01:58:03+00:00"
-   },
-   {
-    "contributor": "AlfredoG87",
-    "prs_opened": 23,
-    "reviews_given": 199,
-    "merges_done": 26,
-    "issues_opened": 45,
-    "labels_applied": 101,
-    "repos_touched": 2,
-    "last_active": "2026-11-25 23:47:27+00:00"
-   },
-   {
-    "contributor": "alex-kuzmin-hg",
-    "prs_opened": 7,
-    "reviews_given": 9,
-    "merges_done": 9,
-    "issues_opened": 10,
-    "labels_applied": 0,
-    "repos_touched": 3,
-    "last_active": "2026-11-25 23:38:30+00:00"
-   },
-   {
-    "contributor": "AlexanderShenshin",
-    "prs_opened": 4,
-    "reviews_given": 29,
-    "merges_done": 18,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-25 22:51:13+00:00"
-   },
-   {
-    "contributor": "brunodam",
-    "prs_opened": 3,
-    "reviews_given": 26,
-    "merges_done": 3,
-    "issues_opened": 3,
-    "labels_applied": 0,
-    "repos_touched": 5,
-    "last_active": "2026-11-25 22:15:31+00:00"
-   },
-   {
-    "contributor": "aderevets",
-    "prs_opened": 9,
-    "reviews_given": 20,
-    "merges_done": 3,
-    "issues_opened": 10,
-    "labels_applied": 12,
-    "repos_touched": 1,
-    "last_active": "2026-11-25 21:34:13+00:00"
+    "last_active": "2026-12-01 22:15:39+00:00"
    },
    {
     "contributor": "akdev",
-    "prs_opened": 2,
+    "prs_opened": 1,
     "reviews_given": 13,
     "merges_done": 1,
     "issues_opened": 1,
     "labels_applied": 0,
     "repos_touched": 2,
-    "last_active": "2026-11-25 21:29:03+00:00"
+    "last_active": "2026-12-01 21:42:34+00:00"
+   },
+   {
+    "contributor": "rbarker-dev",
+    "prs_opened": 25,
+    "reviews_given": 44,
+    "merges_done": 28,
+    "issues_opened": 23,
+    "labels_applied": 22,
+    "repos_touched": 4,
+    "last_active": "2026-12-01 21:38:53+00:00"
+   },
+   {
+    "contributor": "bilyana-gospodinova",
+    "prs_opened": 7,
+    "reviews_given": 71,
+    "merges_done": 0,
+    "issues_opened": 1,
+    "labels_applied": 3,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 21:33:08+00:00"
+   },
+   {
+    "contributor": "xin-hedera",
+    "prs_opened": 27,
+    "reviews_given": 115,
+    "merges_done": 36,
+    "issues_opened": 9,
+    "labels_applied": 18,
+    "repos_touched": 3,
+    "last_active": "2026-12-01 21:31:19+00:00"
+   },
+   {
+    "contributor": "alex-kuzmin-hg",
+    "prs_opened": 6,
+    "reviews_given": 9,
+    "merges_done": 7,
+    "issues_opened": 10,
+    "labels_applied": 0,
+    "repos_touched": 3,
+    "last_active": "2026-12-01 21:27:58+00:00"
+   },
+   {
+    "contributor": "brunodam",
+    "prs_opened": 0,
+    "reviews_given": 27,
+    "merges_done": 2,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 4,
+    "last_active": "2026-12-01 21:20:16+00:00"
+   },
+   {
+    "contributor": "rockysingh",
+    "prs_opened": 9,
+    "reviews_given": 38,
+    "merges_done": 8,
+    "issues_opened": 8,
+    "labels_applied": 8,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 20:58:17+00:00"
+   },
+   {
+    "contributor": "nathanklick",
+    "prs_opened": 8,
+    "reviews_given": 15,
+    "merges_done": 9,
+    "issues_opened": 2,
+    "labels_applied": 1,
+    "repos_touched": 6,
+    "last_active": "2026-12-01 20:34:59+00:00"
+   },
+   {
+    "contributor": "tinker-michaelj",
+    "prs_opened": 14,
+    "reviews_given": 90,
+    "merges_done": 11,
+    "issues_opened": 22,
+    "labels_applied": 0,
+    "repos_touched": 4,
+    "last_active": "2026-12-01 20:30:38+00:00"
    },
    {
     "contributor": "ashumahajan",
     "prs_opened": 10,
-    "reviews_given": 27,
+    "reviews_given": 22,
     "merges_done": 1,
     "issues_opened": 7,
     "labels_applied": 8,
     "repos_touched": 1,
-    "last_active": "2026-11-25 21:22:02+00:00"
+    "last_active": "2026-12-01 20:25:10+00:00"
    },
    {
-    "contributor": "rbarker-dev",
+    "contributor": "IvanKavaldzhiev",
+    "prs_opened": 28,
+    "reviews_given": 111,
+    "merges_done": 9,
+    "issues_opened": 5,
+    "labels_applied": 12,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 19:47:02+00:00"
+   },
+   {
+    "contributor": "anthony-swirldslabs",
+    "prs_opened": 13,
+    "reviews_given": 56,
+    "merges_done": 15,
+    "issues_opened": 13,
+    "labels_applied": 0,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 18:58:24+00:00"
+   },
+   {
+    "contributor": "poulok",
+    "prs_opened": 18,
+    "reviews_given": 79,
+    "merges_done": 16,
+    "issues_opened": 39,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 18:54:13+00:00"
+   },
+   {
+    "contributor": "petreze",
+    "prs_opened": 14,
+    "reviews_given": 110,
+    "merges_done": 11,
+    "issues_opened": 7,
+    "labels_applied": 0,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 18:28:58+00:00"
+   },
+   {
+    "contributor": "Neeharika-Sompalli",
+    "prs_opened": 30,
+    "reviews_given": 69,
+    "merges_done": 18,
+    "issues_opened": 2,
+    "labels_applied": 0,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 18:27:02+00:00"
+   },
+   {
+    "contributor": "ibankov",
     "prs_opened": 23,
-    "reviews_given": 50,
-    "merges_done": 27,
-    "issues_opened": 23,
-    "labels_applied": 32,
-    "repos_touched": 3,
-    "last_active": "2026-11-25 21:03:16+00:00"
+    "reviews_given": 44,
+    "merges_done": 16,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 18:06:52+00:00"
    },
    {
-    "contributor": "ruslanvelkov-beep",
+    "contributor": "thenswan",
+    "prs_opened": 2,
+    "reviews_given": 82,
+    "merges_done": 2,
+    "issues_opened": 4,
+    "labels_applied": 6,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 17:53:43+00:00"
+   },
+   {
+    "contributor": "Jeffrey-morgan34",
+    "prs_opened": 5,
+    "reviews_given": 9,
+    "merges_done": 3,
+    "issues_opened": 9,
+    "labels_applied": 0,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 17:22:04+00:00"
+   },
+   {
+    "contributor": "svienot",
+    "prs_opened": 12,
+    "reviews_given": 48,
+    "merges_done": 53,
+    "issues_opened": 12,
+    "labels_applied": 12,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 17:18:22+00:00"
+   },
+   {
+    "contributor": "ericleponner",
+    "prs_opened": 6,
+    "reviews_given": 18,
+    "merges_done": 9,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 17:17:37+00:00"
+   },
+   {
+    "contributor": "deshmukhpranali",
+    "prs_opened": 12,
+    "reviews_given": 19,
+    "merges_done": 7,
+    "issues_opened": 9,
+    "labels_applied": 12,
+    "repos_touched": 3,
+    "last_active": "2026-12-01 16:38:15+00:00"
+   },
+   {
+    "contributor": "derektriley",
+    "prs_opened": 8,
+    "reviews_given": 39,
+    "merges_done": 9,
+    "issues_opened": 14,
+    "labels_applied": 4,
+    "repos_touched": 3,
+    "last_active": "2026-12-01 16:35:36+00:00"
+   },
+   {
+    "contributor": "mhess-swl",
     "prs_opened": 9,
-    "reviews_given": 36,
+    "reviews_given": 84,
+    "merges_done": 9,
+    "issues_opened": 2,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 16:30:26+00:00"
+   },
+   {
+    "contributor": "timfn-hg",
+    "prs_opened": 4,
+    "reviews_given": 42,
+    "merges_done": 3,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 15:46:57+00:00"
+   },
+   {
+    "contributor": "popowycz",
+    "prs_opened": 0,
+    "reviews_given": 1,
     "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
     "repos_touched": 1,
-    "last_active": "2026-11-25 20:28:36+00:00"
+    "last_active": "2026-12-01 15:35:16+00:00"
    },
    {
-    "contributor": "Neurone",
+    "contributor": "Ivo-Yankov",
+    "prs_opened": 33,
+    "reviews_given": 24,
+    "merges_done": 3,
+    "issues_opened": 8,
+    "labels_applied": 14,
+    "repos_touched": 4,
+    "last_active": "2026-12-01 15:10:17+00:00"
+   },
+   {
+    "contributor": "ivannov",
+    "prs_opened": 8,
+    "reviews_given": 57,
+    "merges_done": 7,
+    "issues_opened": 6,
+    "labels_applied": 16,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 15:08:00+00:00"
+   },
+   {
+    "contributor": "jan-milenkov",
+    "prs_opened": 6,
+    "reviews_given": 140,
+    "merges_done": 99,
+    "issues_opened": 22,
+    "labels_applied": 34,
+    "repos_touched": 4,
+    "last_active": "2026-12-01 14:48:51+00:00"
+   },
+   {
+    "contributor": "martingeorgiev1",
+    "prs_opened": 3,
+    "reviews_given": 75,
+    "merges_done": 0,
+    "issues_opened": 1,
+    "labels_applied": 2,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 14:42:40+00:00"
+   },
+   {
+    "contributor": "ValentinVPK",
+    "prs_opened": 11,
+    "reviews_given": 65,
+    "merges_done": 12,
+    "issues_opened": 10,
+    "labels_applied": 10,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 14:27:37+00:00"
+   },
+   {
+    "contributor": "gkozyryatskyy",
+    "prs_opened": 3,
+    "reviews_given": 23,
+    "merges_done": 4,
+    "issues_opened": 4,
+    "labels_applied": 8,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 14:27:01+00:00"
+   },
+   {
+    "contributor": "Dosik13",
+    "prs_opened": 3,
+    "reviews_given": 33,
+    "merges_done": 22,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 14:07:45+00:00"
+   },
+   {
+    "contributor": "stoyanov-st",
+    "prs_opened": 3,
+    "reviews_given": 15,
+    "merges_done": 3,
+    "issues_opened": 3,
+    "labels_applied": 4,
+    "repos_touched": 4,
+    "last_active": "2026-12-01 14:02:56+00:00"
+   },
+   {
+    "contributor": "Adityarya11",
     "prs_opened": 1,
     "reviews_given": 0,
     "merges_done": 0,
-    "issues_opened": 3,
-    "labels_applied": 1,
-    "repos_touched": 4,
-    "last_active": "2026-11-25 19:37:09+00:00"
-   },
-   {
-    "contributor": "jsync-swirlds",
-    "prs_opened": 3,
-    "reviews_given": 70,
-    "merges_done": 7,
-    "issues_opened": 4,
+    "issues_opened": 0,
     "labels_applied": 0,
     "repos_touched": 1,
-    "last_active": "2026-11-25 19:33:26+00:00"
+    "last_active": "2026-12-01 13:59:59+00:00"
+   },
+   {
+    "contributor": "Fantomasa",
+    "prs_opened": 25,
+    "reviews_given": 204,
+    "merges_done": 138,
+    "issues_opened": 11,
+    "labels_applied": 13,
+    "repos_touched": 5,
+    "last_active": "2026-12-01 13:54:30+00:00"
+   },
+   {
+    "contributor": "ata-nas",
+    "prs_opened": 3,
+    "reviews_given": 60,
+    "merges_done": 3,
+    "issues_opened": 5,
+    "labels_applied": 9,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 13:18:28+00:00"
+   },
+   {
+    "contributor": "timo0",
+    "prs_opened": 1,
+    "reviews_given": 5,
+    "merges_done": 1,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 13:16:06+00:00"
+   },
+   {
+    "contributor": "netopyr",
+    "prs_opened": 34,
+    "reviews_given": 63,
+    "merges_done": 33,
+    "issues_opened": 40,
+    "labels_applied": 5,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 13:15:03+00:00"
+   },
+   {
+    "contributor": "tgntr",
+    "prs_opened": 10,
+    "reviews_given": 41,
+    "merges_done": 6,
+    "issues_opened": 4,
+    "labels_applied": 6,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 13:10:16+00:00"
+   },
+   {
+    "contributor": "Ferparishuertas",
+    "prs_opened": 1,
+    "reviews_given": 21,
+    "merges_done": 0,
+    "issues_opened": 3,
+    "labels_applied": 1,
+    "repos_touched": 3,
+    "last_active": "2026-12-01 12:46:26+00:00"
+   },
+   {
+    "contributor": "danielmarv",
+    "prs_opened": 14,
+    "reviews_given": 58,
+    "merges_done": 39,
+    "issues_opened": 14,
+    "labels_applied": 18,
+    "repos_touched": 7,
+    "last_active": "2026-12-01 12:25:30+00:00"
+   },
+   {
+    "contributor": "ruslanvelkov-beep",
+    "prs_opened": 11,
+    "reviews_given": 35,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 12:04:13+00:00"
+   },
+   {
+    "contributor": "ddeskov-limechain",
+    "prs_opened": 31,
+    "reviews_given": 78,
+    "merges_done": 10,
+    "issues_opened": 65,
+    "labels_applied": 1,
+    "repos_touched": 6,
+    "last_active": "2026-12-01 11:00:37+00:00"
+   },
+   {
+    "contributor": "abies",
+    "prs_opened": 9,
+    "reviews_given": 63,
+    "merges_done": 6,
+    "issues_opened": 5,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 10:51:57+00:00"
+   },
+   {
+    "contributor": "AlexanderShenshin",
+    "prs_opened": 7,
+    "reviews_given": 23,
+    "merges_done": 15,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 08:56:55+00:00"
+   },
+   {
+    "contributor": "mustafauzunn",
+    "prs_opened": 5,
+    "reviews_given": 65,
+    "merges_done": 52,
+    "issues_opened": 6,
+    "labels_applied": 5,
+    "repos_touched": 5,
+    "last_active": "2026-12-01 08:03:10+00:00"
+   },
+   {
+    "contributor": "artemananiev",
+    "prs_opened": 3,
+    "reviews_given": 51,
+    "merges_done": 5,
+    "issues_opened": 6,
+    "labels_applied": 34,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 00:20:53+00:00"
+   },
+   {
+    "contributor": "viniciusjssouza",
+    "prs_opened": 12,
+    "reviews_given": 180,
+    "merges_done": 10,
+    "issues_opened": 9,
+    "labels_applied": 8,
+    "repos_touched": 2,
+    "last_active": "2026-11-30 23:27:22+00:00"
+   },
+   {
+    "contributor": "JivkoKelchev",
+    "prs_opened": 16,
+    "reviews_given": 49,
+    "merges_done": 7,
+    "issues_opened": 1,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-30 22:18:08+00:00"
+   },
+   {
+    "contributor": "MonaaEid",
+    "prs_opened": 1,
+    "reviews_given": 15,
+    "merges_done": 4,
+    "issues_opened": 1,
+    "labels_applied": 4,
+    "repos_touched": 1,
+    "last_active": "2026-11-30 22:07:52+00:00"
+   },
+   {
+    "contributor": "nirbosl",
+    "prs_opened": 16,
+    "reviews_given": 11,
+    "merges_done": 11,
+    "issues_opened": 9,
+    "labels_applied": 18,
+    "repos_touched": 1,
+    "last_active": "2026-11-30 20:04:45+00:00"
+   },
+   {
+    "contributor": "waterbo",
+    "prs_opened": 0,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 1,
+    "labels_applied": 1,
+    "repos_touched": 1,
+    "last_active": "2026-11-30 19:04:17+00:00"
+   },
+   {
+    "contributor": "achintya2k5",
+    "prs_opened": 5,
+    "reviews_given": 2,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 2,
+    "last_active": "2026-11-30 16:44:03+00:00"
+   },
+   {
+    "contributor": "maptuhec",
+    "prs_opened": 4,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-30 16:14:11+00:00"
+   },
+   {
+    "contributor": "sdimitrov9",
+    "prs_opened": 17,
+    "reviews_given": 44,
+    "merges_done": 0,
+    "issues_opened": 2,
+    "labels_applied": 4,
+    "repos_touched": 1,
+    "last_active": "2026-11-30 16:00:05+00:00"
+   },
+   {
+    "contributor": "Kare100",
+    "prs_opened": 6,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 2,
+    "labels_applied": 2,
+    "repos_touched": 2,
+    "last_active": "2026-11-30 12:07:40+00:00"
+   },
+   {
+    "contributor": "github-advanced-security",
+    "prs_opened": 0,
+    "reviews_given": 10,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 2,
+    "last_active": "2026-11-30 09:00:17+00:00"
+   },
+   {
+    "contributor": "anchit-goel",
+    "prs_opened": 2,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-29 18:12:23+00:00"
+   },
+   {
+    "contributor": "Ndacyayisenga-droid",
+    "prs_opened": 3,
+    "reviews_given": 10,
+    "merges_done": 9,
+    "issues_opened": 1,
+    "labels_applied": 1,
+    "repos_touched": 3,
+    "last_active": "2026-11-29 11:16:40+00:00"
+   },
+   {
+    "contributor": "Neurone",
+    "prs_opened": 0,
+    "reviews_given": 1,
+    "merges_done": 1,
+    "issues_opened": 2,
+    "labels_applied": 0,
+    "repos_touched": 3,
+    "last_active": "2026-11-29 11:07:51+00:00"
+   },
+   {
+    "contributor": "hendrikebbers",
+    "prs_opened": 2,
+    "reviews_given": 6,
+    "merges_done": 1,
+    "issues_opened": 2,
+    "labels_applied": 0,
+    "repos_touched": 7,
+    "last_active": "2026-11-29 10:36:38+00:00"
+   },
+   {
+    "contributor": "mayanksinha17",
+    "prs_opened": 4,
+    "reviews_given": 10,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 4,
+    "last_active": "2026-11-28 18:55:52+00:00"
+   },
+   {
+    "contributor": "hidingmyname",
+    "prs_opened": 1,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-28 08:43:51+00:00"
+   },
+   {
+    "contributor": "adityamukesh",
+    "prs_opened": 1,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-27 17:38:44+00:00"
+   },
+   {
+    "contributor": "Vineet-Tripathi21",
+    "prs_opened": 1,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-27 17:24:21+00:00"
+   },
+   {
+    "contributor": "RupeshMaster",
+    "prs_opened": 0,
+    "reviews_given": 1,
+    "merges_done": 0,
+    "issues_opened": 3,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-27 16:48:24+00:00"
+   },
+   {
+    "contributor": "Lemeri123",
+    "prs_opened": 8,
+    "reviews_given": 1,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-27 14:59:04+00:00"
+   },
+   {
+    "contributor": "natanasow",
+    "prs_opened": 28,
+    "reviews_given": 42,
+    "merges_done": 41,
+    "issues_opened": 14,
+    "labels_applied": 15,
+    "repos_touched": 2,
+    "last_active": "2026-11-27 13:42:21+00:00"
+   },
+   {
+    "contributor": "Dhie-boop",
+    "prs_opened": 3,
+    "reviews_given": 3,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-27 12:06:52+00:00"
+   },
+   {
+    "contributor": "Medhansh-741",
+    "prs_opened": 9,
+    "reviews_given": 2,
+    "merges_done": 0,
+    "issues_opened": 2,
+    "labels_applied": 0,
+    "repos_touched": 2,
+    "last_active": "2026-11-27 09:52:00+00:00"
+   },
+   {
+    "contributor": "leninmehedy",
+    "prs_opened": 2,
+    "reviews_given": 8,
+    "merges_done": 0,
+    "issues_opened": 1,
+    "labels_applied": 2,
+    "repos_touched": 2,
+    "last_active": "2026-11-26 10:42:36+00:00"
+   },
+   {
+    "contributor": "exploreriii",
+    "prs_opened": 0,
+    "reviews_given": 8,
+    "merges_done": 2,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 2,
+    "last_active": "2026-11-26 08:53:55+00:00"
    },
    {
     "contributor": "mxtartaglia-sl",
     "prs_opened": 1,
-    "reviews_given": 10,
+    "reviews_given": 9,
     "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -16805,28 +17205,8 @@
     "last_active": "2026-11-25 19:06:21+00:00"
    },
    {
-    "contributor": "mayanksinha17",
-    "prs_opened": 6,
-    "reviews_given": 20,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 3,
-    "last_active": "2026-11-25 18:41:48+00:00"
-   },
-   {
-    "contributor": "timfn-hg",
-    "prs_opened": 5,
-    "reviews_given": 41,
-    "merges_done": 4,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-25 18:26:16+00:00"
-   },
-   {
     "contributor": "ayushkrsingh946",
-    "prs_opened": 12,
+    "prs_opened": 9,
     "reviews_given": 0,
     "merges_done": 0,
     "issues_opened": 0,
@@ -16836,12 +17216,12 @@
    },
    {
     "contributor": "JeffreyDallas",
-    "prs_opened": 23,
-    "reviews_given": 73,
-    "merges_done": 22,
-    "issues_opened": 6,
-    "labels_applied": 10,
-    "repos_touched": 6,
+    "prs_opened": 16,
+    "reviews_given": 53,
+    "merges_done": 8,
+    "issues_opened": 5,
+    "labels_applied": 8,
+    "repos_touched": 5,
     "last_active": "2026-11-25 15:59:23+00:00"
    },
    {
@@ -16865,26 +17245,6 @@
     "last_active": "2026-11-25 15:28:17+00:00"
    },
    {
-    "contributor": "danielmarv",
-    "prs_opened": 17,
-    "reviews_given": 63,
-    "merges_done": 40,
-    "issues_opened": 16,
-    "labels_applied": 18,
-    "repos_touched": 7,
-    "last_active": "2026-11-25 15:23:30+00:00"
-   },
-   {
-    "contributor": "hendrikebbers",
-    "prs_opened": 2,
-    "reviews_given": 7,
-    "merges_done": 2,
-    "issues_opened": 3,
-    "labels_applied": 0,
-    "repos_touched": 7,
-    "last_active": "2026-11-25 15:12:01+00:00"
-   },
-   {
     "contributor": "MFA-G",
     "prs_opened": 2,
     "reviews_given": 0,
@@ -16896,73 +17256,13 @@
    },
    {
     "contributor": "AlexKehayov",
-    "prs_opened": 9,
-    "reviews_given": 10,
-    "merges_done": 12,
-    "issues_opened": 2,
-    "labels_applied": 1,
+    "prs_opened": 8,
+    "reviews_given": 7,
+    "merges_done": 11,
+    "issues_opened": 0,
+    "labels_applied": 0,
     "repos_touched": 1,
     "last_active": "2026-11-25 14:11:05+00:00"
-   },
-   {
-    "contributor": "martingeorgiev1",
-    "prs_opened": 2,
-    "reviews_given": 65,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-25 13:50:11+00:00"
-   },
-   {
-    "contributor": "ddeskov-limechain",
-    "prs_opened": 31,
-    "reviews_given": 86,
-    "merges_done": 8,
-    "issues_opened": 66,
-    "labels_applied": 1,
-    "repos_touched": 6,
-    "last_active": "2026-11-25 13:46:17+00:00"
-   },
-   {
-    "contributor": "mustafauzunn",
-    "prs_opened": 5,
-    "reviews_given": 64,
-    "merges_done": 51,
-    "issues_opened": 8,
-    "labels_applied": 7,
-    "repos_touched": 5,
-    "last_active": "2026-11-25 12:42:10+00:00"
-   },
-   {
-    "contributor": "Dosik13",
-    "prs_opened": 3,
-    "reviews_given": 29,
-    "merges_done": 20,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-25 09:59:06+00:00"
-   },
-   {
-    "contributor": "kutluhaneth46",
-    "prs_opened": 6,
-    "reviews_given": 7,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-25 09:41:47+00:00"
-   },
-   {
-    "contributor": "Dhie-boop",
-    "prs_opened": 2,
-    "reviews_given": 2,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-25 09:29:21+00:00"
    },
    {
     "contributor": "GarvSaxena",
@@ -16976,23 +17276,13 @@
    },
    {
     "contributor": "Jexsie",
-    "prs_opened": 26,
-    "reviews_given": 15,
+    "prs_opened": 25,
+    "reviews_given": 5,
     "merges_done": 0,
-    "issues_opened": 50,
-    "labels_applied": 65,
-    "repos_touched": 5,
+    "issues_opened": 49,
+    "labels_applied": 63,
+    "repos_touched": 4,
     "last_active": "2026-11-25 07:40:14+00:00"
-   },
-   {
-    "contributor": "aceppaluni",
-    "prs_opened": 8,
-    "reviews_given": 31,
-    "merges_done": 10,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 3,
-    "last_active": "2026-11-24 23:12:24+00:00"
    },
    {
     "contributor": "jjohannes",
@@ -17005,34 +17295,14 @@
     "last_active": "2026-11-24 22:22:11+00:00"
    },
    {
-    "contributor": "tinker-michaelj",
-    "prs_opened": 14,
-    "reviews_given": 92,
-    "merges_done": 12,
-    "issues_opened": 14,
-    "labels_applied": 0,
-    "repos_touched": 5,
-    "last_active": "2026-11-24 21:24:57+00:00"
-   },
-   {
     "contributor": "jnels124",
     "prs_opened": 7,
-    "reviews_given": 123,
+    "reviews_given": 119,
     "merges_done": 4,
     "issues_opened": 3,
     "labels_applied": 2,
     "repos_touched": 1,
     "last_active": "2026-11-24 20:36:13+00:00"
-   },
-   {
-    "contributor": "thenswan",
-    "prs_opened": 2,
-    "reviews_given": 84,
-    "merges_done": 2,
-    "issues_opened": 4,
-    "labels_applied": 6,
-    "repos_touched": 1,
-    "last_active": "2026-11-24 19:44:02+00:00"
    },
    {
     "contributor": "prascli",
@@ -17045,46 +17315,6 @@
     "last_active": "2026-11-24 19:35:32+00:00"
    },
    {
-    "contributor": "Neeharika-Sompalli",
-    "prs_opened": 30,
-    "reviews_given": 71,
-    "merges_done": 17,
-    "issues_opened": 2,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-24 19:07:48+00:00"
-   },
-   {
-    "contributor": "poulok",
-    "prs_opened": 24,
-    "reviews_given": 86,
-    "merges_done": 20,
-    "issues_opened": 39,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-24 18:22:13+00:00"
-   },
-   {
-    "contributor": "artemananiev",
-    "prs_opened": 5,
-    "reviews_given": 54,
-    "merges_done": 5,
-    "issues_opened": 7,
-    "labels_applied": 37,
-    "repos_touched": 1,
-    "last_active": "2026-11-24 18:17:51+00:00"
-   },
-   {
-    "contributor": "timo0",
-    "prs_opened": 1,
-    "reviews_given": 5,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-24 18:07:21+00:00"
-   },
-   {
     "contributor": "mgarbs",
     "prs_opened": 2,
     "reviews_given": 13,
@@ -17093,16 +17323,6 @@
     "labels_applied": 0,
     "repos_touched": 1,
     "last_active": "2026-11-24 16:32:14+00:00"
-   },
-   {
-    "contributor": "stoyanov-st",
-    "prs_opened": 2,
-    "reviews_given": 13,
-    "merges_done": 2,
-    "issues_opened": 2,
-    "labels_applied": 3,
-    "repos_touched": 4,
-    "last_active": "2026-11-24 12:23:34+00:00"
    },
    {
     "contributor": "AntonioCeppellini",
@@ -17115,33 +17335,13 @@
     "last_active": "2026-11-24 07:56:07+00:00"
    },
    {
-    "contributor": "mhess-swl",
-    "prs_opened": 8,
-    "reviews_given": 79,
-    "merges_done": 9,
-    "issues_opened": 2,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-24 07:28:49+00:00"
-   },
-   {
-    "contributor": "Ndacyayisenga-droid",
-    "prs_opened": 3,
-    "reviews_given": 4,
-    "merges_done": 6,
-    "issues_opened": 1,
-    "labels_applied": 1,
-    "repos_touched": 3,
-    "last_active": "2026-11-24 06:02:01+00:00"
-   },
-   {
     "contributor": "akshat-lakhera",
-    "prs_opened": 7,
+    "prs_opened": 4,
     "reviews_given": 7,
     "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
-    "repos_touched": 5,
+    "repos_touched": 2,
     "last_active": "2026-11-24 05:46:32+00:00"
    },
    {
@@ -17149,20 +17349,10 @@
     "prs_opened": 4,
     "reviews_given": 0,
     "merges_done": 0,
-    "issues_opened": 5,
+    "issues_opened": 4,
     "labels_applied": 2,
-    "repos_touched": 7,
+    "repos_touched": 6,
     "last_active": "2026-11-23 21:57:53+00:00"
-   },
-   {
-    "contributor": "Jeffrey-morgan34",
-    "prs_opened": 3,
-    "reviews_given": 17,
-    "merges_done": 2,
-    "issues_opened": 7,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-23 19:00:45+00:00"
    },
    {
     "contributor": "Aditya123-bot-boop",
@@ -17195,36 +17385,6 @@
     "last_active": "2026-11-23 10:36:17+00:00"
    },
    {
-    "contributor": "MonaaEid",
-    "prs_opened": 1,
-    "reviews_given": 16,
-    "merges_done": 3,
-    "issues_opened": 1,
-    "labels_applied": 4,
-    "repos_touched": 1,
-    "last_active": "2026-11-21 19:08:39+00:00"
-   },
-   {
-    "contributor": "Kare100",
-    "prs_opened": 5,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 1,
-    "labels_applied": 1,
-    "repos_touched": 2,
-    "last_active": "2026-11-21 11:14:02+00:00"
-   },
-   {
-    "contributor": "anthony-swirldslabs",
-    "prs_opened": 19,
-    "reviews_given": 65,
-    "merges_done": 17,
-    "issues_opened": 15,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-20 23:39:46+00:00"
-   },
-   {
     "contributor": "georgi-l95",
     "prs_opened": 0,
     "reviews_given": 3,
@@ -17235,23 +17395,13 @@
     "last_active": "2026-11-20 21:20:11+00:00"
    },
    {
-    "contributor": "nirbosl",
-    "prs_opened": 15,
-    "reviews_given": 19,
-    "merges_done": 10,
-    "issues_opened": 8,
-    "labels_applied": 16,
-    "repos_touched": 1,
-    "last_active": "2026-11-20 20:08:16+00:00"
-   },
-   {
     "contributor": "jeromy-cannon",
     "prs_opened": 0,
-    "reviews_given": 39,
+    "reviews_given": 27,
     "merges_done": 1,
     "issues_opened": 0,
     "labels_applied": 0,
-    "repos_touched": 7,
+    "repos_touched": 5,
     "last_active": "2026-11-19 15:53:27+00:00"
    },
    {
@@ -17267,10 +17417,10 @@
    {
     "contributor": "berryware",
     "prs_opened": 11,
-    "reviews_given": 115,
-    "merges_done": 29,
-    "issues_opened": 8,
-    "labels_applied": 4,
+    "reviews_given": 97,
+    "merges_done": 17,
+    "issues_opened": 7,
+    "labels_applied": 5,
     "repos_touched": 1,
     "last_active": "2026-11-19 14:36:24+00:00"
    },
@@ -17296,23 +17446,13 @@
    },
    {
     "contributor": "imalygin",
-    "prs_opened": 16,
-    "reviews_given": 119,
-    "merges_done": 17,
-    "issues_opened": 25,
-    "labels_applied": 28,
+    "prs_opened": 13,
+    "reviews_given": 96,
+    "merges_done": 14,
+    "issues_opened": 23,
+    "labels_applied": 27,
     "repos_touched": 1,
     "last_active": "2026-11-19 05:21:42+00:00"
-   },
-   {
-    "contributor": "rockysingh",
-    "prs_opened": 11,
-    "reviews_given": 46,
-    "merges_done": 9,
-    "issues_opened": 9,
-    "labels_applied": 10,
-    "repos_touched": 1,
-    "last_active": "2026-11-18 23:49:17+00:00"
    },
    {
     "contributor": "kantorcodes",
@@ -17326,18 +17466,18 @@
    },
    {
     "contributor": "akugal",
-    "prs_opened": 7,
-    "reviews_given": 33,
-    "merges_done": 6,
-    "issues_opened": 7,
-    "labels_applied": 6,
+    "prs_opened": 6,
+    "reviews_given": 26,
+    "merges_done": 5,
+    "issues_opened": 6,
+    "labels_applied": 5,
     "repos_touched": 1,
     "last_active": "2026-11-17 19:23:24+00:00"
    },
    {
     "contributor": "joshmarinacci",
-    "prs_opened": 10,
-    "reviews_given": 30,
+    "prs_opened": 7,
+    "reviews_given": 25,
     "merges_done": 8,
     "issues_opened": 3,
     "labels_applied": 2,
@@ -17346,11 +17486,11 @@
    },
    {
     "contributor": "Nana-EC",
-    "prs_opened": 5,
-    "reviews_given": 79,
-    "merges_done": 15,
-    "issues_opened": 15,
-    "labels_applied": 12,
+    "prs_opened": 3,
+    "reviews_given": 54,
+    "merges_done": 12,
+    "issues_opened": 6,
+    "labels_applied": 3,
     "repos_touched": 2,
     "last_active": "2026-11-17 02:03:18+00:00"
    },
@@ -17377,7 +17517,7 @@
    {
     "contributor": "Cybr0",
     "prs_opened": 4,
-    "reviews_given": 9,
+    "reviews_given": 2,
     "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -17425,16 +17565,6 @@
     "last_active": "2026-11-15 11:23:32+00:00"
    },
    {
-    "contributor": "achintya2k5",
-    "prs_opened": 3,
-    "reviews_given": 2,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-13 14:12:26+00:00"
-   },
-   {
     "contributor": "armnkumar321-spec",
     "prs_opened": 1,
     "reviews_given": 0,
@@ -17463,16 +17593,6 @@
     "labels_applied": 0,
     "repos_touched": 1,
     "last_active": "2026-11-11 11:37:01+00:00"
-   },
-   {
-    "contributor": "Lemeri123",
-    "prs_opened": 8,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-11 10:06:58+00:00"
    },
    {
     "contributor": "radkomih",
@@ -17536,18 +17656,18 @@
    },
    {
     "contributor": "arturre",
-    "prs_opened": 1,
+    "prs_opened": 0,
     "reviews_given": 6,
     "merges_done": 0,
-    "issues_opened": 2,
+    "issues_opened": 1,
     "labels_applied": 0,
     "repos_touched": 2,
     "last_active": "2026-11-09 16:23:42+00:00"
    },
    {
     "contributor": "igor-kirichenko-DSR",
-    "prs_opened": 3,
-    "reviews_given": 62,
+    "prs_opened": 2,
+    "reviews_given": 24,
     "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -17746,23 +17866,13 @@
    },
    {
     "contributor": "BikramBiswas786",
-    "prs_opened": 15,
+    "prs_opened": 2,
     "reviews_given": 2,
     "merges_done": 0,
-    "issues_opened": 7,
+    "issues_opened": 2,
     "labels_applied": 0,
     "repos_touched": 2,
     "last_active": "2026-11-03 19:04:36+00:00"
-   },
-   {
-    "contributor": "anchit-goel",
-    "prs_opened": 1,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-03 17:25:09+00:00"
    },
    {
     "contributor": "Debrajx77",
@@ -17806,195 +17916,655 @@
    },
    {
     "contributor": "palSayan1000",
-    "prs_opened": 1,
+    "prs_opened": 0,
     "reviews_given": 3,
     "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
     "repos_touched": 1,
     "last_active": "2026-11-02 18:26:54+00:00"
-   },
-   {
-    "contributor": "subfallen",
-    "prs_opened": 0,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 1,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-02 02:05:13+00:00"
-   },
-   {
-    "contributor": "iron-prog",
-    "prs_opened": 1,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 1,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-01 20:01:09+00:00"
-   },
-   {
-    "contributor": "hidingmyname",
-    "prs_opened": 0,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 6,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-10-30 10:27:24+00:00"
-   },
-   {
-    "contributor": "tanmaynolkha",
-    "prs_opened": 1,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-10-28 14:23:29+00:00"
-   },
-   {
-    "contributor": "fusenning119",
-    "prs_opened": 1,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-10-28 09:00:23+00:00"
    }
   ],
   "365d": [
    {
-    "contributor": "viniciusjssouza",
-    "prs_opened": 37,
-    "reviews_given": 313,
-    "merges_done": 20,
-    "issues_opened": 24,
-    "labels_applied": 21,
-    "repos_touched": 4,
-    "last_active": "2026-11-26 18:45:25+00:00"
-   },
-   {
-    "contributor": "deshmukhpranali",
-    "prs_opened": 217,
-    "reviews_given": 118,
-    "merges_done": 155,
-    "issues_opened": 113,
-    "labels_applied": 197,
-    "repos_touched": 6,
-    "last_active": "2026-11-26 18:44:37+00:00"
-   },
-   {
-    "contributor": "petreze",
-    "prs_opened": 166,
-    "reviews_given": 589,
-    "merges_done": 129,
-    "issues_opened": 58,
-    "labels_applied": 23,
-    "repos_touched": 2,
-    "last_active": "2026-11-26 18:01:14+00:00"
-   },
-   {
-    "contributor": "svienot",
-    "prs_opened": 84,
-    "reviews_given": 400,
-    "merges_done": 399,
-    "issues_opened": 36,
-    "labels_applied": 45,
-    "repos_touched": 3,
-    "last_active": "2026-11-26 17:48:36+00:00"
-   },
-   {
-    "contributor": "gkozyryatskyy",
-    "prs_opened": 52,
-    "reviews_given": 341,
-    "merges_done": 22,
-    "issues_opened": 46,
-    "labels_applied": 48,
-    "repos_touched": 6,
-    "last_active": "2026-11-26 17:33:33+00:00"
-   },
-   {
-    "contributor": "ericleponner",
-    "prs_opened": 12,
-    "reviews_given": 92,
-    "merges_done": 51,
-    "issues_opened": 8,
-    "labels_applied": 9,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 17:29:20+00:00"
-   },
-   {
-    "contributor": "netopyr",
-    "prs_opened": 271,
-    "reviews_given": 529,
-    "merges_done": 238,
-    "issues_opened": 328,
-    "labels_applied": 28,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 17:18:32+00:00"
-   },
-   {
-    "contributor": "Medhansh-741",
-    "prs_opened": 6,
-    "reviews_given": 2,
+    "contributor": "devxsubh",
+    "prs_opened": 7,
+    "reviews_given": 6,
     "merges_done": 0,
-    "issues_opened": 2,
+    "issues_opened": 5,
     "labels_applied": 0,
     "repos_touched": 2,
-    "last_active": "2026-11-26 16:39:43+00:00"
+    "last_active": "2026-12-02 06:35:23+00:00"
+   },
+   {
+    "contributor": "jsync-swirlds",
+    "prs_opened": 46,
+    "reviews_given": 2370,
+    "merges_done": 106,
+    "issues_opened": 80,
+    "labels_applied": 28,
+    "repos_touched": 10,
+    "last_active": "2026-12-02 02:14:11+00:00"
+   },
+   {
+    "contributor": "kutluhaneth46",
+    "prs_opened": 9,
+    "reviews_given": 8,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 2,
+    "last_active": "2026-12-02 00:01:09+00:00"
+   },
+   {
+    "contributor": "aceppaluni",
+    "prs_opened": 125,
+    "reviews_given": 749,
+    "merges_done": 165,
+    "issues_opened": 156,
+    "labels_applied": 222,
+    "repos_touched": 12,
+    "last_active": "2026-12-01 23:06:08+00:00"
+   },
+   {
+    "contributor": "AlfredoG87",
+    "prs_opened": 176,
+    "reviews_given": 1383,
+    "merges_done": 380,
+    "issues_opened": 243,
+    "labels_applied": 343,
+    "repos_touched": 7,
+    "last_active": "2026-12-01 22:54:59+00:00"
+   },
+   {
+    "contributor": "aderevets",
+    "prs_opened": 128,
+    "reviews_given": 183,
+    "merges_done": 79,
+    "issues_opened": 45,
+    "labels_applied": 18,
+    "repos_touched": 3,
+    "last_active": "2026-12-01 22:27:26+00:00"
+   },
+   {
+    "contributor": "manishdait",
+    "prs_opened": 123,
+    "reviews_given": 1372,
+    "merges_done": 294,
+    "issues_opened": 159,
+    "labels_applied": 299,
+    "repos_touched": 10,
+    "last_active": "2026-12-01 22:21:00+00:00"
    },
    {
     "contributor": "steven-sheehy",
-    "prs_opened": 231,
+    "prs_opened": 229,
     "reviews_given": 1814,
-    "merges_done": 1084,
-    "issues_opened": 121,
-    "labels_applied": 401,
+    "merges_done": 1076,
+    "issues_opened": 119,
+    "labels_applied": 395,
     "repos_touched": 11,
-    "last_active": "2026-11-26 16:05:37+00:00"
+    "last_active": "2026-12-01 22:15:39+00:00"
+   },
+   {
+    "contributor": "akdev",
+    "prs_opened": 41,
+    "reviews_given": 134,
+    "merges_done": 17,
+    "issues_opened": 10,
+    "labels_applied": 10,
+    "repos_touched": 3,
+    "last_active": "2026-12-01 21:42:34+00:00"
+   },
+   {
+    "contributor": "rbarker-dev",
+    "prs_opened": 169,
+    "reviews_given": 765,
+    "merges_done": 241,
+    "issues_opened": 152,
+    "labels_applied": 200,
+    "repos_touched": 34,
+    "last_active": "2026-12-01 21:38:53+00:00"
    },
    {
     "contributor": "bilyana-gospodinova",
-    "prs_opened": 117,
-    "reviews_given": 778,
+    "prs_opened": 116,
+    "reviews_given": 774,
     "merges_done": 24,
-    "issues_opened": 42,
-    "labels_applied": 86,
+    "issues_opened": 41,
+    "labels_applied": 84,
     "repos_touched": 4,
-    "last_active": "2026-11-26 15:58:02+00:00"
+    "last_active": "2026-12-01 21:33:08+00:00"
+   },
+   {
+    "contributor": "xin-hedera",
+    "prs_opened": 244,
+    "reviews_given": 1073,
+    "merges_done": 369,
+    "issues_opened": 115,
+    "labels_applied": 232,
+    "repos_touched": 8,
+    "last_active": "2026-12-01 21:31:19+00:00"
+   },
+   {
+    "contributor": "alex-kuzmin-hg",
+    "prs_opened": 56,
+    "reviews_given": 117,
+    "merges_done": 48,
+    "issues_opened": 153,
+    "labels_applied": 52,
+    "repos_touched": 4,
+    "last_active": "2026-12-01 21:27:58+00:00"
+   },
+   {
+    "contributor": "brunodam",
+    "prs_opened": 6,
+    "reviews_given": 41,
+    "merges_done": 4,
+    "issues_opened": 7,
+    "labels_applied": 1,
+    "repos_touched": 11,
+    "last_active": "2026-12-01 21:20:16+00:00"
+   },
+   {
+    "contributor": "rockysingh",
+    "prs_opened": 131,
+    "reviews_given": 489,
+    "merges_done": 69,
+    "issues_opened": 143,
+    "labels_applied": 191,
+    "repos_touched": 5,
+    "last_active": "2026-12-01 20:58:17+00:00"
+   },
+   {
+    "contributor": "nathanklick",
+    "prs_opened": 53,
+    "reviews_given": 132,
+    "merges_done": 52,
+    "issues_opened": 8,
+    "labels_applied": 8,
+    "repos_touched": 16,
+    "last_active": "2026-12-01 20:34:59+00:00"
+   },
+   {
+    "contributor": "tinker-michaelj",
+    "prs_opened": 141,
+    "reviews_given": 371,
+    "merges_done": 91,
+    "issues_opened": 101,
+    "labels_applied": 9,
+    "repos_touched": 8,
+    "last_active": "2026-12-01 20:30:38+00:00"
+   },
+   {
+    "contributor": "ashumahajan",
+    "prs_opened": 56,
+    "reviews_given": 153,
+    "merges_done": 29,
+    "issues_opened": 16,
+    "labels_applied": 25,
+    "repos_touched": 3,
+    "last_active": "2026-12-01 20:25:10+00:00"
    },
    {
     "contributor": "IvanKavaldzhiev",
-    "prs_opened": 88,
-    "reviews_given": 811,
+    "prs_opened": 91,
+    "reviews_given": 813,
     "merges_done": 17,
     "issues_opened": 35,
     "labels_applied": 69,
     "repos_touched": 3,
-    "last_active": "2026-11-26 15:17:56+00:00"
+    "last_active": "2026-12-01 19:47:02+00:00"
+   },
+   {
+    "contributor": "anthony-swirldslabs",
+    "prs_opened": 122,
+    "reviews_given": 558,
+    "merges_done": 112,
+    "issues_opened": 133,
+    "labels_applied": 0,
+    "repos_touched": 5,
+    "last_active": "2026-12-01 18:58:24+00:00"
+   },
+   {
+    "contributor": "poulok",
+    "prs_opened": 192,
+    "reviews_given": 828,
+    "merges_done": 166,
+    "issues_opened": 226,
+    "labels_applied": 94,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 18:54:13+00:00"
+   },
+   {
+    "contributor": "petreze",
+    "prs_opened": 168,
+    "reviews_given": 606,
+    "merges_done": 130,
+    "issues_opened": 58,
+    "labels_applied": 23,
+    "repos_touched": 3,
+    "last_active": "2026-12-01 18:28:58+00:00"
+   },
+   {
+    "contributor": "Neeharika-Sompalli",
+    "prs_opened": 115,
+    "reviews_given": 545,
+    "merges_done": 74,
+    "issues_opened": 39,
+    "labels_applied": 8,
+    "repos_touched": 4,
+    "last_active": "2026-12-01 18:27:02+00:00"
    },
    {
     "contributor": "ibankov",
-    "prs_opened": 145,
-    "reviews_given": 506,
-    "merges_done": 120,
+    "prs_opened": 148,
+    "reviews_given": 510,
+    "merges_done": 123,
     "issues_opened": 18,
     "labels_applied": 12,
     "repos_touched": 4,
-    "last_active": "2026-11-26 14:00:07+00:00"
+    "last_active": "2026-12-01 18:06:52+00:00"
+   },
+   {
+    "contributor": "thenswan",
+    "prs_opened": 58,
+    "reviews_given": 761,
+    "merges_done": 43,
+    "issues_opened": 53,
+    "labels_applied": 59,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 17:53:43+00:00"
+   },
+   {
+    "contributor": "Jeffrey-morgan34",
+    "prs_opened": 19,
+    "reviews_given": 67,
+    "merges_done": 7,
+    "issues_opened": 78,
+    "labels_applied": 14,
+    "repos_touched": 4,
+    "last_active": "2026-12-01 17:22:04+00:00"
+   },
+   {
+    "contributor": "svienot",
+    "prs_opened": 87,
+    "reviews_given": 406,
+    "merges_done": 406,
+    "issues_opened": 36,
+    "labels_applied": 45,
+    "repos_touched": 3,
+    "last_active": "2026-12-01 17:18:22+00:00"
+   },
+   {
+    "contributor": "ericleponner",
+    "prs_opened": 18,
+    "reviews_given": 97,
+    "merges_done": 53,
+    "issues_opened": 8,
+    "labels_applied": 9,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 17:17:37+00:00"
+   },
+   {
+    "contributor": "deshmukhpranali",
+    "prs_opened": 218,
+    "reviews_given": 125,
+    "merges_done": 155,
+    "issues_opened": 113,
+    "labels_applied": 197,
+    "repos_touched": 6,
+    "last_active": "2026-12-01 16:38:15+00:00"
+   },
+   {
+    "contributor": "derektriley",
+    "prs_opened": 149,
+    "reviews_given": 487,
+    "merges_done": 78,
+    "issues_opened": 199,
+    "labels_applied": 52,
+    "repos_touched": 6,
+    "last_active": "2026-12-01 16:35:36+00:00"
+   },
+   {
+    "contributor": "mhess-swl",
+    "prs_opened": 71,
+    "reviews_given": 626,
+    "merges_done": 56,
+    "issues_opened": 41,
+    "labels_applied": 15,
+    "repos_touched": 3,
+    "last_active": "2026-12-01 16:30:26+00:00"
+   },
+   {
+    "contributor": "timfn-hg",
+    "prs_opened": 47,
+    "reviews_given": 281,
+    "merges_done": 35,
+    "issues_opened": 28,
+    "labels_applied": 1,
+    "repos_touched": 4,
+    "last_active": "2026-12-01 15:46:57+00:00"
+   },
+   {
+    "contributor": "popowycz",
+    "prs_opened": 0,
+    "reviews_given": 3,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 15:35:16+00:00"
+   },
+   {
+    "contributor": "Ivo-Yankov",
+    "prs_opened": 197,
+    "reviews_given": 205,
+    "merges_done": 21,
+    "issues_opened": 85,
+    "labels_applied": 172,
+    "repos_touched": 11,
+    "last_active": "2026-12-01 15:10:17+00:00"
+   },
+   {
+    "contributor": "ivannov",
+    "prs_opened": 85,
+    "reviews_given": 312,
+    "merges_done": 44,
+    "issues_opened": 73,
+    "labels_applied": 193,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 15:08:00+00:00"
+   },
+   {
+    "contributor": "jan-milenkov",
+    "prs_opened": 115,
+    "reviews_given": 1263,
+    "merges_done": 452,
+    "issues_opened": 94,
+    "labels_applied": 184,
+    "repos_touched": 7,
+    "last_active": "2026-12-01 14:48:51+00:00"
+   },
+   {
+    "contributor": "martingeorgiev1",
+    "prs_opened": 51,
+    "reviews_given": 187,
+    "merges_done": 0,
+    "issues_opened": 18,
+    "labels_applied": 25,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 14:42:40+00:00"
+   },
+   {
+    "contributor": "ValentinVPK",
+    "prs_opened": 45,
+    "reviews_given": 237,
+    "merges_done": 59,
+    "issues_opened": 48,
+    "labels_applied": 47,
+    "repos_touched": 4,
+    "last_active": "2026-12-01 14:27:37+00:00"
+   },
+   {
+    "contributor": "gkozyryatskyy",
+    "prs_opened": 53,
+    "reviews_given": 344,
+    "merges_done": 23,
+    "issues_opened": 45,
+    "labels_applied": 51,
+    "repos_touched": 6,
+    "last_active": "2026-12-01 14:27:01+00:00"
+   },
+   {
+    "contributor": "Dosik13",
+    "prs_opened": 61,
+    "reviews_given": 224,
+    "merges_done": 166,
+    "issues_opened": 28,
+    "labels_applied": 12,
+    "repos_touched": 8,
+    "last_active": "2026-12-01 14:07:45+00:00"
+   },
+   {
+    "contributor": "stoyanov-st",
+    "prs_opened": 44,
+    "reviews_given": 250,
+    "merges_done": 35,
+    "issues_opened": 12,
+    "labels_applied": 13,
+    "repos_touched": 7,
+    "last_active": "2026-12-01 14:02:56+00:00"
+   },
+   {
+    "contributor": "Adityarya11",
+    "prs_opened": 38,
+    "reviews_given": 58,
+    "merges_done": 1,
+    "issues_opened": 8,
+    "labels_applied": 15,
+    "repos_touched": 3,
+    "last_active": "2026-12-01 13:59:59+00:00"
    },
    {
     "contributor": "Fantomasa",
     "prs_opened": 205,
-    "reviews_given": 693,
-    "merges_done": 419,
+    "reviews_given": 708,
+    "merges_done": 427,
     "issues_opened": 109,
     "labels_applied": 174,
+    "repos_touched": 15,
+    "last_active": "2026-12-01 13:54:30+00:00"
+   },
+   {
+    "contributor": "ata-nas",
+    "prs_opened": 54,
+    "reviews_given": 994,
+    "merges_done": 45,
+    "issues_opened": 101,
+    "labels_applied": 233,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 13:18:28+00:00"
+   },
+   {
+    "contributor": "timo0",
+    "prs_opened": 28,
+    "reviews_given": 65,
+    "merges_done": 11,
+    "issues_opened": 10,
+    "labels_applied": 0,
+    "repos_touched": 4,
+    "last_active": "2026-12-01 13:16:06+00:00"
+   },
+   {
+    "contributor": "netopyr",
+    "prs_opened": 276,
+    "reviews_given": 530,
+    "merges_done": 240,
+    "issues_opened": 328,
+    "labels_applied": 27,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 13:15:03+00:00"
+   },
+   {
+    "contributor": "tgntr",
+    "prs_opened": 39,
+    "reviews_given": 117,
+    "merges_done": 23,
+    "issues_opened": 23,
+    "labels_applied": 41,
+    "repos_touched": 2,
+    "last_active": "2026-12-01 13:10:16+00:00"
+   },
+   {
+    "contributor": "Ferparishuertas",
+    "prs_opened": 23,
+    "reviews_given": 269,
+    "merges_done": 22,
+    "issues_opened": 107,
+    "labels_applied": 36,
+    "repos_touched": 8,
+    "last_active": "2026-12-01 12:46:26+00:00"
+   },
+   {
+    "contributor": "danielmarv",
+    "prs_opened": 109,
+    "reviews_given": 435,
+    "merges_done": 223,
+    "issues_opened": 50,
+    "labels_applied": 82,
+    "repos_touched": 18,
+    "last_active": "2026-12-01 12:25:30+00:00"
+   },
+   {
+    "contributor": "ruslanvelkov-beep",
+    "prs_opened": 44,
+    "reviews_given": 113,
+    "merges_done": 0,
+    "issues_opened": 1,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-12-01 12:04:13+00:00"
+   },
+   {
+    "contributor": "ddeskov-limechain",
+    "prs_opened": 191,
+    "reviews_given": 326,
+    "merges_done": 59,
+    "issues_opened": 171,
+    "labels_applied": 54,
     "repos_touched": 14,
-    "last_active": "2026-11-26 13:42:34+00:00"
+    "last_active": "2026-12-01 11:00:37+00:00"
+   },
+   {
+    "contributor": "abies",
+    "prs_opened": 81,
+    "reviews_given": 347,
+    "merges_done": 67,
+    "issues_opened": 73,
+    "labels_applied": 2,
+    "repos_touched": 3,
+    "last_active": "2026-12-01 10:51:57+00:00"
+   },
+   {
+    "contributor": "AlexanderShenshin",
+    "prs_opened": 51,
+    "reviews_given": 188,
+    "merges_done": 162,
+    "issues_opened": 4,
+    "labels_applied": 2,
+    "repos_touched": 9,
+    "last_active": "2026-12-01 08:56:55+00:00"
+   },
+   {
+    "contributor": "mustafauzunn",
+    "prs_opened": 78,
+    "reviews_given": 345,
+    "merges_done": 286,
+    "issues_opened": 96,
+    "labels_applied": 50,
+    "repos_touched": 14,
+    "last_active": "2026-12-01 08:03:10+00:00"
+   },
+   {
+    "contributor": "artemananiev",
+    "prs_opened": 48,
+    "reviews_given": 825,
+    "merges_done": 39,
+    "issues_opened": 118,
+    "labels_applied": 378,
+    "repos_touched": 3,
+    "last_active": "2026-12-01 00:20:53+00:00"
+   },
+   {
+    "contributor": "viniciusjssouza",
+    "prs_opened": 37,
+    "reviews_given": 346,
+    "merges_done": 21,
+    "issues_opened": 24,
+    "labels_applied": 21,
+    "repos_touched": 4,
+    "last_active": "2026-11-30 23:27:22+00:00"
+   },
+   {
+    "contributor": "JivkoKelchev",
+    "prs_opened": 45,
+    "reviews_given": 129,
+    "merges_done": 16,
+    "issues_opened": 3,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-30 22:18:08+00:00"
+   },
+   {
+    "contributor": "MonaaEid",
+    "prs_opened": 37,
+    "reviews_given": 281,
+    "merges_done": 50,
+    "issues_opened": 28,
+    "labels_applied": 56,
+    "repos_touched": 5,
+    "last_active": "2026-11-30 22:07:52+00:00"
+   },
+   {
+    "contributor": "nirbosl",
+    "prs_opened": 74,
+    "reviews_given": 59,
+    "merges_done": 34,
+    "issues_opened": 36,
+    "labels_applied": 68,
+    "repos_touched": 1,
+    "last_active": "2026-11-30 20:04:45+00:00"
+   },
+   {
+    "contributor": "waterbo",
+    "prs_opened": 0,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 1,
+    "labels_applied": 1,
+    "repos_touched": 1,
+    "last_active": "2026-11-30 19:04:17+00:00"
+   },
+   {
+    "contributor": "achintya2k5",
+    "prs_opened": 23,
+    "reviews_given": 13,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 3,
+    "last_active": "2026-11-30 16:44:03+00:00"
+   },
+   {
+    "contributor": "maptuhec",
+    "prs_opened": 4,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-30 16:14:11+00:00"
+   },
+   {
+    "contributor": "sdimitrov9",
+    "prs_opened": 91,
+    "reviews_given": 327,
+    "merges_done": 0,
+    "issues_opened": 6,
+    "labels_applied": 12,
+    "repos_touched": 1,
+    "last_active": "2026-11-30 16:00:05+00:00"
+   },
+   {
+    "contributor": "Kare100",
+    "prs_opened": 6,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 2,
+    "labels_applied": 2,
+    "repos_touched": 2,
+    "last_active": "2026-11-30 12:07:40+00:00"
    },
    {
     "contributor": "github-advanced-security",
@@ -18004,87 +18574,137 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "repos_touched": 15,
-    "last_active": "2026-11-26 13:42:25+00:00"
+    "last_active": "2026-11-30 09:00:17+00:00"
    },
    {
-    "contributor": "Ivo-Yankov",
-    "prs_opened": 196,
-    "reviews_given": 201,
-    "merges_done": 21,
-    "issues_opened": 84,
-    "labels_applied": 169,
-    "repos_touched": 11,
-    "last_active": "2026-11-26 13:40:34+00:00"
+    "contributor": "anchit-goel",
+    "prs_opened": 15,
+    "reviews_given": 7,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-29 18:12:23+00:00"
    },
    {
-    "contributor": "ivannov",
-    "prs_opened": 84,
-    "reviews_given": 307,
-    "merges_done": 44,
-    "issues_opened": 73,
-    "labels_applied": 193,
-    "repos_touched": 2,
-    "last_active": "2026-11-26 13:32:25+00:00"
+    "contributor": "Ndacyayisenga-droid",
+    "prs_opened": 50,
+    "reviews_given": 183,
+    "merges_done": 109,
+    "issues_opened": 32,
+    "labels_applied": 34,
+    "repos_touched": 9,
+    "last_active": "2026-11-29 11:16:40+00:00"
    },
    {
-    "contributor": "tgntr",
-    "prs_opened": 37,
-    "reviews_given": 115,
-    "merges_done": 23,
-    "issues_opened": 21,
-    "labels_applied": 39,
-    "repos_touched": 2,
-    "last_active": "2026-11-26 13:09:04+00:00"
+    "contributor": "Neurone",
+    "prs_opened": 18,
+    "reviews_given": 30,
+    "merges_done": 1,
+    "issues_opened": 14,
+    "labels_applied": 14,
+    "repos_touched": 10,
+    "last_active": "2026-11-29 11:07:51+00:00"
+   },
+   {
+    "contributor": "hendrikebbers",
+    "prs_opened": 89,
+    "reviews_given": 255,
+    "merges_done": 102,
+    "issues_opened": 28,
+    "labels_applied": 8,
+    "repos_touched": 21,
+    "last_active": "2026-11-29 10:36:38+00:00"
+   },
+   {
+    "contributor": "mayanksinha17",
+    "prs_opened": 17,
+    "reviews_given": 30,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 4,
+    "last_active": "2026-11-28 18:55:52+00:00"
+   },
+   {
+    "contributor": "hidingmyname",
+    "prs_opened": 1,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 6,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-28 08:43:51+00:00"
+   },
+   {
+    "contributor": "adityamukesh",
+    "prs_opened": 1,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-27 17:38:44+00:00"
+   },
+   {
+    "contributor": "Vineet-Tripathi21",
+    "prs_opened": 1,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-27 17:24:21+00:00"
+   },
+   {
+    "contributor": "RupeshMaster",
+    "prs_opened": 0,
+    "reviews_given": 1,
+    "merges_done": 0,
+    "issues_opened": 3,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-27 16:48:24+00:00"
+   },
+   {
+    "contributor": "Lemeri123",
+    "prs_opened": 18,
+    "reviews_given": 1,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
+    "last_active": "2026-11-27 14:59:04+00:00"
    },
    {
     "contributor": "natanasow",
-    "prs_opened": 91,
-    "reviews_given": 713,
+    "prs_opened": 92,
+    "reviews_given": 702,
     "merges_done": 172,
-    "issues_opened": 61,
-    "labels_applied": 81,
+    "issues_opened": 63,
+    "labels_applied": 83,
     "repos_touched": 4,
-    "last_active": "2026-11-26 13:07:19+00:00"
+    "last_active": "2026-11-27 13:42:21+00:00"
    },
    {
-    "contributor": "ata-nas",
-    "prs_opened": 54,
-    "reviews_given": 991,
-    "merges_done": 45,
-    "issues_opened": 99,
-    "labels_applied": 226,
+    "contributor": "Dhie-boop",
+    "prs_opened": 4,
+    "reviews_given": 4,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
     "repos_touched": 1,
-    "last_active": "2026-11-26 12:11:01+00:00"
+    "last_active": "2026-11-27 12:06:52+00:00"
    },
    {
-    "contributor": "Ferparishuertas",
-    "prs_opened": 24,
-    "reviews_given": 269,
-    "merges_done": 23,
-    "issues_opened": 108,
-    "labels_applied": 37,
-    "repos_touched": 8,
-    "last_active": "2026-11-26 11:40:50+00:00"
-   },
-   {
-    "contributor": "ValentinVPK",
-    "prs_opened": 43,
-    "reviews_given": 231,
-    "merges_done": 58,
-    "issues_opened": 47,
-    "labels_applied": 46,
-    "repos_touched": 4,
-    "last_active": "2026-11-26 11:38:28+00:00"
-   },
-   {
-    "contributor": "abies",
-    "prs_opened": 80,
-    "reviews_given": 341,
-    "merges_done": 66,
-    "issues_opened": 75,
-    "labels_applied": 2,
-    "repos_touched": 3,
-    "last_active": "2026-11-26 10:53:55+00:00"
+    "contributor": "Medhansh-741",
+    "prs_opened": 9,
+    "reviews_given": 2,
+    "merges_done": 0,
+    "issues_opened": 2,
+    "labels_applied": 0,
+    "repos_touched": 2,
+    "last_active": "2026-11-27 09:52:00+00:00"
    },
    {
     "contributor": "leninmehedy",
@@ -18097,214 +18717,14 @@
     "last_active": "2026-11-26 10:42:36+00:00"
    },
    {
-    "contributor": "JivkoKelchev",
-    "prs_opened": 45,
-    "reviews_given": 106,
-    "merges_done": 17,
-    "issues_opened": 2,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 10:12:42+00:00"
-   },
-   {
-    "contributor": "manishdait",
-    "prs_opened": 124,
-    "reviews_given": 1373,
-    "merges_done": 293,
-    "issues_opened": 160,
-    "labels_applied": 299,
-    "repos_touched": 10,
-    "last_active": "2026-11-26 10:06:55+00:00"
-   },
-   {
-    "contributor": "jan-milenkov",
-    "prs_opened": 113,
-    "reviews_given": 1238,
-    "merges_done": 432,
-    "issues_opened": 94,
-    "labels_applied": 172,
-    "repos_touched": 7,
-    "last_active": "2026-11-26 09:45:38+00:00"
-   },
-   {
-    "contributor": "maptuhec",
-    "prs_opened": 3,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 09:28:35+00:00"
-   },
-   {
     "contributor": "exploreriii",
-    "prs_opened": 146,
-    "reviews_given": 1888,
-    "merges_done": 564,
-    "issues_opened": 569,
-    "labels_applied": 1180,
+    "prs_opened": 141,
+    "reviews_given": 1857,
+    "merges_done": 557,
+    "issues_opened": 558,
+    "labels_applied": 1162,
     "repos_touched": 17,
     "last_active": "2026-11-26 08:53:55+00:00"
-   },
-   {
-    "contributor": "sdimitrov9",
-    "prs_opened": 91,
-    "reviews_given": 328,
-    "merges_done": 0,
-    "issues_opened": 6,
-    "labels_applied": 12,
-    "repos_touched": 1,
-    "last_active": "2026-11-26 06:39:34+00:00"
-   },
-   {
-    "contributor": "xin-hedera",
-    "prs_opened": 241,
-    "reviews_given": 1073,
-    "merges_done": 361,
-    "issues_opened": 115,
-    "labels_applied": 232,
-    "repos_touched": 8,
-    "last_active": "2026-11-26 05:37:39+00:00"
-   },
-   {
-    "contributor": "devxsubh",
-    "prs_opened": 6,
-    "reviews_given": 6,
-    "merges_done": 0,
-    "issues_opened": 3,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-26 05:21:50+00:00"
-   },
-   {
-    "contributor": "nathanklick",
-    "prs_opened": 50,
-    "reviews_given": 133,
-    "merges_done": 50,
-    "issues_opened": 8,
-    "labels_applied": 8,
-    "repos_touched": 16,
-    "last_active": "2026-11-26 02:21:29+00:00"
-   },
-   {
-    "contributor": "derektriley",
-    "prs_opened": 149,
-    "reviews_given": 489,
-    "merges_done": 79,
-    "issues_opened": 198,
-    "labels_applied": 52,
-    "repos_touched": 6,
-    "last_active": "2026-11-26 01:58:03+00:00"
-   },
-   {
-    "contributor": "AlfredoG87",
-    "prs_opened": 177,
-    "reviews_given": 1372,
-    "merges_done": 382,
-    "issues_opened": 239,
-    "labels_applied": 328,
-    "repos_touched": 7,
-    "last_active": "2026-11-25 23:47:27+00:00"
-   },
-   {
-    "contributor": "alex-kuzmin-hg",
-    "prs_opened": 56,
-    "reviews_given": 116,
-    "merges_done": 48,
-    "issues_opened": 151,
-    "labels_applied": 52,
-    "repos_touched": 4,
-    "last_active": "2026-11-25 23:38:30+00:00"
-   },
-   {
-    "contributor": "AlexanderShenshin",
-    "prs_opened": 51,
-    "reviews_given": 186,
-    "merges_done": 160,
-    "issues_opened": 4,
-    "labels_applied": 2,
-    "repos_touched": 9,
-    "last_active": "2026-11-25 22:51:13+00:00"
-   },
-   {
-    "contributor": "brunodam",
-    "prs_opened": 6,
-    "reviews_given": 38,
-    "merges_done": 4,
-    "issues_opened": 7,
-    "labels_applied": 1,
-    "repos_touched": 11,
-    "last_active": "2026-11-25 22:15:31+00:00"
-   },
-   {
-    "contributor": "aderevets",
-    "prs_opened": 129,
-    "reviews_given": 183,
-    "merges_done": 78,
-    "issues_opened": 45,
-    "labels_applied": 18,
-    "repos_touched": 3,
-    "last_active": "2026-11-25 21:34:13+00:00"
-   },
-   {
-    "contributor": "akdev",
-    "prs_opened": 41,
-    "reviews_given": 134,
-    "merges_done": 17,
-    "issues_opened": 10,
-    "labels_applied": 10,
-    "repos_touched": 3,
-    "last_active": "2026-11-25 21:29:03+00:00"
-   },
-   {
-    "contributor": "ashumahajan",
-    "prs_opened": 58,
-    "reviews_given": 152,
-    "merges_done": 29,
-    "issues_opened": 16,
-    "labels_applied": 25,
-    "repos_touched": 3,
-    "last_active": "2026-11-25 21:22:02+00:00"
-   },
-   {
-    "contributor": "rbarker-dev",
-    "prs_opened": 168,
-    "reviews_given": 756,
-    "merges_done": 238,
-    "issues_opened": 150,
-    "labels_applied": 201,
-    "repos_touched": 34,
-    "last_active": "2026-11-25 21:03:16+00:00"
-   },
-   {
-    "contributor": "ruslanvelkov-beep",
-    "prs_opened": 42,
-    "reviews_given": 113,
-    "merges_done": 0,
-    "issues_opened": 1,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-25 20:28:36+00:00"
-   },
-   {
-    "contributor": "Neurone",
-    "prs_opened": 18,
-    "reviews_given": 29,
-    "merges_done": 0,
-    "issues_opened": 15,
-    "labels_applied": 15,
-    "repos_touched": 10,
-    "last_active": "2026-11-25 19:37:09+00:00"
-   },
-   {
-    "contributor": "jsync-swirlds",
-    "prs_opened": 47,
-    "reviews_given": 2369,
-    "merges_done": 105,
-    "issues_opened": 80,
-    "labels_applied": 28,
-    "repos_touched": 10,
-    "last_active": "2026-11-25 19:33:26+00:00"
    },
    {
     "contributor": "mxtartaglia-sl",
@@ -18315,26 +18735,6 @@
     "labels_applied": 0,
     "repos_touched": 1,
     "last_active": "2026-11-25 19:06:21+00:00"
-   },
-   {
-    "contributor": "mayanksinha17",
-    "prs_opened": 16,
-    "reviews_given": 30,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 3,
-    "last_active": "2026-11-25 18:41:48+00:00"
-   },
-   {
-    "contributor": "timfn-hg",
-    "prs_opened": 48,
-    "reviews_given": 276,
-    "merges_done": 35,
-    "issues_opened": 28,
-    "labels_applied": 1,
-    "repos_touched": 4,
-    "last_active": "2026-11-25 18:26:16+00:00"
    },
    {
     "contributor": "ayushkrsingh946",
@@ -18349,7 +18749,7 @@
    {
     "contributor": "JeffreyDallas",
     "prs_opened": 366,
-    "reviews_given": 1157,
+    "reviews_given": 1156,
     "merges_done": 62,
     "issues_opened": 323,
     "labels_applied": 551,
@@ -18377,26 +18777,6 @@
     "last_active": "2026-11-25 15:28:17+00:00"
    },
    {
-    "contributor": "danielmarv",
-    "prs_opened": 108,
-    "reviews_given": 427,
-    "merges_done": 216,
-    "issues_opened": 50,
-    "labels_applied": 82,
-    "repos_touched": 18,
-    "last_active": "2026-11-25 15:23:30+00:00"
-   },
-   {
-    "contributor": "hendrikebbers",
-    "prs_opened": 92,
-    "reviews_given": 255,
-    "merges_done": 102,
-    "issues_opened": 28,
-    "labels_applied": 8,
-    "repos_touched": 21,
-    "last_active": "2026-11-25 15:12:01+00:00"
-   },
-   {
     "contributor": "MFA-G",
     "prs_opened": 2,
     "reviews_given": 0,
@@ -18408,73 +18788,13 @@
    },
    {
     "contributor": "AlexKehayov",
-    "prs_opened": 124,
-    "reviews_given": 123,
+    "prs_opened": 123,
+    "reviews_given": 122,
     "merges_done": 97,
     "issues_opened": 57,
     "labels_applied": 43,
     "repos_touched": 1,
     "last_active": "2026-11-25 14:11:05+00:00"
-   },
-   {
-    "contributor": "martingeorgiev1",
-    "prs_opened": 50,
-    "reviews_given": 173,
-    "merges_done": 0,
-    "issues_opened": 17,
-    "labels_applied": 23,
-    "repos_touched": 2,
-    "last_active": "2026-11-25 13:50:11+00:00"
-   },
-   {
-    "contributor": "ddeskov-limechain",
-    "prs_opened": 188,
-    "reviews_given": 324,
-    "merges_done": 57,
-    "issues_opened": 171,
-    "labels_applied": 54,
-    "repos_touched": 14,
-    "last_active": "2026-11-25 13:46:17+00:00"
-   },
-   {
-    "contributor": "mustafauzunn",
-    "prs_opened": 79,
-    "reviews_given": 339,
-    "merges_done": 280,
-    "issues_opened": 96,
-    "labels_applied": 50,
-    "repos_touched": 14,
-    "last_active": "2026-11-25 12:42:10+00:00"
-   },
-   {
-    "contributor": "Dosik13",
-    "prs_opened": 61,
-    "reviews_given": 220,
-    "merges_done": 164,
-    "issues_opened": 28,
-    "labels_applied": 12,
-    "repos_touched": 8,
-    "last_active": "2026-11-25 09:59:06+00:00"
-   },
-   {
-    "contributor": "kutluhaneth46",
-    "prs_opened": 8,
-    "reviews_given": 7,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-25 09:41:47+00:00"
-   },
-   {
-    "contributor": "Dhie-boop",
-    "prs_opened": 3,
-    "reviews_given": 3,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-25 09:29:21+00:00"
    },
    {
     "contributor": "GarvSaxena",
@@ -18497,16 +18817,6 @@
     "last_active": "2026-11-25 07:40:14+00:00"
    },
    {
-    "contributor": "aceppaluni",
-    "prs_opened": 125,
-    "reviews_given": 745,
-    "merges_done": 164,
-    "issues_opened": 156,
-    "labels_applied": 222,
-    "repos_touched": 12,
-    "last_active": "2026-11-24 23:12:24+00:00"
-   },
-   {
     "contributor": "jjohannes",
     "prs_opened": 80,
     "reviews_given": 211,
@@ -18517,34 +18827,14 @@
     "last_active": "2026-11-24 22:22:11+00:00"
    },
    {
-    "contributor": "tinker-michaelj",
-    "prs_opened": 139,
-    "reviews_given": 365,
-    "merges_done": 90,
-    "issues_opened": 93,
-    "labels_applied": 9,
-    "repos_touched": 8,
-    "last_active": "2026-11-24 21:24:57+00:00"
-   },
-   {
     "contributor": "jnels124",
-    "prs_opened": 80,
-    "reviews_given": 453,
-    "merges_done": 90,
-    "issues_opened": 50,
-    "labels_applied": 74,
+    "prs_opened": 75,
+    "reviews_given": 448,
+    "merges_done": 85,
+    "issues_opened": 48,
+    "labels_applied": 69,
     "repos_touched": 3,
     "last_active": "2026-11-24 20:36:13+00:00"
-   },
-   {
-    "contributor": "thenswan",
-    "prs_opened": 58,
-    "reviews_given": 759,
-    "merges_done": 43,
-    "issues_opened": 53,
-    "labels_applied": 59,
-    "repos_touched": 2,
-    "last_active": "2026-11-24 19:44:02+00:00"
    },
    {
     "contributor": "prascli",
@@ -18557,46 +18847,6 @@
     "last_active": "2026-11-24 19:35:32+00:00"
    },
    {
-    "contributor": "Neeharika-Sompalli",
-    "prs_opened": 114,
-    "reviews_given": 569,
-    "merges_done": 73,
-    "issues_opened": 39,
-    "labels_applied": 8,
-    "repos_touched": 4,
-    "last_active": "2026-11-24 19:07:48+00:00"
-   },
-   {
-    "contributor": "poulok",
-    "prs_opened": 192,
-    "reviews_given": 821,
-    "merges_done": 167,
-    "issues_opened": 224,
-    "labels_applied": 94,
-    "repos_touched": 2,
-    "last_active": "2026-11-24 18:22:13+00:00"
-   },
-   {
-    "contributor": "artemananiev",
-    "prs_opened": 48,
-    "reviews_given": 826,
-    "merges_done": 40,
-    "issues_opened": 118,
-    "labels_applied": 378,
-    "repos_touched": 3,
-    "last_active": "2026-11-24 18:17:51+00:00"
-   },
-   {
-    "contributor": "timo0",
-    "prs_opened": 28,
-    "reviews_given": 66,
-    "merges_done": 10,
-    "issues_opened": 10,
-    "labels_applied": 0,
-    "repos_touched": 4,
-    "last_active": "2026-11-24 18:07:21+00:00"
-   },
-   {
     "contributor": "mgarbs",
     "prs_opened": 107,
     "reviews_given": 150,
@@ -18607,44 +18857,14 @@
     "last_active": "2026-11-24 16:32:14+00:00"
    },
    {
-    "contributor": "stoyanov-st",
-    "prs_opened": 43,
-    "reviews_given": 248,
-    "merges_done": 34,
-    "issues_opened": 12,
-    "labels_applied": 13,
-    "repos_touched": 7,
-    "last_active": "2026-11-24 12:23:34+00:00"
-   },
-   {
     "contributor": "AntonioCeppellini",
-    "prs_opened": 14,
-    "reviews_given": 182,
+    "prs_opened": 12,
+    "reviews_given": 181,
     "merges_done": 6,
     "issues_opened": 35,
     "labels_applied": 35,
     "repos_touched": 3,
     "last_active": "2026-11-24 07:56:07+00:00"
-   },
-   {
-    "contributor": "mhess-swl",
-    "prs_opened": 70,
-    "reviews_given": 622,
-    "merges_done": 55,
-    "issues_opened": 41,
-    "labels_applied": 15,
-    "repos_touched": 3,
-    "last_active": "2026-11-24 07:28:49+00:00"
-   },
-   {
-    "contributor": "Ndacyayisenga-droid",
-    "prs_opened": 50,
-    "reviews_given": 177,
-    "merges_done": 106,
-    "issues_opened": 32,
-    "labels_applied": 34,
-    "repos_touched": 9,
-    "last_active": "2026-11-24 06:02:01+00:00"
    },
    {
     "contributor": "akshat-lakhera",
@@ -18658,23 +18878,13 @@
    },
    {
     "contributor": "Reccetech",
-    "prs_opened": 42,
+    "prs_opened": 41,
     "reviews_given": 137,
     "merges_done": 1,
     "issues_opened": 170,
     "labels_applied": 270,
     "repos_touched": 21,
     "last_active": "2026-11-23 21:57:53+00:00"
-   },
-   {
-    "contributor": "Jeffrey-morgan34",
-    "prs_opened": 17,
-    "reviews_given": 67,
-    "merges_done": 6,
-    "issues_opened": 76,
-    "labels_applied": 14,
-    "repos_touched": 4,
-    "last_active": "2026-11-23 19:00:45+00:00"
    },
    {
     "contributor": "Aditya123-bot-boop",
@@ -18707,36 +18917,6 @@
     "last_active": "2026-11-23 10:36:17+00:00"
    },
    {
-    "contributor": "MonaaEid",
-    "prs_opened": 39,
-    "reviews_given": 281,
-    "merges_done": 48,
-    "issues_opened": 29,
-    "labels_applied": 57,
-    "repos_touched": 5,
-    "last_active": "2026-11-21 19:08:39+00:00"
-   },
-   {
-    "contributor": "Kare100",
-    "prs_opened": 5,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 1,
-    "labels_applied": 1,
-    "repos_touched": 2,
-    "last_active": "2026-11-21 11:14:02+00:00"
-   },
-   {
-    "contributor": "anthony-swirldslabs",
-    "prs_opened": 122,
-    "reviews_given": 554,
-    "merges_done": 110,
-    "issues_opened": 132,
-    "labels_applied": 0,
-    "repos_touched": 5,
-    "last_active": "2026-11-20 23:39:46+00:00"
-   },
-   {
     "contributor": "georgi-l95",
     "prs_opened": 0,
     "reviews_given": 7,
@@ -18747,20 +18927,10 @@
     "last_active": "2026-11-20 21:20:11+00:00"
    },
    {
-    "contributor": "nirbosl",
-    "prs_opened": 73,
-    "reviews_given": 59,
-    "merges_done": 33,
-    "issues_opened": 35,
-    "labels_applied": 66,
-    "repos_touched": 1,
-    "last_active": "2026-11-20 20:08:16+00:00"
-   },
-   {
     "contributor": "jeromy-cannon",
-    "prs_opened": 91,
-    "reviews_given": 1224,
-    "merges_done": 508,
+    "prs_opened": 90,
+    "reviews_given": 1216,
+    "merges_done": 504,
     "issues_opened": 232,
     "labels_applied": 884,
     "repos_touched": 15,
@@ -18769,8 +18939,8 @@
    {
     "contributor": "jwagantall",
     "prs_opened": 144,
-    "reviews_given": 206,
-    "merges_done": 152,
+    "reviews_given": 204,
+    "merges_done": 151,
     "issues_opened": 19,
     "labels_applied": 1,
     "repos_touched": 39,
@@ -18782,7 +18952,7 @@
     "reviews_given": 761,
     "merges_done": 109,
     "issues_opened": 104,
-    "labels_applied": 116,
+    "labels_applied": 118,
     "repos_touched": 3,
     "last_active": "2026-11-19 14:36:24+00:00"
    },
@@ -18809,22 +18979,12 @@
    {
     "contributor": "imalygin",
     "prs_opened": 130,
-    "reviews_given": 878,
+    "reviews_given": 876,
     "merges_done": 118,
     "issues_opened": 155,
     "labels_applied": 160,
     "repos_touched": 2,
     "last_active": "2026-11-19 05:21:42+00:00"
-   },
-   {
-    "contributor": "rockysingh",
-    "prs_opened": 131,
-    "reviews_given": 485,
-    "merges_done": 68,
-    "issues_opened": 143,
-    "labels_applied": 191,
-    "repos_touched": 5,
-    "last_active": "2026-11-18 23:49:17+00:00"
    },
    {
     "contributor": "kantorcodes",
@@ -18841,15 +19001,15 @@
     "prs_opened": 74,
     "reviews_given": 287,
     "merges_done": 60,
-    "issues_opened": 93,
-    "labels_applied": 94,
+    "issues_opened": 92,
+    "labels_applied": 93,
     "repos_touched": 3,
     "last_active": "2026-11-17 19:23:24+00:00"
    },
    {
     "contributor": "joshmarinacci",
     "prs_opened": 289,
-    "reviews_given": 526,
+    "reviews_given": 524,
     "merges_done": 248,
     "issues_opened": 40,
     "labels_applied": 4,
@@ -18858,11 +19018,11 @@
    },
    {
     "contributor": "Nana-EC",
-    "prs_opened": 101,
-    "reviews_given": 1121,
+    "prs_opened": 100,
+    "reviews_given": 1098,
     "merges_done": 172,
-    "issues_opened": 236,
-    "labels_applied": 195,
+    "issues_opened": 235,
+    "labels_applied": 196,
     "repos_touched": 9,
     "last_active": "2026-11-17 02:03:18+00:00"
    },
@@ -18937,16 +19097,6 @@
     "last_active": "2026-11-15 11:23:32+00:00"
    },
    {
-    "contributor": "achintya2k5",
-    "prs_opened": 21,
-    "reviews_given": 12,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 3,
-    "last_active": "2026-11-13 14:12:26+00:00"
-   },
-   {
     "contributor": "armnkumar321-spec",
     "prs_opened": 3,
     "reviews_given": 0,
@@ -18975,16 +19125,6 @@
     "labels_applied": 1,
     "repos_touched": 3,
     "last_active": "2026-11-11 11:37:01+00:00"
-   },
-   {
-    "contributor": "Lemeri123",
-    "prs_opened": 18,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-11 10:06:58+00:00"
    },
    {
     "contributor": "radkomih",
@@ -19148,8 +19288,8 @@
    },
    {
     "contributor": "rwalworth",
-    "prs_opened": 85,
-    "reviews_given": 782,
+    "prs_opened": 84,
+    "reviews_given": 779,
     "merges_done": 380,
     "issues_opened": 298,
     "labels_applied": 1195,
@@ -19267,16 +19407,6 @@
     "last_active": "2026-11-03 19:04:36+00:00"
    },
    {
-    "contributor": "anchit-goel",
-    "prs_opened": 14,
-    "reviews_given": 7,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-03 17:25:09+00:00"
-   },
-   {
     "contributor": "Debrajx77",
     "prs_opened": 1,
     "reviews_given": 0,
@@ -19347,16 +19477,6 @@
     "last_active": "2026-11-01 20:01:09+00:00"
    },
    {
-    "contributor": "hidingmyname",
-    "prs_opened": 0,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 6,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-10-30 10:27:24+00:00"
-   },
-   {
     "contributor": "tanmaynolkha",
     "prs_opened": 1,
     "reviews_given": 0,
@@ -19401,8 +19521,8 @@
     "prs_opened": 0,
     "reviews_given": 0,
     "merges_done": 0,
-    "issues_opened": 9,
-    "labels_applied": 8,
+    "issues_opened": 7,
+    "labels_applied": 6,
     "repos_touched": 5,
     "last_active": "2026-10-26 10:06:44+00:00"
    },
@@ -19448,10 +19568,10 @@
    },
    {
     "contributor": "mmyslblocky",
-    "prs_opened": 106,
+    "prs_opened": 103,
     "reviews_given": 533,
     "merges_done": 130,
-    "issues_opened": 193,
+    "issues_opened": 190,
     "labels_applied": 5,
     "repos_touched": 4,
     "last_active": "2026-10-22 15:05:58+00:00"
@@ -19469,9 +19589,9 @@
    {
     "contributor": "andrewb1269",
     "prs_opened": 223,
-    "reviews_given": 1145,
-    "merges_done": 466,
-    "issues_opened": 199,
+    "reviews_given": 1135,
+    "merges_done": 462,
+    "issues_opened": 198,
     "labels_applied": 222,
     "repos_touched": 39,
     "last_active": "2026-10-21 15:35:49+00:00"
@@ -19529,7 +19649,7 @@
    {
     "contributor": "jasperpotts",
     "prs_opened": 15,
-    "reviews_given": 96,
+    "reviews_given": 93,
     "merges_done": 14,
     "issues_opened": 17,
     "labels_applied": 0,
@@ -19617,16 +19737,6 @@
     "last_active": "2026-10-15 08:17:21+00:00"
    },
    {
-    "contributor": "Adityarya11",
-    "prs_opened": 38,
-    "reviews_given": 59,
-    "merges_done": 1,
-    "issues_opened": 8,
-    "labels_applied": 15,
-    "repos_touched": 3,
-    "last_active": "2026-10-15 05:44:43+00:00"
-   },
-   {
     "contributor": "Utkarsh-rwt",
     "prs_opened": 2,
     "reviews_given": 0,
@@ -19709,7 +19819,7 @@
    {
     "contributor": "lukasz-hashgraph",
     "prs_opened": 26,
-    "reviews_given": 164,
+    "reviews_given": 162,
     "merges_done": 19,
     "issues_opened": 17,
     "labels_applied": 14,
@@ -20058,11 +20168,11 @@
    },
    {
     "contributor": "jasuwienas",
-    "prs_opened": 81,
+    "prs_opened": 80,
     "reviews_given": 642,
     "merges_done": 186,
-    "issues_opened": 46,
-    "labels_applied": 68,
+    "issues_opened": 45,
+    "labels_applied": 67,
     "repos_touched": 5,
     "last_active": "2026-09-14 07:45:00+00:00"
    },
@@ -20095,16 +20205,6 @@
     "labels_applied": 0,
     "repos_touched": 1,
     "last_active": "2026-09-10 17:53:37+00:00"
-   },
-   {
-    "contributor": "popowycz",
-    "prs_opened": 0,
-    "reviews_given": 2,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-09-10 15:03:55+00:00"
    },
    {
     "contributor": "dr20240304",
@@ -20608,12 +20708,12 @@
    },
    {
     "contributor": "stepsecurity-app",
-    "prs_opened": 43,
+    "prs_opened": 42,
     "reviews_given": 0,
     "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
-    "repos_touched": 24,
+    "repos_touched": 23,
     "last_active": "2026-08-07 22:29:13+00:00"
    },
    {
@@ -20808,9 +20908,9 @@
    },
    {
     "contributor": "ivaylonikolov7",
-    "prs_opened": 40,
-    "reviews_given": 213,
-    "merges_done": 179,
+    "prs_opened": 36,
+    "reviews_given": 210,
+    "merges_done": 174,
     "issues_opened": 4,
     "labels_applied": 2,
     "repos_touched": 8,
@@ -20828,11 +20928,11 @@
    },
    {
     "contributor": "gsstoykov",
-    "prs_opened": 32,
-    "reviews_given": 143,
-    "merges_done": 94,
-    "issues_opened": 22,
-    "labels_applied": 39,
+    "prs_opened": 30,
+    "reviews_given": 138,
+    "merges_done": 89,
+    "issues_opened": 21,
+    "labels_applied": 37,
     "repos_touched": 7,
     "last_active": "2026-07-21 15:20:07+00:00"
    },
@@ -20971,7 +21071,7 @@
     "prs_opened": 140,
     "reviews_given": 435,
     "merges_done": 101,
-    "issues_opened": 113,
+    "issues_opened": 96,
     "labels_applied": 5,
     "repos_touched": 1,
     "last_active": "2026-07-09 07:29:23+00:00"
@@ -21008,11 +21108,11 @@
    },
    {
     "contributor": "simzzz",
-    "prs_opened": 27,
-    "reviews_given": 390,
-    "merges_done": 71,
-    "issues_opened": 28,
-    "labels_applied": 32,
+    "prs_opened": 26,
+    "reviews_given": 385,
+    "merges_done": 64,
+    "issues_opened": 27,
+    "labels_applied": 31,
     "repos_touched": 4,
     "last_active": "2026-07-06 17:49:04+00:00"
    },
@@ -21041,15 +21141,15 @@
     "prs_opened": 124,
     "reviews_given": 177,
     "merges_done": 77,
-    "issues_opened": 178,
+    "issues_opened": 174,
     "labels_applied": 2,
     "repos_touched": 1,
     "last_active": "2026-07-03 10:57:02+00:00"
    },
    {
     "contributor": "quiet-node",
-    "prs_opened": 58,
-    "reviews_given": 410,
+    "prs_opened": 57,
+    "reviews_given": 407,
     "merges_done": 112,
     "issues_opened": 52,
     "labels_applied": 80,
@@ -21071,7 +21171,7 @@
     "prs_opened": 1,
     "reviews_given": 29,
     "merges_done": 1,
-    "issues_opened": 27,
+    "issues_opened": 23,
     "labels_applied": 0,
     "repos_touched": 3,
     "last_active": "2026-07-01 06:09:39+00:00"
@@ -21149,7 +21249,7 @@
    {
     "contributor": "tech0priyanshu",
     "prs_opened": 15,
-    "reviews_given": 55,
+    "reviews_given": 54,
     "merges_done": 0,
     "issues_opened": 21,
     "labels_applied": 25,
@@ -21318,9 +21418,9 @@
    },
    {
     "contributor": "mariodimitrovv",
-    "prs_opened": 37,
+    "prs_opened": 35,
     "reviews_given": 30,
-    "merges_done": 33,
+    "merges_done": 32,
     "issues_opened": 12,
     "labels_applied": 8,
     "repos_touched": 2,
@@ -21389,7 +21489,7 @@
    {
     "contributor": "PavelSBorisov",
     "prs_opened": 68,
-    "reviews_given": 491,
+    "reviews_given": 485,
     "merges_done": 111,
     "issues_opened": 1,
     "labels_applied": 1,
@@ -21469,7 +21569,7 @@
    {
     "contributor": "venilinvasilev",
     "prs_opened": 54,
-    "reviews_given": 169,
+    "reviews_given": 163,
     "merges_done": 95,
     "issues_opened": 92,
     "labels_applied": 126,
@@ -21849,7 +21949,7 @@
    {
     "contributor": "Akshat8510",
     "prs_opened": 14,
-    "reviews_given": 87,
+    "reviews_given": 86,
     "merges_done": 1,
     "issues_opened": 4,
     "labels_applied": 9,
@@ -22288,7 +22388,7 @@
    },
    {
     "contributor": "prajeeta15",
-    "prs_opened": 7,
+    "prs_opened": 5,
     "reviews_given": 30,
     "merges_done": 0,
     "issues_opened": 1,
@@ -22408,7 +22508,7 @@
    },
    {
     "contributor": "Evdokia-Georgieva",
-    "prs_opened": 37,
+    "prs_opened": 36,
     "reviews_given": 99,
     "merges_done": 32,
     "issues_opened": 28,
@@ -22508,12 +22608,12 @@
    },
    {
     "contributor": "0xivanov",
-    "prs_opened": 17,
-    "reviews_given": 89,
-    "merges_done": 57,
+    "prs_opened": 16,
+    "reviews_given": 85,
+    "merges_done": 55,
     "issues_opened": 6,
     "labels_applied": 8,
-    "repos_touched": 7,
+    "repos_touched": 6,
     "last_active": "2026-04-15 13:08:37+00:00"
    },
    {
@@ -23199,11 +23299,11 @@
    {
     "contributor": "lukelee-sl",
     "prs_opened": 5,
-    "reviews_given": 73,
+    "reviews_given": 71,
     "merges_done": 5,
-    "issues_opened": 12,
-    "labels_applied": 12,
-    "repos_touched": 3,
+    "issues_opened": 11,
+    "labels_applied": 11,
+    "repos_touched": 2,
     "last_active": "2026-03-16 14:33:42+00:00"
    },
    {
@@ -23539,7 +23639,7 @@
    {
     "contributor": "ryjones",
     "prs_opened": 1,
-    "reviews_given": 4,
+    "reviews_given": 3,
     "merges_done": 1,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -24009,16 +24109,16 @@
    {
     "contributor": "konstantinabl",
     "prs_opened": 5,
-    "reviews_given": 86,
-    "merges_done": 18,
-    "issues_opened": 3,
-    "labels_applied": 4,
+    "reviews_given": 85,
+    "merges_done": 17,
+    "issues_opened": 2,
+    "labels_applied": 3,
     "repos_touched": 2,
     "last_active": "2026-02-06 16:09:40+00:00"
    },
    {
     "contributor": "emiliyank",
-    "prs_opened": 24,
+    "prs_opened": 22,
     "reviews_given": 7,
     "merges_done": 15,
     "issues_opened": 5,
@@ -24139,7 +24239,7 @@
    {
     "contributor": "undefinedIsMyLife",
     "prs_opened": 8,
-    "reviews_given": 15,
+    "reviews_given": 14,
     "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 0,
@@ -24698,7 +24798,7 @@
    },
    {
     "contributor": "KubanjaElijahEldred",
-    "prs_opened": 18,
+    "prs_opened": 16,
     "reviews_given": 0,
     "merges_done": 0,
     "issues_opened": 0,
@@ -25115,26 +25215,6 @@
     "labels_applied": 0,
     "repos_touched": 1,
     "last_active": "2025-12-02 10:26:48+00:00"
-   },
-   {
-    "contributor": "pathornteng",
-    "prs_opened": 0,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 1,
-    "labels_applied": 1,
-    "repos_touched": 1,
-    "last_active": "2025-12-01 06:06:49+00:00"
-   },
-   {
-    "contributor": "Om7035",
-    "prs_opened": 3,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2025-11-29 19:29:48+00:00"
    }
   ]
  },

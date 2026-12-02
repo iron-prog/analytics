@@ -191,8 +191,8 @@
    "repo": "hiero-ledger/hiero-json-rpc-relay",
    "pr_number": 6036,
    "pr_title": "fix: adapt state overrides and prestate to mirror node v0.167 numeric balance and nonce",
-   "pr_state": "OPEN",
-   "pr_merged_at": null,
+   "pr_state": "MERGED",
+   "pr_merged_at": "2026-12-01 13:34:09+00:00",
    "match_sources": "body",
    "qualifier": null,
    "counted": true,
@@ -6432,6 +6432,20 @@
   {
    "hip": 1056,
    "hip_title": "Block Streams",
+   "repo": "hiero-ledger/hiero-mirror-node",
+   "pr_number": 14804,
+   "pr_title": "HIP-1056 Persist EvmTraceData error details",
+   "pr_state": "MERGED",
+   "pr_merged_at": "2026-12-01 18:50:55+00:00",
+   "match_sources": "title|branch",
+   "qualifier": null,
+   "counted": true,
+   "snippet": "HIP-1056 Persist EvmTraceData error details",
+   "url": "https://github.com/hiero-ledger/hiero-mirror-node/pull/14804"
+  },
+  {
+   "hip": 1056,
+   "hip_title": "Block Streams",
    "repo": "hiero-ledger/sdk-collaboration-hub",
    "pr_number": 135,
    "pr_title": "docs: Add HIP-1081 Block Node SDK Design Document",
@@ -12534,8 +12548,8 @@
    "url": "https://github.com/hiero-ledger/hiero-sdk-python/pull/380"
   }
  ],
- "row_count": 891,
- "generated_at": "2026-11-26T18:57:20.747282+00:00",
+ "row_count": 892,
+ "generated_at": "2026-12-02T06:40:28.977550+00:00",
  "stale": false,
  "macro": "HIPs"
 }

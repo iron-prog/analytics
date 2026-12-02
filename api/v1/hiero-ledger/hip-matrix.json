@@ -190,7 +190,7 @@
     },
     {
      "key": "hiero-ledger/hiero-mirror-node",
-     "merged": 54,
+     "merged": 55,
      "open": 0
     },
     {
@@ -2083,8 +2083,8 @@
     },
     {
      "key": "hiero-ledger/hiero-json-rpc-relay",
-     "merged": 1,
-     "open": 1
+     "merged": 2,
+     "open": 0
     },
     {
      "key": "hiero-ledger/hiero-mirror-node-explorer",
@@ -13818,6 +13818,6 @@
  ],
  "evidence_section": "hip-evidence",
  "macro": "HIPs",
- "generated_at": "2026-11-26T18:57:20.751353+00:00",
+ "generated_at": "2026-12-02T06:40:28.981686+00:00",
  "stale": false
 }

@@ -323,11 +323,11 @@
    "repo": "hiero-ledger/hiero-solo-action",
    "repo_role": "maintainer",
    "prs_opened": 9,
-   "reviews_given": 50,
+   "reviews_given": 51,
    "merges_done": 21,
    "issues_opened": 15,
    "labels_applied": 34,
-   "last_active": "2026-11-06 08:12:54+00:00"
+   "last_active": "2026-11-29 10:36:38+00:00"
   },
   {
    "account": "hendrikebbers",
@@ -914,6 +914,17 @@
   },
   {
    "account": "popowycz",
+   "repo": "hiero-ledger/hiero",
+   "repo_role": "maintainer",
+   "prs_opened": 0,
+   "reviews_given": 1,
+   "merges_done": 0,
+   "issues_opened": 0,
+   "labels_applied": 0,
+   "last_active": "2026-12-01 15:35:16+00:00"
+  },
+  {
+   "account": "popowycz",
    "repo": "hiero-ledger/hiero-consensus-node",
    "repo_role": "general",
    "prs_opened": 0,
@@ -1254,22 +1265,11 @@
    "last_active": "2026-10-22 10:41:26+00:00"
   }
  ],
- "row_count": 110,
- "generated_at": "2026-11-26T18:55:52.961200+00:00",
+ "row_count": 111,
+ "generated_at": "2026-12-02T06:39:08.943094+00:00",
  "stale": false,
  "periods": {
   "7d": [
-   {
-    "account": "georgi-l95",
-    "repo": "hiero-ledger/hiero-sdk-go",
-    "repo_role": "general",
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-11-20 21:20:11+00:00"
-   },
    {
     "account": "hendrikebbers",
     "repo": "hiero-ledger/hiero",
@@ -1280,6 +1280,28 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-11-25 15:12:01+00:00"
+   },
+   {
+    "account": "hendrikebbers",
+    "repo": "hiero-ledger/hiero-solo-action",
+    "repo_role": "maintainer",
+    "prs_opened": 0,
+    "reviews_given": 1,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-11-29 10:36:38+00:00"
+   },
+   {
+    "account": "popowycz",
+    "repo": "hiero-ledger/hiero",
+    "repo_role": "maintainer",
+    "prs_opened": 0,
+    "reviews_given": 1,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-12-01 15:35:16+00:00"
    }
   ],
   "30d": [
@@ -1318,36 +1340,14 @@
    },
    {
     "account": "hendrikebbers",
-    "repo": "hiero-ledger/governance",
-    "repo_role": "maintainer",
-    "prs_opened": 0,
-    "reviews_given": 2,
-    "merges_done": 1,
-    "issues_opened": 1,
-    "labels_applied": 0,
-    "last_active": "2026-11-02 14:48:10+00:00"
-   },
-   {
-    "account": "hendrikebbers",
     "repo": "hiero-ledger/hiero-solo-action",
     "repo_role": "maintainer",
     "prs_opened": 0,
-    "reviews_given": 3,
+    "reviews_given": 4,
     "merges_done": 1,
     "issues_opened": 0,
     "labels_applied": 0,
-    "last_active": "2026-11-06 08:12:54+00:00"
-   },
-   {
-    "account": "hendrikebbers",
-    "repo": "hiero-ledger/solo",
-    "repo_role": "general",
-    "prs_opened": 0,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 2,
-    "labels_applied": 0,
-    "last_active": "2026-11-06 13:07:15+00:00"
+    "last_active": "2026-11-29 10:36:38+00:00"
    },
    {
     "account": "hendrikebbers",
@@ -1359,6 +1359,17 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-11-17 22:34:51+00:00"
+   },
+   {
+    "account": "hendrikebbers",
+    "repo": "hiero-ledger/governance",
+    "repo_role": "maintainer",
+    "prs_opened": 0,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 1,
+    "labels_applied": 0,
+    "last_active": "2026-11-02 14:48:10+00:00"
    },
    {
     "account": "hendrikebbers",
@@ -1394,6 +1405,17 @@
     "last_active": "2026-11-10 07:47:17+00:00"
    },
    {
+    "account": "hendrikebbers",
+    "repo": "hiero-ledger/solo",
+    "repo_role": "general",
+    "prs_opened": 0,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 1,
+    "labels_applied": 0,
+    "last_active": "2026-11-06 13:07:15+00:00"
+   },
+   {
     "account": "kantorcodes",
     "repo": "hiero-ledger/hiero-consensus-specifications",
     "repo_role": "maintainer",
@@ -1403,6 +1425,17 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-11-18 15:08:19+00:00"
+   },
+   {
+    "account": "popowycz",
+    "repo": "hiero-ledger/hiero",
+    "repo_role": "maintainer",
+    "prs_opened": 0,
+    "reviews_given": 1,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-12-01 15:35:16+00:00"
    },
    {
     "account": "stoqnkpL",
@@ -1509,7 +1542,7 @@
     "account": "hendrikebbers",
     "repo": "hiero-ledger/governance",
     "repo_role": "maintainer",
-    "prs_opened": 27,
+    "prs_opened": 25,
     "reviews_given": 63,
     "merges_done": 39,
     "issues_opened": 5,
@@ -1520,8 +1553,8 @@
     "account": "hendrikebbers",
     "repo": "hiero-ledger/sdk-collaboration-hub",
     "repo_role": "maintainer",
-    "prs_opened": 32,
-    "reviews_given": 62,
+    "prs_opened": 31,
+    "reviews_given": 61,
     "merges_done": 21,
     "issues_opened": 6,
     "labels_applied": 4,
@@ -1587,11 +1620,11 @@
     "repo": "hiero-ledger/hiero-solo-action",
     "repo_role": "maintainer",
     "prs_opened": 0,
-    "reviews_given": 18,
+    "reviews_given": 19,
     "merges_done": 1,
     "issues_opened": 0,
     "labels_applied": 0,
-    "last_active": "2026-11-06 08:12:54+00:00"
+    "last_active": "2026-11-29 10:36:38+00:00"
    },
    {
     "account": "hendrikebbers",
@@ -1845,6 +1878,17 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-09-10 15:03:55+00:00"
+   },
+   {
+    "account": "popowycz",
+    "repo": "hiero-ledger/hiero",
+    "repo_role": "maintainer",
+    "prs_opened": 0,
+    "reviews_given": 1,
+    "merges_done": 0,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-12-01 15:35:16+00:00"
    },
    {
     "account": "rbair23",

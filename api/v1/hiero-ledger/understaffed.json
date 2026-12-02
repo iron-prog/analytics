@@ -121,17 +121,10 @@
    "active_maintainers": 1,
    "committers": 2,
    "triage": 10
-  },
-  {
-   "repo": "hiero",
-   "maintainers": 16,
-   "active_maintainers": 1,
-   "committers": 0,
-   "triage": 0
   }
  ],
- "row_count": 14,
- "generated_at": "2026-11-26T18:55:44.303865+00:00",
+ "row_count": 13,
+ "generated_at": "2026-12-02T06:39:00.016184+00:00",
  "stale": false,
  "periods": {
   "7d": [
@@ -206,29 +199,8 @@
     "triage": 0
    },
    {
-    "repo": "solo-charts",
-    "maintainers": 5,
-    "active_maintainers": 0,
-    "committers": 3,
-    "triage": 0
-   },
-   {
-    "repo": "solo-containers",
-    "maintainers": 5,
-    "active_maintainers": 0,
-    "committers": 3,
-    "triage": 0
-   },
-   {
     "repo": "hiero-consensus-specifications",
     "maintainers": 5,
-    "active_maintainers": 0,
-    "committers": 2,
-    "triage": 0
-   },
-   {
-    "repo": "hiero-cli",
-    "maintainers": 6,
     "active_maintainers": 0,
     "committers": 2,
     "triage": 0
@@ -238,6 +210,13 @@
     "maintainers": 7,
     "active_maintainers": 0,
     "committers": 0,
+    "triage": 0
+   },
+   {
+    "repo": "solo-docs",
+    "maintainers": 8,
+    "active_maintainers": 0,
+    "committers": 3,
     "triage": 0
    },
    {
@@ -283,6 +262,13 @@
     "triage": 0
    },
    {
+    "repo": "governance",
+    "maintainers": 25,
+    "active_maintainers": 0,
+    "committers": 52,
+    "triage": 0
+   },
+   {
     "repo": "hiero-hederium",
     "maintainers": 2,
     "active_maintainers": 1,
@@ -297,18 +283,18 @@
     "triage": 0
    },
    {
-    "repo": "hiero-solo-action",
-    "maintainers": 3,
-    "active_maintainers": 1,
-    "committers": 0,
-    "triage": 0
-   },
-   {
     "repo": "hiero-improvement-proposals",
     "maintainers": 4,
     "active_maintainers": 1,
     "committers": 77,
     "triage": 0
+   },
+   {
+    "repo": "solo",
+    "maintainers": 4,
+    "active_maintainers": 1,
+    "committers": 9,
+    "triage": 1
    },
    {
     "repo": "hiero-sdk-java",
@@ -325,6 +311,27 @@
     "triage": 0
    },
    {
+    "repo": "hiero-gradle-conventions",
+    "maintainers": 4,
+    "active_maintainers": 1,
+    "committers": 0,
+    "triage": 0
+   },
+   {
+    "repo": "solo-charts",
+    "maintainers": 5,
+    "active_maintainers": 1,
+    "committers": 3,
+    "triage": 0
+   },
+   {
+    "repo": "solo-containers",
+    "maintainers": 5,
+    "active_maintainers": 1,
+    "committers": 3,
+    "triage": 0
+   },
+   {
     "repo": "hiero-sdk-go",
     "maintainers": 5,
     "active_maintainers": 1,
@@ -332,17 +339,17 @@
     "triage": 10
    },
    {
+    "repo": "hiero-cli",
+    "maintainers": 6,
+    "active_maintainers": 1,
+    "committers": 2,
+    "triage": 0
+   },
+   {
     "repo": "hiero-ethereum-execution-spec-tests",
     "maintainers": 12,
     "active_maintainers": 1,
     "committers": 13,
-    "triage": 0
-   },
-   {
-    "repo": "hiero",
-    "maintainers": 16,
-    "active_maintainers": 1,
-    "committers": 0,
     "triage": 0
    }
   ],
@@ -411,20 +418,6 @@
     "triage": 0
    },
    {
-    "repo": "solo-containers",
-    "maintainers": 5,
-    "active_maintainers": 0,
-    "committers": 3,
-    "triage": 0
-   },
-   {
-    "repo": "hiero-cli",
-    "maintainers": 6,
-    "active_maintainers": 0,
-    "committers": 2,
-    "triage": 0
-   },
-   {
     "repo": "awesome-contributions",
     "maintainers": 7,
     "active_maintainers": 0,
@@ -488,6 +481,13 @@
     "triage": 0
    },
    {
+    "repo": "solo-containers",
+    "maintainers": 5,
+    "active_maintainers": 1,
+    "committers": 3,
+    "triage": 0
+   },
+   {
     "repo": "hiero-consensus-specifications",
     "maintainers": 5,
     "active_maintainers": 1,
@@ -502,14 +502,14 @@
     "triage": 10
    },
    {
-    "repo": ".github",
-    "maintainers": 16,
+    "repo": "hiero-cli",
+    "maintainers": 6,
     "active_maintainers": 1,
-    "committers": 0,
+    "committers": 2,
     "triage": 0
    },
    {
-    "repo": "hiero",
+    "repo": ".github",
     "maintainers": 16,
     "active_maintainers": 1,
     "committers": 0,
