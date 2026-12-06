@@ -47,6 +47,16 @@
  ],
  "rows": [
   {
+   "contributor": "Jexsie",
+   "prs_opened": 135,
+   "reviews_given": 140,
+   "merges_done": 236,
+   "issues_opened": 111,
+   "labels_applied": 392,
+   "repos_touched": 2,
+   "last_active": "2026-12-05 07:25:28+00:00"
+  },
+  {
    "contributor": "cweagans",
    "prs_opened": 0,
    "reviews_given": 0,
@@ -55,16 +65,6 @@
    "labels_applied": 0,
    "repos_touched": 1,
    "last_active": "2026-12-01 19:00:33+00:00"
-  },
-  {
-   "contributor": "Jexsie",
-   "prs_opened": 135,
-   "reviews_given": 140,
-   "merges_done": 236,
-   "issues_opened": 111,
-   "labels_applied": 391,
-   "repos_touched": 2,
-   "last_active": "2026-11-30 20:25:03+00:00"
   },
   {
    "contributor": "danielmarv",
@@ -568,10 +568,20 @@
   }
  ],
  "row_count": 52,
- "generated_at": "2026-12-02T06:41:00.157957+00:00",
+ "generated_at": "2026-12-06T17:44:51.805754+00:00",
  "stale": false,
  "periods": {
   "7d": [
+   {
+    "contributor": "Jexsie",
+    "prs_opened": 7,
+    "reviews_given": 0,
+    "merges_done": 7,
+    "issues_opened": 12,
+    "labels_applied": 41,
+    "repos_touched": 1,
+    "last_active": "2026-12-05 07:25:28+00:00"
+   },
    {
     "contributor": "cweagans",
     "prs_opened": 0,
@@ -583,20 +593,10 @@
     "last_active": "2026-12-01 19:00:33+00:00"
    },
    {
-    "contributor": "Jexsie",
-    "prs_opened": 15,
-    "reviews_given": 6,
-    "merges_done": 22,
-    "issues_opened": 14,
-    "labels_applied": 46,
-    "repos_touched": 1,
-    "last_active": "2026-11-30 20:25:03+00:00"
-   },
-   {
     "contributor": "danielmarv",
-    "prs_opened": 1,
-    "reviews_given": 14,
-    "merges_done": 13,
+    "prs_opened": 0,
+    "reviews_given": 1,
+    "merges_done": 0,
     "issues_opened": 0,
     "labels_applied": 2,
     "repos_touched": 2,
@@ -604,36 +604,26 @@
    },
    {
     "contributor": "cheese-cakee",
-    "prs_opened": 2,
-    "reviews_given": 10,
-    "merges_done": 2,
-    "issues_opened": 1,
-    "labels_applied": 0,
-    "repos_touched": 2,
-    "last_active": "2026-11-30 18:51:35+00:00"
-   },
-   {
-    "contributor": "MonaaEid",
     "prs_opened": 0,
     "reviews_given": 1,
     "merges_done": 1,
     "issues_opened": 0,
     "labels_applied": 0,
     "repos_touched": 1,
-    "last_active": "2026-11-28 20:17:04+00:00"
-   },
-   {
-    "contributor": "HousniAbdellatife",
-    "prs_opened": 1,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-25 11:23:42+00:00"
+    "last_active": "2026-11-30 18:51:35+00:00"
    }
   ],
   "30d": [
+   {
+    "contributor": "Jexsie",
+    "prs_opened": 17,
+    "reviews_given": 17,
+    "merges_done": 38,
+    "issues_opened": 16,
+    "labels_applied": 55,
+    "repos_touched": 1,
+    "last_active": "2026-12-05 07:25:28+00:00"
+   },
    {
     "contributor": "cweagans",
     "prs_opened": 0,
@@ -645,20 +635,10 @@
     "last_active": "2026-12-01 19:00:33+00:00"
    },
    {
-    "contributor": "Jexsie",
-    "prs_opened": 17,
-    "reviews_given": 17,
-    "merges_done": 38,
-    "issues_opened": 16,
-    "labels_applied": 54,
-    "repos_touched": 1,
-    "last_active": "2026-11-30 20:25:03+00:00"
-   },
-   {
     "contributor": "danielmarv",
     "prs_opened": 1,
-    "reviews_given": 53,
-    "merges_done": 42,
+    "reviews_given": 40,
+    "merges_done": 31,
     "issues_opened": 0,
     "labels_applied": 2,
     "repos_touched": 2,
@@ -666,21 +646,21 @@
    },
    {
     "contributor": "cheese-cakee",
-    "prs_opened": 14,
-    "reviews_given": 22,
-    "merges_done": 7,
-    "issues_opened": 2,
-    "labels_applied": 2,
+    "prs_opened": 11,
+    "reviews_given": 20,
+    "merges_done": 3,
+    "issues_opened": 1,
+    "labels_applied": 0,
     "repos_touched": 2,
     "last_active": "2026-11-30 18:51:35+00:00"
    },
    {
     "contributor": "MonaaEid",
-    "prs_opened": 1,
-    "reviews_given": 21,
-    "merges_done": 19,
-    "issues_opened": 1,
-    "labels_applied": 3,
+    "prs_opened": 0,
+    "reviews_given": 13,
+    "merges_done": 11,
+    "issues_opened": 0,
+    "labels_applied": 0,
     "repos_touched": 1,
     "last_active": "2026-11-28 20:17:04+00:00"
    },
@@ -696,12 +676,12 @@
    },
    {
     "contributor": "exploreriii",
-    "prs_opened": 4,
-    "reviews_given": 12,
-    "merges_done": 10,
-    "issues_opened": 8,
-    "labels_applied": 14,
-    "repos_touched": 2,
+    "prs_opened": 0,
+    "reviews_given": 3,
+    "merges_done": 2,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "repos_touched": 1,
     "last_active": "2026-11-22 19:13:55+00:00"
    },
    {
@@ -726,7 +706,7 @@
    },
    {
     "contributor": "oGranny",
-    "prs_opened": 2,
+    "prs_opened": 1,
     "reviews_given": 0,
     "merges_done": 0,
     "issues_opened": 0,
@@ -746,11 +726,11 @@
    },
    {
     "contributor": "phillip-nyinomujuni",
-    "prs_opened": 3,
+    "prs_opened": 2,
     "reviews_given": 0,
     "merges_done": 0,
-    "issues_opened": 3,
-    "labels_applied": 3,
+    "issues_opened": 0,
+    "labels_applied": 0,
     "repos_touched": 2,
     "last_active": "2026-11-14 15:59:29+00:00"
    },
@@ -773,29 +753,19 @@
     "labels_applied": 0,
     "repos_touched": 1,
     "last_active": "2026-11-11 19:08:47+00:00"
-   },
-   {
-    "contributor": "darshit2308",
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-03 18:43:03+00:00"
-   },
-   {
-    "contributor": "b6tang",
-    "prs_opened": 1,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-02 10:42:48+00:00"
    }
   ],
   "365d": [
+   {
+    "contributor": "Jexsie",
+    "prs_opened": 135,
+    "reviews_given": 140,
+    "merges_done": 236,
+    "issues_opened": 111,
+    "labels_applied": 392,
+    "repos_touched": 2,
+    "last_active": "2026-12-05 07:25:28+00:00"
+   },
    {
     "contributor": "cweagans",
     "prs_opened": 0,
@@ -805,16 +775,6 @@
     "labels_applied": 0,
     "repos_touched": 1,
     "last_active": "2026-12-01 19:00:33+00:00"
-   },
-   {
-    "contributor": "Jexsie",
-    "prs_opened": 135,
-    "reviews_given": 140,
-    "merges_done": 236,
-    "issues_opened": 111,
-    "labels_applied": 391,
-    "repos_touched": 2,
-    "last_active": "2026-11-30 20:25:03+00:00"
    },
    {
     "contributor": "danielmarv",
