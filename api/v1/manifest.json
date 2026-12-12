@@ -333,10 +333,10 @@
  "issues_url": "https://github.com/hiero-hackers/analytics/issues",
  "wip": true,
  "version": "v1",
- "generated_at": "2026-12-06T17:45:09.350686+00:00",
+ "generated_at": "2026-12-12T02:17:41.636998+00:00",
  "provenance": {
   "git_sha": "9f04f1c",
-  "data_as_of": "2026-12-02T06:36:59.135679+00:00"
+  "data_as_of": "2026-12-12T02:11:29.788162+00:00"
  },
  "orgs": {
   "hiero-ledger": {
@@ -345,7 +345,7 @@
      "id": "profiles",
      "macro": "Contributors",
      "title": "All contributors",
-     "row_count": 1545,
+     "row_count": 1559,
      "path": "hiero-ledger/profiles.json"
     },
     {
@@ -359,7 +359,7 @@
      "id": "understaffed",
      "macro": "Governance",
      "title": "Repos with one or fewer active maintainers",
-     "row_count": 13,
+     "row_count": 14,
      "path": "hiero-ledger/understaffed.json"
     },
     {
@@ -373,14 +373,14 @@
      "id": "gonedark",
      "macro": "Governance",
      "title": "Permission-holders with no recent activity",
-     "row_count": 14,
+     "row_count": 15,
      "path": "hiero-ledger/gonedark.json"
     },
     {
      "id": "repo",
      "macro": "Governance",
      "title": "Roles and recent activity by repo",
-     "row_count": 766,
+     "row_count": 763,
      "path": "hiero-ledger/repo.json"
     },
     {
@@ -408,7 +408,7 @@
      "id": "affiliations",
      "macro": "Governance",
      "title": "Maintainer affiliations \u2014 reference",
-     "row_count": 103,
+     "row_count": 102,
      "path": "hiero-ledger/affiliations.json"
     },
     {
@@ -422,7 +422,7 @@
      "id": "teamdiversity",
      "macro": "Governance",
      "title": "Team organisation concentration",
-     "row_count": 113,
+     "row_count": 114,
      "path": "hiero-ledger/teamdiversity.json"
     },
     {
@@ -639,7 +639,7 @@
         {
          "label": "Week",
          "file": "charts/org/hiero-ledger/maintainer_pipeline_daily.png",
-         "width": 2096,
+         "width": 2094,
          "height": 967
         }
        ],
@@ -901,7 +901,7 @@
      "download": {
       "name": "hip_adoption_funnel.csv",
       "path": "hiero-ledger/hip_adoption_funnel.csv",
-      "generated_at": "2026-12-06T17:44:26.872316+00:00"
+      "generated_at": "2026-12-12T02:16:59.415907+00:00"
      }
     },
     {
@@ -961,7 +961,7 @@
      "download": {
       "name": "hip_repo_engagement.csv",
       "path": "hiero-ledger/hip_repo_engagement.csv",
-      "generated_at": "2026-12-06T17:44:26.869740+00:00"
+      "generated_at": "2026-12-12T02:16:59.413038+00:00"
      }
     },
     {
@@ -1076,13 +1076,13 @@
          "label": "1 month",
          "file": "charts/org/hiero-ledger/difficulty_by_repo_30d.png",
          "width": 2091,
-         "height": 1718
+         "height": 1656
         },
         {
          "label": "Week",
          "file": "charts/org/hiero-ledger/difficulty_by_repo_7d.png",
-         "width": 2093,
-         "height": 1092
+         "width": 2091,
+         "height": 1155
         }
        ],
        "note": "Open issues per repository, stacked by difficulty level. Each tab limits to issues labelled with a difficulty (or newly created) within its span; 'All time' is the whole open backlog and 'Unknown' = open issues not yet triaged. Wider spans are the closest view of a repo's accumulated triage debt.",
@@ -1140,7 +1140,7 @@
     "Contributors": [
      {
       "label": "contributors",
-      "value": 1545,
+      "value": 1559,
       "note": "Distinct people with any tracked activity in the organisation, all-time. The denominator for every percentage tile on this tab.",
       "methodology": [
        "Collect every tracked activity event: PRs opened, reviews, merges, issues opened, labels applied.",
@@ -1207,7 +1207,7 @@
     "Governance": [
      {
       "label": "maintainers",
-      "value": 103,
+      "value": 102,
       "note": "People whose *highest* role anywhere in the organisation is maintainer. Counted at the highest role so the role tiles partition the permission-holders without double-counting.",
       "methodology": [
        "Resolve every person's role per repository from the governance config's team\u2192permission grants (maintain/admin \u2192 maintainer, write \u2192 committer, triage \u2192 triage).",
@@ -1227,7 +1227,7 @@
      },
      {
       "label": "triage",
-      "value": 8,
+      "value": 9,
       "note": "People whose highest role anywhere is triage (label and issue management, no merge rights).",
       "methodology": [
        "Resolve every person's role per repository from the governance config's team\u2192permission grants.",
@@ -1264,7 +1264,7 @@
      "id": "profiles",
      "macro": "Contributors",
      "title": "All contributors",
-     "row_count": 52,
+     "row_count": 53,
      "path": "hiero-hackers/profiles.json"
     },
     {
@@ -1552,7 +1552,7 @@
     "Contributors": [
      {
       "label": "contributors",
-      "value": 52,
+      "value": 53,
       "note": "Distinct people with any tracked activity in the organisation, all-time. The denominator for every percentage tile on this tab.",
       "methodology": [
        "Collect every tracked activity event: PRs opened, reviews, merges, issues opened, labels applied.",
@@ -1562,7 +1562,7 @@
      },
      {
       "label": "active last month %",
-      "value": "27%",
+      "value": "26%",
       "note": "The share of all-time contributors who did something in the last 30 days \u2014 a staleness check on the contributor base, not a measure of output.",
       "methodology": [
        "Take the 30-day activity table, which lists exactly the contributors active in that window.",
@@ -1580,7 +1580,7 @@
      },
      {
       "label": "file issues %",
-      "value": "52%",
+      "value": "51%",
       "note": "The share of contributors who have opened at least one issue.",
       "methodology": [
        "Count contributors whose all-time issues-opened total is above zero.",
@@ -1598,7 +1598,7 @@
      },
      {
       "label": "give reviews %",
-      "value": "54%",
+      "value": "53%",
       "note": "The share of contributors who have reviewed at least one pull request \u2014 the review load's breadth, not its volume.",
       "methodology": [
        "Count contributors whose all-time reviews-given total is above zero.",
@@ -1607,7 +1607,7 @@
      },
      {
       "label": "completed a GFI %",
-      "value": "35%",
+      "value": "34%",
       "note": "The share of contributors who have merged a PR closing an onboarding (good-first-issue) ticket \u2014 the clearest signal that onboarding paths actually convert.",
       "methodology": [
        "Find merged PRs that closed an issue labelled as onboarding-friendly.",

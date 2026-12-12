@@ -2038,8 +2038,8 @@
     },
     {
      "key": "hiero-ledger/hiero-mirror-node",
-     "merged": 3,
-     "open": 2
+     "merged": 4,
+     "open": 1
     },
     {
      "key": "hiero-ledger/hiero-block-node",
@@ -13818,6 +13818,6 @@
  ],
  "evidence_section": "hip-evidence",
  "macro": "HIPs",
- "generated_at": "2026-12-06T17:44:26.869224+00:00",
+ "generated_at": "2026-12-12T02:16:59.412494+00:00",
  "stale": false
 }

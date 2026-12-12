@@ -108,18 +108,6 @@
    "organisations": "Hashgraph 5"
   },
   {
-   "team": "hiero-performance-engineers",
-   "members": 6,
-   "resolved": 6,
-   "distinct_orgs": 1,
-   "top_org": "Hashgraph",
-   "top_org_pct": 100,
-   "hhi": 10000,
-   "unknown": 0,
-   "single_employer": true,
-   "organisations": "Hashgraph 6"
-  },
-  {
    "team": "roadmap-committers",
    "members": 6,
    "resolved": 6,
@@ -133,6 +121,18 @@
   },
   {
    "team": "hiero-block-node-internal-contributors",
+   "members": 5,
+   "resolved": 5,
+   "distinct_orgs": 1,
+   "top_org": "Hashgraph",
+   "top_org_pct": 100,
+   "hhi": 10000,
+   "unknown": 0,
+   "single_employer": true,
+   "organisations": "Hashgraph 5"
+  },
+  {
+   "team": "hiero-performance-engineers",
    "members": 5,
    "resolved": 5,
    "distinct_orgs": 1,
@@ -204,6 +204,18 @@
    "organisations": "Hashgraph 4"
   },
   {
+   "team": "hiero-json-rpc-relay-internal-contributors",
+   "members": 4,
+   "resolved": 3,
+   "distinct_orgs": 1,
+   "top_org": "Hashgraph",
+   "top_org_pct": 100,
+   "hhi": 10000,
+   "unknown": 1,
+   "single_employer": true,
+   "organisations": "Hashgraph 3"
+  },
+  {
    "team": "hiero-mirror-node-explorer-committers",
    "members": 4,
    "resolved": 4,
@@ -214,6 +226,18 @@
    "unknown": 0,
    "single_employer": true,
    "organisations": "Hashgraph 4"
+  },
+  {
+   "team": "hiero-contracts-internal-contributors",
+   "members": 3,
+   "resolved": 2,
+   "distinct_orgs": 1,
+   "top_org": "Hashgraph",
+   "top_org_pct": 100,
+   "hhi": 10000,
+   "unknown": 1,
+   "single_employer": true,
+   "organisations": "Hashgraph 2"
   },
   {
    "team": "hiero-docs-committers",
@@ -229,18 +253,6 @@
   },
   {
    "team": "hiero-docs-maintainers",
-   "members": 3,
-   "resolved": 3,
-   "distinct_orgs": 1,
-   "top_org": "Hashgraph",
-   "top_org_pct": 100,
-   "hhi": 10000,
-   "unknown": 0,
-   "single_employer": true,
-   "organisations": "Hashgraph 3"
-  },
-  {
-   "team": "hiero-json-rpc-relay-internal-contributors",
    "members": 3,
    "resolved": 3,
    "distinct_orgs": 1,
@@ -300,16 +312,16 @@
    "organisations": "Hashgraph 3"
   },
   {
-   "team": "hiero-contracts-internal-contributors",
+   "team": "hiero-ethereum-execution-spec-tests-internal-contributors",
    "members": 2,
-   "resolved": 2,
+   "resolved": 1,
    "distinct_orgs": 1,
    "top_org": "Hashgraph",
    "top_org_pct": 100,
    "hhi": 10000,
-   "unknown": 0,
-   "single_employer": true,
-   "organisations": "Hashgraph 2"
+   "unknown": 1,
+   "single_employer": false,
+   "organisations": "Hashgraph 1"
   },
   {
    "team": "hiero-gradle-conventions-committers",
@@ -480,28 +492,16 @@
    "organisations": "Hashgraph 5, LimeChain 1"
   },
   {
-   "team": "homebrew-tools-committers",
-   "members": 6,
-   "resolved": 6,
-   "distinct_orgs": 2,
-   "top_org": "Hashgraph",
-   "top_org_pct": 83,
-   "hhi": 7222,
-   "unknown": 0,
-   "single_employer": false,
-   "organisations": "Hashgraph 5, DevLabs 1"
-  },
-  {
    "team": "roadmap-viewers",
-   "members": 30,
-   "resolved": 26,
+   "members": 29,
+   "resolved": 25,
    "distinct_orgs": 4,
    "top_org": "Hashgraph",
-   "top_org_pct": 85,
-   "hhi": 7219,
+   "top_org_pct": 84,
+   "hhi": 7120,
    "unknown": 4,
    "single_employer": false,
-   "organisations": "Hashgraph 22, lmnt 1, DevLabs 1, LimeChain 1, Independent 1"
+   "organisations": "Hashgraph 21, lmnt 1, DevLabs 1, LimeChain 1, Independent 1"
   },
   {
    "team": "hiero-block-node-committers",
@@ -574,6 +574,18 @@
    "unknown": 0,
    "single_employer": false,
    "organisations": "LimeChain 4, Hashgraph 1"
+  },
+  {
+   "team": "homebrew-tools-committers",
+   "members": 5,
+   "resolved": 5,
+   "distinct_orgs": 2,
+   "top_org": "Hashgraph",
+   "top_org_pct": 80,
+   "hhi": 6800,
+   "unknown": 0,
+   "single_employer": false,
+   "organisations": "Hashgraph 4, DevLabs 1"
   },
   {
    "team": "homebrew-tools-maintainers",
@@ -660,18 +672,6 @@
    "organisations": "Hashgraph 3, Independent 1"
   },
   {
-   "team": "solo-docs-maintainers",
-   "members": 8,
-   "resolved": 8,
-   "distinct_orgs": 2,
-   "top_org": "Hashgraph",
-   "top_org_pct": 75,
-   "hhi": 5938,
-   "unknown": 0,
-   "single_employer": false,
-   "organisations": "Hashgraph 6, DevLabs 1, Independent 1"
-  },
-  {
    "team": "hiero-consensus-node-smart-contract-codeowners",
    "members": 7,
    "resolved": 7,
@@ -685,13 +685,13 @@
   },
   {
    "team": "hiero-consensus-node-internal-contributors",
-   "members": 11,
+   "members": 12,
    "resolved": 10,
    "distinct_orgs": 2,
    "top_org": "Hashgraph",
    "top_org_pct": 70,
    "hhi": 5800,
-   "unknown": 1,
+   "unknown": 2,
    "single_employer": false,
    "organisations": "Hashgraph 7, LimeChain 3"
   },
@@ -816,19 +816,19 @@
    "organisations": "Linux Foundation 2, Hashgraph 1"
   },
   {
-   "team": "solo-committers",
-   "members": 13,
-   "resolved": 11,
-   "distinct_orgs": 3,
+   "team": "solo-docs-maintainers",
+   "members": 7,
+   "resolved": 7,
+   "distinct_orgs": 2,
    "top_org": "Hashgraph",
-   "top_org_pct": 73,
-   "hhi": 5537,
-   "unknown": 2,
+   "top_org_pct": 71,
+   "hhi": 5510,
+   "unknown": 0,
    "single_employer": false,
-   "organisations": "Hashgraph 8, LimeChain 1, DevLabs 1, Independent 1"
+   "organisations": "Hashgraph 5, DevLabs 1, Independent 1"
   },
   {
-   "team": "solo-internal-contributors",
+   "team": "solo-committers",
    "members": 12,
    "resolved": 10,
    "distinct_orgs": 3,
@@ -996,6 +996,18 @@
    "organisations": "Hashgraph 1, Independent 1"
   },
   {
+   "team": "solo-internal-contributors",
+   "members": 11,
+   "resolved": 9,
+   "distinct_orgs": 3,
+   "top_org": "Hashgraph",
+   "top_org_pct": 67,
+   "hhi": 4815,
+   "unknown": 2,
+   "single_employer": false,
+   "organisations": "Hashgraph 6, LimeChain 1, DevLabs 1, Independent 1"
+  },
+  {
    "team": "hiero-consensus-node-execution-codeowners",
    "members": 18,
    "resolved": 17,
@@ -1018,30 +1030,6 @@
    "unknown": 3,
    "single_employer": false,
    "organisations": "Hashgraph 26, LimeChain 13, Independent 4"
-  },
-  {
-   "team": "solo-charts-maintainers",
-   "members": 5,
-   "resolved": 5,
-   "distinct_orgs": 2,
-   "top_org": "Hashgraph",
-   "top_org_pct": 60,
-   "hhi": 4400,
-   "unknown": 0,
-   "single_employer": false,
-   "organisations": "Hashgraph 3, DevLabs 1, Independent 1"
-  },
-  {
-   "team": "solo-containers-maintainers",
-   "members": 5,
-   "resolved": 5,
-   "distinct_orgs": 2,
-   "top_org": "Hashgraph",
-   "top_org_pct": 60,
-   "hhi": 4400,
-   "unknown": 0,
-   "single_employer": false,
-   "organisations": "Hashgraph 3, DevLabs 1, Independent 1"
   },
   {
    "team": "hiero-local-node-committers",
@@ -1164,16 +1152,28 @@
    "organisations": "DSR Corporation 2, The Hashgraph Association 1, Hashgraph 1"
   },
   {
-   "team": "solo-build-actions-committers",
-   "members": 8,
-   "resolved": 6,
-   "distinct_orgs": 3,
+   "team": "solo-charts-maintainers",
+   "members": 4,
+   "resolved": 4,
+   "distinct_orgs": 2,
    "top_org": "Hashgraph",
    "top_org_pct": 50,
-   "hhi": 3333,
-   "unknown": 2,
+   "hhi": 3750,
+   "unknown": 0,
    "single_employer": false,
-   "organisations": "Hashgraph 3, LimeChain 1, DevLabs 1, Independent 1"
+   "organisations": "Hashgraph 2, DevLabs 1, Independent 1"
+  },
+  {
+   "team": "solo-containers-maintainers",
+   "members": 4,
+   "resolved": 4,
+   "distinct_orgs": 2,
+   "top_org": "Hashgraph",
+   "top_org_pct": 50,
+   "hhi": 3750,
+   "unknown": 0,
+   "single_employer": false,
+   "organisations": "Hashgraph 2, DevLabs 1, Independent 1"
   },
   {
    "team": "hashgraph-online-standards-sdk-js-maintainers",
@@ -1258,6 +1258,18 @@
    "unknown": 4,
    "single_employer": false,
    "organisations": "Hashgraph 12, LimeChain 8, BlockyDevs 1, DevLabs 1, Independent 5"
+  },
+  {
+   "team": "solo-build-actions-committers",
+   "members": 7,
+   "resolved": 5,
+   "distinct_orgs": 3,
+   "top_org": "Hashgraph",
+   "top_org_pct": 40,
+   "hhi": 2800,
+   "unknown": 2,
+   "single_employer": false,
+   "organisations": "Hashgraph 2, LimeChain 1, DevLabs 1, Independent 1"
   },
   {
    "team": "hiero-consensus-specifications-maintainers",
@@ -1404,8 +1416,8 @@
    "organisations": "LimeChain 1, Independent 7"
   }
  ],
- "row_count": 113,
- "generated_at": "2026-12-06T17:43:14.266830+00:00",
+ "row_count": 114,
+ "generated_at": "2026-12-12T02:15:45.875187+00:00",
  "stale": false,
  "macro": "Governance"
 }
