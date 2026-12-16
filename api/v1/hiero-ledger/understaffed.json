@@ -131,7 +131,7 @@
   }
  ],
  "row_count": 14,
- "generated_at": "2026-12-12T02:15:38.560275+00:00",
+ "generated_at": "2026-12-16T19:28:22.733155+00:00",
  "stale": false,
  "periods": {
   "7d": [
@@ -199,11 +199,25 @@
     "triage": 0
    },
    {
+    "repo": "hiero-sdk-java",
+    "maintainers": 4,
+    "active_maintainers": 0,
+    "committers": 5,
+    "triage": 11
+   },
+   {
     "repo": "solo-build-actions",
     "maintainers": 4,
     "active_maintainers": 0,
     "committers": 4,
     "triage": 3
+   },
+   {
+    "repo": "heka-identity-platform",
+    "maintainers": 4,
+    "active_maintainers": 0,
+    "committers": 3,
+    "triage": 0
    },
    {
     "repo": "solo-charts",
@@ -225,6 +239,13 @@
     "active_maintainers": 0,
     "committers": 2,
     "triage": 12
+   },
+   {
+    "repo": "hiero-gradle-conventions",
+    "maintainers": 4,
+    "active_maintainers": 0,
+    "committers": 0,
+    "triage": 0
    },
    {
     "repo": "hiero-consensus-specifications",
@@ -339,17 +360,10 @@
     "triage": 1
    },
    {
-    "repo": "hiero-sdk-java",
+    "repo": "hiero-cryptography",
     "maintainers": 4,
     "active_maintainers": 1,
     "committers": 5,
-    "triage": 11
-   },
-   {
-    "repo": "heka-identity-platform",
-    "maintainers": 4,
-    "active_maintainers": 1,
-    "committers": 3,
     "triage": 0
    },
    {

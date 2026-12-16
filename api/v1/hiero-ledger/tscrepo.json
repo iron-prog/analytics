@@ -1266,7 +1266,7 @@
   }
  ],
  "row_count": 111,
- "generated_at": "2026-12-12T02:15:43.777121+00:00",
+ "generated_at": "2026-12-16T19:28:29.297760+00:00",
  "stale": false,
  "periods": {
   "7d": [
@@ -1463,17 +1463,6 @@
    },
    {
     "account": "georgi-l95",
-    "repo": "hiero-ledger/hiero-block-node",
-    "repo_role": "general",
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2025-12-16 09:26:18+00:00"
-   },
-   {
-    "account": "georgi-l95",
     "repo": "hiero-ledger/hiero-hederium",
     "repo_role": "maintainer",
     "prs_opened": 0,
@@ -1499,7 +1488,7 @@
     "repo": "hiero-ledger/governance",
     "repo_role": "maintainer",
     "prs_opened": 25,
-    "reviews_given": 64,
+    "reviews_given": 62,
     "merges_done": 38,
     "issues_opened": 5,
     "labels_applied": 0,
@@ -1511,7 +1500,7 @@
     "repo_role": "maintainer",
     "prs_opened": 27,
     "reviews_given": 58,
-    "merges_done": 16,
+    "merges_done": 15,
     "issues_opened": 6,
     "labels_applied": 4,
     "last_active": "2026-09-23 14:56:15+00:00"
@@ -1586,9 +1575,9 @@
     "account": "hendrikebbers",
     "repo": "hiero-ledger/tsc",
     "repo_role": "maintainer",
-    "prs_opened": 1,
+    "prs_opened": 0,
     "reviews_given": 3,
-    "merges_done": 3,
+    "merges_done": 2,
     "issues_opened": 2,
     "labels_applied": 4,
     "last_active": "2026-10-20 15:54:59+00:00"
@@ -1729,7 +1718,7 @@
     "account": "itsbrandondev",
     "repo": "hiero-ledger/tsc",
     "repo_role": "maintainer",
-    "prs_opened": 2,
+    "prs_opened": 1,
     "reviews_given": 0,
     "merges_done": 1,
     "issues_opened": 0,
@@ -1762,23 +1751,12 @@
     "account": "kantorcodes",
     "repo": "hiero-ledger/hiero-consensus-specifications",
     "repo_role": "maintainer",
-    "prs_opened": 12,
+    "prs_opened": 11,
     "reviews_given": 60,
     "merges_done": 21,
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-11-18 15:08:19+00:00"
-   },
-   {
-    "account": "kantorcodes",
-    "repo": "hiero-ledger/governance",
-    "repo_role": "maintainer",
-    "prs_opened": 2,
-    "reviews_given": 3,
-    "merges_done": 2,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-03-24 19:38:12+00:00"
    },
    {
     "account": "kantorcodes",
@@ -1790,6 +1768,17 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-03-17 16:04:32+00:00"
+   },
+   {
+    "account": "kantorcodes",
+    "repo": "hiero-ledger/governance",
+    "repo_role": "maintainer",
+    "prs_opened": 1,
+    "reviews_given": 2,
+    "merges_done": 1,
+    "issues_opened": 0,
+    "labels_applied": 0,
+    "last_active": "2026-03-24 19:38:12+00:00"
    },
    {
     "account": "kantorcodes",

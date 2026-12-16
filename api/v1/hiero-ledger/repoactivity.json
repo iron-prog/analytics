@@ -62,11 +62,11 @@
    "committers": 59,
    "triage": 4,
    "active_recent": 49,
-   "maintainer_actions_recent": 2091,
-   "committer_actions_recent": 3580,
-   "triage_actions_recent": 96,
-   "actions_recent": 5767,
-   "last_active": "2026-12-12 01:40:08+00:00"
+   "maintainer_actions_recent": 2092,
+   "committer_actions_recent": 3564,
+   "triage_actions_recent": 95,
+   "actions_recent": 5751,
+   "last_active": "2026-12-16 16:55:19+00:00"
   },
   {
    "repo": "hiero-mirror-node",
@@ -74,11 +74,11 @@
    "committers": 11,
    "triage": 0,
    "active_recent": 9,
-   "maintainer_actions_recent": 1395,
-   "committer_actions_recent": 1442,
+   "maintainer_actions_recent": 1379,
+   "committer_actions_recent": 1400,
    "triage_actions_recent": 0,
-   "actions_recent": 2837,
-   "last_active": "2026-12-11 23:19:37+00:00"
+   "actions_recent": 2779,
+   "last_active": "2026-12-16 16:03:56+00:00"
   },
   {
    "repo": "hiero-block-node",
@@ -86,11 +86,11 @@
    "committers": 11,
    "triage": 2,
    "active_recent": 10,
-   "maintainer_actions_recent": 1463,
-   "committer_actions_recent": 1227,
-   "triage_actions_recent": 141,
-   "actions_recent": 2831,
-   "last_active": "2026-12-11 01:43:08+00:00"
+   "maintainer_actions_recent": 1450,
+   "committer_actions_recent": 1180,
+   "triage_actions_recent": 143,
+   "actions_recent": 2773,
+   "last_active": "2026-12-16 16:38:57+00:00"
   },
   {
    "repo": "solo",
@@ -98,11 +98,11 @@
    "committers": 8,
    "triage": 1,
    "active_recent": 8,
-   "maintainer_actions_recent": 848,
-   "committer_actions_recent": 593,
+   "maintainer_actions_recent": 810,
+   "committer_actions_recent": 574,
    "triage_actions_recent": 0,
-   "actions_recent": 1441,
-   "last_active": "2026-12-11 12:35:24+00:00"
+   "actions_recent": 1384,
+   "last_active": "2026-12-16 13:11:49+00:00"
   },
   {
    "repo": "hiero-sdk-js",
@@ -110,10 +110,10 @@
    "committers": 2,
    "triage": 14,
    "active_recent": 5,
-   "maintainer_actions_recent": 1064,
+   "maintainer_actions_recent": 1044,
    "committer_actions_recent": 0,
-   "triage_actions_recent": 209,
-   "actions_recent": 1273,
+   "triage_actions_recent": 208,
+   "actions_recent": 1252,
    "last_active": "2026-12-11 15:29:49+00:00"
   },
   {
@@ -121,12 +121,12 @@
    "maintainers": 7,
    "committers": 14,
    "triage": 2,
-   "active_recent": 8,
-   "maintainer_actions_recent": 410,
-   "committer_actions_recent": 567,
+   "active_recent": 7,
+   "maintainer_actions_recent": 401,
+   "committer_actions_recent": 554,
    "triage_actions_recent": 0,
-   "actions_recent": 977,
-   "last_active": "2026-12-11 13:14:18+00:00"
+   "actions_recent": 955,
+   "last_active": "2026-12-16 12:04:22+00:00"
   },
   {
    "repo": "hiero-sdk-python",
@@ -134,11 +134,11 @@
    "committers": 6,
    "triage": 13,
    "active_recent": 8,
-   "maintainer_actions_recent": 699,
-   "committer_actions_recent": 17,
+   "maintainer_actions_recent": 675,
+   "committer_actions_recent": 14,
    "triage_actions_recent": 1,
-   "actions_recent": 717,
-   "last_active": "2026-12-11 21:37:07+00:00"
+   "actions_recent": 690,
+   "last_active": "2026-12-12 10:08:56+00:00"
   },
   {
    "repo": "hiero-mirror-node-explorer",
@@ -146,10 +146,10 @@
    "committers": 1,
    "triage": 0,
    "active_recent": 3,
-   "maintainer_actions_recent": 426,
+   "maintainer_actions_recent": 422,
    "committer_actions_recent": 6,
    "triage_actions_recent": 0,
-   "actions_recent": 432,
+   "actions_recent": 428,
    "last_active": "2026-12-11 22:38:29+00:00"
   },
   {
@@ -158,10 +158,10 @@
    "committers": 5,
    "triage": 8,
    "active_recent": 3,
-   "maintainer_actions_recent": 414,
+   "maintainer_actions_recent": 413,
    "committer_actions_recent": 0,
    "triage_actions_recent": 1,
-   "actions_recent": 415,
+   "actions_recent": 414,
    "last_active": "2026-12-11 14:37:00+00:00"
   },
   {
@@ -170,23 +170,11 @@
    "committers": 5,
    "triage": 11,
    "active_recent": 8,
-   "maintainer_actions_recent": 313,
-   "committer_actions_recent": 22,
-   "triage_actions_recent": 3,
-   "actions_recent": 338,
+   "maintainer_actions_recent": 272,
+   "committer_actions_recent": 16,
+   "triage_actions_recent": 2,
+   "actions_recent": 290,
    "last_active": "2026-12-10 15:42:21+00:00"
-  },
-  {
-   "repo": "hiero-enterprise-java",
-   "maintainers": 3,
-   "committers": 2,
-   "triage": 12,
-   "active_recent": 4,
-   "maintainer_actions_recent": 280,
-   "committer_actions_recent": 25,
-   "triage_actions_recent": 0,
-   "actions_recent": 305,
-   "last_active": "2026-12-11 15:07:29+00:00"
   },
   {
    "repo": "hiero-cryptography",
@@ -194,11 +182,23 @@
    "committers": 5,
    "triage": 0,
    "active_recent": 4,
-   "maintainer_actions_recent": 300,
+   "maintainer_actions_recent": 288,
    "committer_actions_recent": 0,
    "triage_actions_recent": 0,
-   "actions_recent": 300,
+   "actions_recent": 288,
    "last_active": "2026-12-09 23:28:51+00:00"
+  },
+  {
+   "repo": "hiero-enterprise-java",
+   "maintainers": 3,
+   "committers": 2,
+   "triage": 12,
+   "active_recent": 4,
+   "maintainer_actions_recent": 264,
+   "committer_actions_recent": 24,
+   "triage_actions_recent": 0,
+   "actions_recent": 288,
+   "last_active": "2026-12-11 15:07:29+00:00"
   },
   {
    "repo": "hiero-website",
@@ -206,10 +206,10 @@
    "committers": 1,
    "triage": 5,
    "active_recent": 5,
-   "maintainer_actions_recent": 250,
-   "committer_actions_recent": 21,
+   "maintainer_actions_recent": 241,
+   "committer_actions_recent": 17,
    "triage_actions_recent": 0,
-   "actions_recent": 271,
+   "actions_recent": 258,
    "last_active": "2026-12-11 22:02:30+00:00"
   },
   {
@@ -218,10 +218,10 @@
    "committers": 2,
    "triage": 10,
    "active_recent": 5,
-   "maintainer_actions_recent": 133,
-   "committer_actions_recent": 21,
-   "triage_actions_recent": 12,
-   "actions_recent": 166,
+   "maintainer_actions_recent": 126,
+   "committer_actions_recent": 18,
+   "triage_actions_recent": 11,
+   "actions_recent": 155,
    "last_active": "2026-12-10 10:43:22+00:00"
   },
   {
@@ -242,23 +242,11 @@
    "committers": 77,
    "triage": 0,
    "active_recent": 8,
-   "maintainer_actions_recent": 93,
-   "committer_actions_recent": 49,
+   "maintainer_actions_recent": 77,
+   "committer_actions_recent": 34,
    "triage_actions_recent": 0,
-   "actions_recent": 142,
+   "actions_recent": 111,
    "last_active": "2026-12-09 18:16:00+00:00"
-  },
-  {
-   "repo": "solo-docs",
-   "maintainers": 7,
-   "committers": 3,
-   "triage": 0,
-   "active_recent": 7,
-   "maintainer_actions_recent": 112,
-   "committer_actions_recent": 9,
-   "triage_actions_recent": 0,
-   "actions_recent": 121,
-   "last_active": "2026-12-09 09:59:15+00:00"
   },
   {
    "repo": "governance",
@@ -266,11 +254,23 @@
    "committers": 52,
    "triage": 0,
    "active_recent": 15,
-   "maintainer_actions_recent": 102,
+   "maintainer_actions_recent": 101,
    "committer_actions_recent": 9,
    "triage_actions_recent": 0,
-   "actions_recent": 111,
+   "actions_recent": 110,
    "last_active": "2026-12-10 10:03:17+00:00"
+  },
+  {
+   "repo": "solo-docs",
+   "maintainers": 7,
+   "committers": 3,
+   "triage": 0,
+   "active_recent": 7,
+   "maintainer_actions_recent": 87,
+   "committer_actions_recent": 7,
+   "triage_actions_recent": 0,
+   "actions_recent": 94,
+   "last_active": "2026-12-09 09:59:15+00:00"
   },
   {
    "repo": "hiero-gradle-conventions",
@@ -278,10 +278,10 @@
    "committers": 0,
    "triage": 0,
    "active_recent": 4,
-   "maintainer_actions_recent": 85,
+   "maintainer_actions_recent": 78,
    "committer_actions_recent": 0,
    "triage_actions_recent": 0,
-   "actions_recent": 85,
+   "actions_recent": 78,
    "last_active": "2026-12-08 07:03:30+00:00"
   },
   {
@@ -350,10 +350,10 @@
    "committers": 5,
    "triage": 6,
    "active_recent": 3,
-   "maintainer_actions_recent": 13,
+   "maintainer_actions_recent": 12,
    "committer_actions_recent": 0,
-   "triage_actions_recent": 7,
-   "actions_recent": 20,
+   "triage_actions_recent": 6,
+   "actions_recent": 18,
    "last_active": "2026-10-26 11:39:42+00:00"
   },
   {
@@ -369,16 +369,16 @@
    "last_active": "2026-12-02 15:52:46+00:00"
   },
   {
-   "repo": "hiero-consensus-specifications",
-   "maintainers": 5,
-   "committers": 2,
-   "triage": 0,
-   "active_recent": 1,
-   "maintainer_actions_recent": 9,
+   "repo": "hiero-sdk-cpp",
+   "maintainers": 3,
+   "committers": 0,
+   "triage": 15,
+   "active_recent": 4,
+   "maintainer_actions_recent": 4,
    "committer_actions_recent": 0,
-   "triage_actions_recent": 0,
-   "actions_recent": 9,
-   "last_active": "2026-11-18 15:08:19+00:00"
+   "triage_actions_recent": 4,
+   "actions_recent": 8,
+   "last_active": "2026-10-20 22:18:47+00:00"
   },
   {
    "repo": "hiero-contracts",
@@ -391,18 +391,6 @@
    "triage_actions_recent": 0,
    "actions_recent": 8,
    "last_active": "2026-11-04 08:01:02+00:00"
-  },
-  {
-   "repo": "hiero-sdk-cpp",
-   "maintainers": 3,
-   "committers": 0,
-   "triage": 15,
-   "active_recent": 4,
-   "maintainer_actions_recent": 4,
-   "committer_actions_recent": 0,
-   "triage_actions_recent": 4,
-   "actions_recent": 8,
-   "last_active": "2026-10-20 22:18:47+00:00"
   },
   {
    "repo": "hiero-cli",
@@ -427,6 +415,18 @@
    "triage_actions_recent": 0,
    "actions_recent": 7,
    "last_active": "2026-11-17 22:34:51+00:00"
+  },
+  {
+   "repo": "hiero-consensus-specifications",
+   "maintainers": 5,
+   "committers": 2,
+   "triage": 0,
+   "active_recent": 1,
+   "maintainer_actions_recent": 6,
+   "committer_actions_recent": 0,
+   "triage_actions_recent": 0,
+   "actions_recent": 6,
+   "last_active": "2026-11-18 15:08:19+00:00"
   },
   {
    "repo": "hiero-sdk-swift",
@@ -598,7 +598,7 @@
   }
  ],
  "row_count": 45,
- "generated_at": "2026-12-12T02:15:38.523520+00:00",
+ "generated_at": "2026-12-16T19:28:22.683896+00:00",
  "stale": false,
  "periods": {
   "7d": [
@@ -607,12 +607,12 @@
     "maintainers": 16,
     "committers": 59,
     "triage": 4,
-    "active_recent": 26,
-    "maintainer_actions_recent": 121,
-    "committer_actions_recent": 272,
-    "triage_actions_recent": 6,
-    "actions_recent": 399,
-    "last_active": "2026-12-12 01:40:08+00:00"
+    "active_recent": 23,
+    "maintainer_actions_recent": 57,
+    "committer_actions_recent": 126,
+    "triage_actions_recent": 1,
+    "actions_recent": 184,
+    "last_active": "2026-12-16 16:55:19+00:00"
    },
    {
     "repo": "hiero-mirror-node",
@@ -620,23 +620,11 @@
     "committers": 11,
     "triage": 0,
     "active_recent": 9,
-    "maintainer_actions_recent": 121,
-    "committer_actions_recent": 113,
+    "maintainer_actions_recent": 66,
+    "committer_actions_recent": 38,
     "triage_actions_recent": 0,
-    "actions_recent": 234,
-    "last_active": "2026-12-11 23:19:37+00:00"
-   },
-   {
-    "repo": "hiero-block-node",
-    "maintainers": 4,
-    "committers": 11,
-    "triage": 2,
-    "active_recent": 6,
-    "maintainer_actions_recent": 42,
-    "committer_actions_recent": 46,
-    "triage_actions_recent": 5,
-    "actions_recent": 93,
-    "last_active": "2026-12-11 01:43:08+00:00"
+    "actions_recent": 104,
+    "last_active": "2026-12-16 16:03:56+00:00"
    },
    {
     "repo": "hiero-sdk-js",
@@ -644,10 +632,10 @@
     "committers": 2,
     "triage": 14,
     "active_recent": 3,
-    "maintainer_actions_recent": 51,
+    "maintainer_actions_recent": 39,
     "committer_actions_recent": 0,
     "triage_actions_recent": 30,
-    "actions_recent": 81,
+    "actions_recent": 69,
     "last_active": "2026-12-11 15:29:49+00:00"
    },
    {
@@ -656,23 +644,11 @@
     "committers": 1,
     "triage": 0,
     "active_recent": 3,
-    "maintainer_actions_recent": 68,
+    "maintainer_actions_recent": 43,
     "committer_actions_recent": 1,
     "triage_actions_recent": 0,
-    "actions_recent": 69,
+    "actions_recent": 44,
     "last_active": "2026-12-11 22:38:29+00:00"
-   },
-   {
-    "repo": "solo",
-    "maintainers": 4,
-    "committers": 8,
-    "triage": 1,
-    "active_recent": 4,
-    "maintainer_actions_recent": 20,
-    "committer_actions_recent": 44,
-    "triage_actions_recent": 0,
-    "actions_recent": 64,
-    "last_active": "2026-12-11 12:35:24+00:00"
    },
    {
     "repo": "hiero-json-rpc-relay",
@@ -680,11 +656,11 @@
     "committers": 14,
     "triage": 2,
     "active_recent": 4,
-    "maintainer_actions_recent": 23,
-    "committer_actions_recent": 32,
+    "maintainer_actions_recent": 15,
+    "committer_actions_recent": 23,
     "triage_actions_recent": 0,
-    "actions_recent": 55,
-    "last_active": "2026-12-11 13:14:18+00:00"
+    "actions_recent": 38,
+    "last_active": "2026-12-16 12:04:22+00:00"
    },
    {
     "repo": "hiero-sdk-tck",
@@ -692,47 +668,35 @@
     "committers": 5,
     "triage": 8,
     "active_recent": 2,
-    "maintainer_actions_recent": 43,
+    "maintainer_actions_recent": 31,
     "committer_actions_recent": 0,
     "triage_actions_recent": 0,
-    "actions_recent": 43,
+    "actions_recent": 31,
     "last_active": "2026-12-11 14:37:00+00:00"
    },
    {
-    "repo": "hiero-gradle-conventions",
+    "repo": "solo",
     "maintainers": 4,
-    "committers": 0,
-    "triage": 0,
-    "active_recent": 2,
-    "maintainer_actions_recent": 27,
-    "committer_actions_recent": 0,
-    "triage_actions_recent": 0,
-    "actions_recent": 27,
-    "last_active": "2026-12-08 07:03:30+00:00"
-   },
-   {
-    "repo": "hiero-sdk-python",
-    "maintainers": 5,
-    "committers": 6,
-    "triage": 13,
+    "committers": 8,
+    "triage": 1,
     "active_recent": 3,
-    "maintainer_actions_recent": 25,
-    "committer_actions_recent": 0,
+    "maintainer_actions_recent": 4,
+    "committer_actions_recent": 20,
     "triage_actions_recent": 0,
-    "actions_recent": 25,
-    "last_active": "2026-12-11 21:37:07+00:00"
+    "actions_recent": 24,
+    "last_active": "2026-12-16 13:11:49+00:00"
    },
    {
-    "repo": "hiero-enterprise-java",
-    "maintainers": 3,
-    "committers": 2,
-    "triage": 12,
-    "active_recent": 2,
-    "maintainer_actions_recent": 20,
-    "committer_actions_recent": 0,
-    "triage_actions_recent": 0,
-    "actions_recent": 20,
-    "last_active": "2026-12-11 15:07:29+00:00"
+    "repo": "hiero-block-node",
+    "maintainers": 4,
+    "committers": 11,
+    "triage": 2,
+    "active_recent": 4,
+    "maintainer_actions_recent": 15,
+    "committer_actions_recent": 4,
+    "triage_actions_recent": 4,
+    "actions_recent": 23,
+    "last_active": "2026-12-16 16:38:57+00:00"
    },
    {
     "repo": "hiero-website",
@@ -740,71 +704,35 @@
     "committers": 1,
     "triage": 5,
     "active_recent": 2,
-    "maintainer_actions_recent": 19,
+    "maintainer_actions_recent": 16,
     "committer_actions_recent": 0,
     "triage_actions_recent": 0,
-    "actions_recent": 19,
+    "actions_recent": 16,
     "last_active": "2026-12-11 22:02:30+00:00"
    },
    {
-    "repo": "hiero-cryptography",
-    "maintainers": 4,
-    "committers": 5,
-    "triage": 0,
+    "repo": "hiero-enterprise-java",
+    "maintainers": 3,
+    "committers": 2,
+    "triage": 12,
     "active_recent": 2,
-    "maintainer_actions_recent": 19,
+    "maintainer_actions_recent": 15,
     "committer_actions_recent": 0,
     "triage_actions_recent": 0,
-    "actions_recent": 19,
-    "last_active": "2026-12-09 23:28:51+00:00"
+    "actions_recent": 15,
+    "last_active": "2026-12-11 15:07:29+00:00"
    },
    {
-    "repo": "governance",
-    "maintainers": 25,
-    "committers": 52,
-    "triage": 0,
-    "active_recent": 5,
-    "maintainer_actions_recent": 10,
-    "committer_actions_recent": 2,
-    "triage_actions_recent": 0,
-    "actions_recent": 12,
-    "last_active": "2026-12-10 10:03:17+00:00"
-   },
-   {
-    "repo": "hiero-sdk-go",
+    "repo": "hiero-sdk-python",
     "maintainers": 5,
-    "committers": 2,
-    "triage": 10,
+    "committers": 6,
+    "triage": 13,
     "active_recent": 2,
     "maintainer_actions_recent": 9,
-    "committer_actions_recent": 1,
-    "triage_actions_recent": 0,
-    "actions_recent": 10,
-    "last_active": "2026-12-10 10:43:22+00:00"
-   },
-   {
-    "repo": "hiero-sdk-java",
-    "maintainers": 4,
-    "committers": 5,
-    "triage": 11,
-    "active_recent": 4,
-    "maintainer_actions_recent": 4,
-    "committer_actions_recent": 3,
-    "triage_actions_recent": 0,
-    "actions_recent": 7,
-    "last_active": "2026-12-10 15:42:21+00:00"
-   },
-   {
-    "repo": "heka-identity-platform",
-    "maintainers": 4,
-    "committers": 3,
-    "triage": 0,
-    "active_recent": 1,
-    "maintainer_actions_recent": 6,
     "committer_actions_recent": 0,
     "triage_actions_recent": 0,
-    "actions_recent": 6,
-    "last_active": "2026-12-08 08:17:54+00:00"
+    "actions_recent": 9,
+    "last_active": "2026-12-12 10:08:56+00:00"
    },
    {
     "repo": "hiero-solo-action",
@@ -819,28 +747,100 @@
     "last_active": "2026-12-11 23:33:41+00:00"
    },
    {
-    "repo": "hiero-improvement-proposals",
+    "repo": "hiero-cryptography",
     "maintainers": 4,
-    "committers": 77,
+    "committers": 5,
     "triage": 0,
-    "active_recent": 2,
+    "active_recent": 1,
+    "maintainer_actions_recent": 3,
+    "committer_actions_recent": 0,
+    "triage_actions_recent": 0,
+    "actions_recent": 3,
+    "last_active": "2026-12-09 23:28:51+00:00"
+   },
+   {
+    "repo": "governance",
+    "maintainers": 25,
+    "committers": 52,
+    "triage": 0,
+    "active_recent": 4,
     "maintainer_actions_recent": 1,
     "committer_actions_recent": 1,
     "triage_actions_recent": 0,
     "actions_recent": 2,
-    "last_active": "2026-12-09 18:16:00+00:00"
+    "last_active": "2026-12-10 10:03:17+00:00"
    },
    {
-    "repo": "solo-docs",
-    "maintainers": 7,
-    "committers": 3,
-    "triage": 0,
+    "repo": "hiero-sdk-go",
+    "maintainers": 5,
+    "committers": 2,
+    "triage": 10,
+    "active_recent": 2,
+    "maintainer_actions_recent": 0,
+    "committer_actions_recent": 1,
+    "triage_actions_recent": 0,
+    "actions_recent": 1,
+    "last_active": "2026-12-10 10:43:22+00:00"
+   },
+   {
+    "repo": "hiero-sdk-java",
+    "maintainers": 4,
+    "committers": 5,
+    "triage": 11,
     "active_recent": 1,
     "maintainer_actions_recent": 0,
     "committer_actions_recent": 1,
     "triage_actions_recent": 0,
     "actions_recent": 1,
-    "last_active": "2026-12-09 09:59:15+00:00"
+    "last_active": "2026-12-10 15:42:21+00:00"
+   },
+   {
+    "repo": "hiero-did-sdk-js",
+    "maintainers": 9,
+    "committers": 2,
+    "triage": 0,
+    "active_recent": 0,
+    "maintainer_actions_recent": 0,
+    "committer_actions_recent": 0,
+    "triage_actions_recent": 0,
+    "actions_recent": 0,
+    "last_active": "2026-06-04 23:58:38+00:00"
+   },
+   {
+    "repo": "hiero-agentic-support",
+    "maintainers": 1,
+    "committers": 2,
+    "triage": 0,
+    "active_recent": 0,
+    "maintainer_actions_recent": 0,
+    "committer_actions_recent": 0,
+    "triage_actions_recent": 0,
+    "actions_recent": 0,
+    "last_active": "2026-11-17 13:24:25+00:00"
+   },
+   {
+    "repo": "awesome-contributions",
+    "maintainers": 7,
+    "committers": 0,
+    "triage": 0,
+    "active_recent": 0,
+    "maintainer_actions_recent": 0,
+    "committer_actions_recent": 0,
+    "triage_actions_recent": 0,
+    "actions_recent": 0,
+    "last_active": "2026-08-14 19:39:38+00:00"
+   },
+   {
+    "repo": "heka-identity-platform",
+    "maintainers": 4,
+    "committers": 3,
+    "triage": 0,
+    "active_recent": 0,
+    "maintainer_actions_recent": 0,
+    "committer_actions_recent": 0,
+    "triage_actions_recent": 0,
+    "actions_recent": 0,
+    "last_active": "2026-12-08 08:17:54+00:00"
    },
    {
     "repo": "hiero",
@@ -855,16 +855,16 @@
     "last_active": "2026-12-01 15:35:16+00:00"
    },
    {
-    "repo": "hiero-did-sdk-js",
-    "maintainers": 9,
-    "committers": 2,
+    "repo": ".github",
+    "maintainers": 16,
+    "committers": 0,
     "triage": 0,
     "active_recent": 0,
     "maintainer_actions_recent": 0,
     "committer_actions_recent": 0,
     "triage_actions_recent": 0,
     "actions_recent": 0,
-    "last_active": "2026-06-04 23:58:38+00:00"
+    "last_active": "2026-11-17 22:34:51+00:00"
    },
    {
     "repo": "hiero-contracts",
@@ -903,20 +903,20 @@
     "last_active": "2026-11-29 11:07:51+00:00"
    },
    {
-    "repo": "hiero-agentic-support",
-    "maintainers": 1,
-    "committers": 2,
+    "repo": "hiero-improvement-proposals",
+    "maintainers": 4,
+    "committers": 77,
     "triage": 0,
-    "active_recent": 0,
+    "active_recent": 2,
     "maintainer_actions_recent": 0,
     "committer_actions_recent": 0,
     "triage_actions_recent": 0,
     "actions_recent": 0,
-    "last_active": "2026-11-17 13:24:25+00:00"
+    "last_active": "2026-12-09 18:16:00+00:00"
    },
    {
-    "repo": ".github",
-    "maintainers": 16,
+    "repo": "hiero-hederium",
+    "maintainers": 2,
     "committers": 0,
     "triage": 0,
     "active_recent": 0,
@@ -924,11 +924,11 @@
     "committer_actions_recent": 0,
     "triage_actions_recent": 0,
     "actions_recent": 0,
-    "last_active": "2026-11-17 22:34:51+00:00"
+    "last_active": "2026-12-02 15:52:46+00:00"
    },
    {
-    "repo": "awesome-contributions",
-    "maintainers": 7,
+    "repo": "hiero-gradle-conventions",
+    "maintainers": 4,
     "committers": 0,
     "triage": 0,
     "active_recent": 0,
@@ -936,19 +936,19 @@
     "committer_actions_recent": 0,
     "triage_actions_recent": 0,
     "actions_recent": 0,
-    "last_active": "2026-08-14 19:39:38+00:00"
+    "last_active": "2026-12-08 07:03:30+00:00"
    },
    {
-    "repo": "hiero-docs",
-    "maintainers": 3,
-    "committers": 0,
-    "triage": 0,
+    "repo": "hiero-ethereum-execution-spec-tests",
+    "maintainers": 12,
+    "committers": 13,
+    "triage": 1,
     "active_recent": 0,
     "maintainer_actions_recent": 0,
     "committer_actions_recent": 0,
     "triage_actions_recent": 0,
     "actions_recent": 0,
-    "last_active": "2026-11-26 18:44:37+00:00"
+    "last_active": "2026-11-27 08:33:39+00:00"
    },
    {
     "repo": "hiero-local-node",
@@ -975,6 +975,18 @@
     "last_active": "2026-10-20 22:18:47+00:00"
    },
    {
+    "repo": "hiero-docs",
+    "maintainers": 3,
+    "committers": 0,
+    "triage": 0,
+    "active_recent": 0,
+    "maintainer_actions_recent": 0,
+    "committer_actions_recent": 0,
+    "triage_actions_recent": 0,
+    "actions_recent": 0,
+    "last_active": "2026-11-26 18:44:37+00:00"
+   },
+   {
     "repo": "hiero-did-sdk-python",
     "maintainers": 9,
     "committers": 2,
@@ -987,28 +999,16 @@
     "last_active": "2026-12-03 23:46:57+00:00"
    },
    {
-    "repo": "hiero-hederium",
-    "maintainers": 2,
-    "committers": 0,
-    "triage": 0,
+    "repo": "hiero-sdk-rust",
+    "maintainers": 4,
+    "committers": 2,
+    "triage": 12,
     "active_recent": 0,
     "maintainer_actions_recent": 0,
     "committer_actions_recent": 0,
     "triage_actions_recent": 0,
     "actions_recent": 0,
-    "last_active": "2026-12-02 15:52:46+00:00"
-   },
-   {
-    "repo": "hiero-ethereum-execution-spec-tests",
-    "maintainers": 12,
-    "committers": 13,
-    "triage": 1,
-    "active_recent": 0,
-    "maintainer_actions_recent": 0,
-    "committer_actions_recent": 0,
-    "triage_actions_recent": 0,
-    "actions_recent": 0,
-    "last_active": "2026-11-27 08:33:39+00:00"
+    "last_active": "2026-10-20 22:19:03+00:00"
    },
    {
     "repo": "homebrew-tools",
@@ -1023,16 +1023,16 @@
     "last_active": "2026-09-30 06:42:32+00:00"
    },
    {
-    "repo": "hiero-sdk-rust",
-    "maintainers": 4,
-    "committers": 2,
-    "triage": 12,
+    "repo": "identity-collaboration-hub",
+    "maintainers": 8,
+    "committers": 1,
+    "triage": 0,
     "active_recent": 0,
     "maintainer_actions_recent": 0,
     "committer_actions_recent": 0,
     "triage_actions_recent": 0,
     "actions_recent": 0,
-    "last_active": "2026-10-20 22:19:03+00:00"
+    "last_active": "2026-06-23 12:43:16+00:00"
    },
    {
     "repo": "hiero-sdk-swift",
@@ -1059,16 +1059,16 @@
     "last_active": null
    },
    {
-    "repo": "identity-collaboration-hub",
-    "maintainers": 8,
-    "committers": 1,
-    "triage": 0,
+    "repo": "sdk-collaboration-hub",
+    "maintainers": 3,
+    "committers": 5,
+    "triage": 6,
     "active_recent": 0,
     "maintainer_actions_recent": 0,
     "committer_actions_recent": 0,
     "triage_actions_recent": 0,
     "actions_recent": 0,
-    "last_active": "2026-06-23 12:43:16+00:00"
+    "last_active": "2026-10-26 11:39:42+00:00"
    },
    {
     "repo": "solo-build-actions",
@@ -1081,18 +1081,6 @@
     "triage_actions_recent": 0,
     "actions_recent": 0,
     "last_active": null
-   },
-   {
-    "repo": "sdk-collaboration-hub",
-    "maintainers": 3,
-    "committers": 5,
-    "triage": 6,
-    "active_recent": 0,
-    "maintainer_actions_recent": 0,
-    "committer_actions_recent": 0,
-    "triage_actions_recent": 0,
-    "actions_recent": 0,
-    "last_active": "2026-10-26 11:39:42+00:00"
    },
    {
     "repo": "solo-charts",
@@ -1117,6 +1105,18 @@
     "triage_actions_recent": 0,
     "actions_recent": 0,
     "last_active": "2026-12-03 14:31:23+00:00"
+   },
+   {
+    "repo": "solo-docs",
+    "maintainers": 7,
+    "committers": 3,
+    "triage": 0,
+    "active_recent": 1,
+    "maintainer_actions_recent": 0,
+    "committer_actions_recent": 0,
+    "triage_actions_recent": 0,
+    "actions_recent": 0,
+    "last_active": "2026-12-09 09:59:15+00:00"
    },
    {
     "repo": "tsc",
@@ -1149,12 +1149,12 @@
     "maintainers": 16,
     "committers": 59,
     "triage": 4,
-    "active_recent": 38,
-    "maintainer_actions_recent": 738,
-    "committer_actions_recent": 1264,
-    "triage_actions_recent": 49,
-    "actions_recent": 2051,
-    "last_active": "2026-12-12 01:40:08+00:00"
+    "active_recent": 39,
+    "maintainer_actions_recent": 598,
+    "committer_actions_recent": 1029,
+    "triage_actions_recent": 42,
+    "actions_recent": 1669,
+    "last_active": "2026-12-16 16:55:19+00:00"
    },
    {
     "repo": "hiero-mirror-node",
@@ -1162,11 +1162,11 @@
     "committers": 11,
     "triage": 0,
     "active_recent": 9,
-    "maintainer_actions_recent": 557,
-    "committer_actions_recent": 561,
+    "maintainer_actions_recent": 476,
+    "committer_actions_recent": 484,
     "triage_actions_recent": 0,
-    "actions_recent": 1118,
-    "last_active": "2026-12-11 23:19:37+00:00"
+    "actions_recent": 960,
+    "last_active": "2026-12-16 16:03:56+00:00"
    },
    {
     "repo": "hiero-block-node",
@@ -1174,23 +1174,23 @@
     "committers": 11,
     "triage": 2,
     "active_recent": 9,
-    "maintainer_actions_recent": 354,
-    "committer_actions_recent": 292,
+    "maintainer_actions_recent": 236,
+    "committer_actions_recent": 217,
     "triage_actions_recent": 25,
-    "actions_recent": 671,
-    "last_active": "2026-12-11 01:43:08+00:00"
+    "actions_recent": 478,
+    "last_active": "2026-12-16 16:38:57+00:00"
    },
    {
     "repo": "solo",
     "maintainers": 4,
     "committers": 8,
     "triage": 1,
-    "active_recent": 6,
-    "maintainer_actions_recent": 180,
-    "committer_actions_recent": 158,
+    "active_recent": 5,
+    "maintainer_actions_recent": 145,
+    "committer_actions_recent": 137,
     "triage_actions_recent": 0,
-    "actions_recent": 338,
-    "last_active": "2026-12-11 12:35:24+00:00"
+    "actions_recent": 282,
+    "last_active": "2026-12-16 13:11:49+00:00"
    },
    {
     "repo": "hiero-json-rpc-relay",
@@ -1198,11 +1198,11 @@
     "committers": 14,
     "triage": 2,
     "active_recent": 4,
-    "maintainer_actions_recent": 139,
-    "committer_actions_recent": 153,
+    "maintainer_actions_recent": 126,
+    "committer_actions_recent": 144,
     "triage_actions_recent": 0,
-    "actions_recent": 292,
-    "last_active": "2026-12-11 13:14:18+00:00"
+    "actions_recent": 270,
+    "last_active": "2026-12-16 12:04:22+00:00"
    },
    {
     "repo": "hiero-sdk-js",
@@ -1210,10 +1210,10 @@
     "committers": 2,
     "triage": 14,
     "active_recent": 4,
-    "maintainer_actions_recent": 224,
+    "maintainer_actions_recent": 158,
     "committer_actions_recent": 0,
-    "triage_actions_recent": 42,
-    "actions_recent": 266,
+    "triage_actions_recent": 40,
+    "actions_recent": 198,
     "last_active": "2026-12-11 15:29:49+00:00"
    },
    {
@@ -1222,10 +1222,10 @@
     "committers": 1,
     "triage": 0,
     "active_recent": 3,
-    "maintainer_actions_recent": 208,
+    "maintainer_actions_recent": 180,
     "committer_actions_recent": 1,
     "triage_actions_recent": 0,
-    "actions_recent": 209,
+    "actions_recent": 181,
     "last_active": "2026-12-11 22:38:29+00:00"
    },
    {
@@ -1234,11 +1234,11 @@
     "committers": 6,
     "triage": 13,
     "active_recent": 6,
-    "maintainer_actions_recent": 186,
+    "maintainer_actions_recent": 121,
     "committer_actions_recent": 5,
     "triage_actions_recent": 0,
-    "actions_recent": 191,
-    "last_active": "2026-12-11 21:37:07+00:00"
+    "actions_recent": 126,
+    "last_active": "2026-12-12 10:08:56+00:00"
    },
    {
     "repo": "hiero-sdk-tck",
@@ -1246,35 +1246,11 @@
     "committers": 5,
     "triage": 8,
     "active_recent": 2,
-    "maintainer_actions_recent": 106,
+    "maintainer_actions_recent": 92,
     "committer_actions_recent": 0,
     "triage_actions_recent": 0,
-    "actions_recent": 106,
+    "actions_recent": 92,
     "last_active": "2026-12-11 14:37:00+00:00"
-   },
-   {
-    "repo": "hiero-website",
-    "maintainers": 4,
-    "committers": 1,
-    "triage": 5,
-    "active_recent": 3,
-    "maintainer_actions_recent": 86,
-    "committer_actions_recent": 0,
-    "triage_actions_recent": 0,
-    "actions_recent": 86,
-    "last_active": "2026-12-11 22:02:30+00:00"
-   },
-   {
-    "repo": "hiero-sdk-java",
-    "maintainers": 4,
-    "committers": 5,
-    "triage": 11,
-    "active_recent": 4,
-    "maintainer_actions_recent": 81,
-    "committer_actions_recent": 4,
-    "triage_actions_recent": 0,
-    "actions_recent": 85,
-    "last_active": "2026-12-10 15:42:21+00:00"
    },
    {
     "repo": "hiero-enterprise-java",
@@ -1282,11 +1258,23 @@
     "committers": 2,
     "triage": 12,
     "active_recent": 3,
-    "maintainer_actions_recent": 71,
-    "committer_actions_recent": 8,
+    "maintainer_actions_recent": 68,
+    "committer_actions_recent": 7,
     "triage_actions_recent": 0,
-    "actions_recent": 79,
+    "actions_recent": 75,
     "last_active": "2026-12-11 15:07:29+00:00"
+   },
+   {
+    "repo": "hiero-website",
+    "maintainers": 4,
+    "committers": 1,
+    "triage": 5,
+    "active_recent": 3,
+    "maintainer_actions_recent": 70,
+    "committer_actions_recent": 0,
+    "triage_actions_recent": 0,
+    "actions_recent": 70,
+    "last_active": "2026-12-11 22:02:30+00:00"
    },
    {
     "repo": "hiero-cryptography",
@@ -1294,23 +1282,11 @@
     "committers": 5,
     "triage": 0,
     "active_recent": 3,
-    "maintainer_actions_recent": 56,
+    "maintainer_actions_recent": 52,
     "committer_actions_recent": 0,
     "triage_actions_recent": 0,
-    "actions_recent": 56,
+    "actions_recent": 52,
     "last_active": "2026-12-09 23:28:51+00:00"
-   },
-   {
-    "repo": "hiero-sdk-go",
-    "maintainers": 5,
-    "committers": 2,
-    "triage": 10,
-    "active_recent": 4,
-    "maintainer_actions_recent": 46,
-    "committer_actions_recent": 1,
-    "triage_actions_recent": 2,
-    "actions_recent": 49,
-    "last_active": "2026-12-10 10:43:22+00:00"
    },
    {
     "repo": "heka-identity-platform",
@@ -1325,6 +1301,18 @@
     "last_active": "2026-12-08 08:17:54+00:00"
    },
    {
+    "repo": "hiero-sdk-java",
+    "maintainers": 4,
+    "committers": 5,
+    "triage": 11,
+    "active_recent": 4,
+    "maintainer_actions_recent": 43,
+    "committer_actions_recent": 4,
+    "triage_actions_recent": 0,
+    "actions_recent": 47,
+    "last_active": "2026-12-10 15:42:21+00:00"
+   },
+   {
     "repo": "hiero-gradle-conventions",
     "maintainers": 4,
     "committers": 0,
@@ -1335,6 +1323,18 @@
     "triage_actions_recent": 0,
     "actions_recent": 39,
     "last_active": "2026-12-08 07:03:30+00:00"
+   },
+   {
+    "repo": "hiero-sdk-go",
+    "maintainers": 5,
+    "committers": 2,
+    "triage": 10,
+    "active_recent": 3,
+    "maintainer_actions_recent": 33,
+    "committer_actions_recent": 1,
+    "triage_actions_recent": 2,
+    "actions_recent": 36,
+    "last_active": "2026-12-10 10:43:22+00:00"
    },
    {
     "repo": "solo-containers",
@@ -1354,10 +1354,10 @@
     "committers": 77,
     "triage": 0,
     "active_recent": 5,
-    "maintainer_actions_recent": 25,
-    "committer_actions_recent": 5,
+    "maintainer_actions_recent": 23,
+    "committer_actions_recent": 4,
     "triage_actions_recent": 0,
-    "actions_recent": 30,
+    "actions_recent": 27,
     "last_active": "2026-12-09 18:16:00+00:00"
    },
    {
@@ -1366,10 +1366,10 @@
     "committers": 3,
     "triage": 0,
     "active_recent": 4,
-    "maintainer_actions_recent": 21,
+    "maintainer_actions_recent": 19,
     "committer_actions_recent": 1,
     "triage_actions_recent": 0,
-    "actions_recent": 22,
+    "actions_recent": 20,
     "last_active": "2026-12-09 09:59:15+00:00"
    },
    {
@@ -1402,23 +1402,11 @@
     "committers": 3,
     "triage": 0,
     "active_recent": 2,
-    "maintainer_actions_recent": 11,
+    "maintainer_actions_recent": 9,
     "committer_actions_recent": 0,
     "triage_actions_recent": 0,
-    "actions_recent": 11,
+    "actions_recent": 9,
     "last_active": "2026-12-01 09:03:51+00:00"
-   },
-   {
-    "repo": "hiero-docs",
-    "maintainers": 3,
-    "committers": 0,
-    "triage": 0,
-    "active_recent": 1,
-    "maintainer_actions_recent": 10,
-    "committer_actions_recent": 0,
-    "triage_actions_recent": 0,
-    "actions_recent": 10,
-    "last_active": "2026-11-26 18:44:37+00:00"
    },
    {
     "repo": "hiero-hederium",
@@ -1426,11 +1414,23 @@
     "committers": 0,
     "triage": 0,
     "active_recent": 1,
-    "maintainer_actions_recent": 9,
+    "maintainer_actions_recent": 8,
     "committer_actions_recent": 0,
     "triage_actions_recent": 0,
-    "actions_recent": 9,
+    "actions_recent": 8,
     "last_active": "2026-12-02 15:52:46+00:00"
+   },
+   {
+    "repo": "hiero-docs",
+    "maintainers": 3,
+    "committers": 0,
+    "triage": 0,
+    "active_recent": 1,
+    "maintainer_actions_recent": 8,
+    "committer_actions_recent": 0,
+    "triage_actions_recent": 0,
+    "actions_recent": 8,
+    "last_active": "2026-11-26 18:44:37+00:00"
    },
    {
     "repo": "hiero-ethereum-execution-spec-tests",
@@ -1692,11 +1692,11 @@
     "committers": 59,
     "triage": 4,
     "active_recent": 62,
-    "maintainer_actions_recent": 7906,
-    "committer_actions_recent": 14471,
+    "maintainer_actions_recent": 7822,
+    "committer_actions_recent": 14369,
     "triage_actions_recent": 326,
-    "actions_recent": 22703,
-    "last_active": "2026-12-12 01:40:08+00:00"
+    "actions_recent": 22517,
+    "last_active": "2026-12-16 16:55:19+00:00"
    },
    {
     "repo": "hiero-block-node",
@@ -1704,11 +1704,11 @@
     "committers": 11,
     "triage": 2,
     "active_recent": 14,
-    "maintainer_actions_recent": 6450,
-    "committer_actions_recent": 4512,
-    "triage_actions_recent": 356,
-    "actions_recent": 11318,
-    "last_active": "2026-12-11 01:43:08+00:00"
+    "maintainer_actions_recent": 6427,
+    "committer_actions_recent": 4491,
+    "triage_actions_recent": 358,
+    "actions_recent": 11276,
+    "last_active": "2026-12-16 16:38:57+00:00"
    },
    {
     "repo": "hiero-mirror-node",
@@ -1716,11 +1716,11 @@
     "committers": 11,
     "triage": 0,
     "active_recent": 12,
-    "maintainer_actions_recent": 5516,
-    "committer_actions_recent": 3974,
+    "maintainer_actions_recent": 5471,
+    "committer_actions_recent": 3888,
     "triage_actions_recent": 0,
-    "actions_recent": 9490,
-    "last_active": "2026-12-11 23:19:37+00:00"
+    "actions_recent": 9359,
+    "last_active": "2026-12-16 16:03:56+00:00"
    },
    {
     "repo": "hiero-sdk-python",
@@ -1728,11 +1728,11 @@
     "committers": 6,
     "triage": 13,
     "active_recent": 18,
-    "maintainer_actions_recent": 6163,
-    "committer_actions_recent": 594,
-    "triage_actions_recent": 224,
-    "actions_recent": 6981,
-    "last_active": "2026-12-11 21:37:07+00:00"
+    "maintainer_actions_recent": 5960,
+    "committer_actions_recent": 577,
+    "triage_actions_recent": 217,
+    "actions_recent": 6754,
+    "last_active": "2026-12-12 10:08:56+00:00"
    },
    {
     "repo": "solo",
@@ -1740,11 +1740,11 @@
     "committers": 8,
     "triage": 1,
     "active_recent": 12,
-    "maintainer_actions_recent": 4534,
-    "committer_actions_recent": 1497,
+    "maintainer_actions_recent": 4518,
+    "committer_actions_recent": 1487,
     "triage_actions_recent": 79,
-    "actions_recent": 6110,
-    "last_active": "2026-12-11 12:35:24+00:00"
+    "actions_recent": 6084,
+    "last_active": "2026-12-16 13:11:49+00:00"
    },
    {
     "repo": "hiero-json-rpc-relay",
@@ -1752,11 +1752,11 @@
     "committers": 14,
     "triage": 2,
     "active_recent": 14,
-    "maintainer_actions_recent": 2552,
-    "committer_actions_recent": 1851,
+    "maintainer_actions_recent": 2512,
+    "committer_actions_recent": 1857,
     "triage_actions_recent": 0,
-    "actions_recent": 4403,
-    "last_active": "2026-12-11 13:14:18+00:00"
+    "actions_recent": 4369,
+    "last_active": "2026-12-16 12:04:22+00:00"
    },
    {
     "repo": "hiero-sdk-js",
@@ -1764,10 +1764,10 @@
     "committers": 2,
     "triage": 14,
     "active_recent": 16,
-    "maintainer_actions_recent": 2222,
-    "committer_actions_recent": 46,
-    "triage_actions_recent": 340,
-    "actions_recent": 2608,
+    "maintainer_actions_recent": 2217,
+    "committer_actions_recent": 43,
+    "triage_actions_recent": 338,
+    "actions_recent": 2598,
     "last_active": "2026-12-11 15:29:49+00:00"
    },
    {
@@ -1776,10 +1776,10 @@
     "committers": 2,
     "triage": 0,
     "active_recent": 7,
-    "maintainer_actions_recent": 1101,
-    "committer_actions_recent": 1231,
+    "maintainer_actions_recent": 1080,
+    "committer_actions_recent": 1199,
     "triage_actions_recent": 0,
-    "actions_recent": 2332,
+    "actions_recent": 2279,
     "last_active": "2026-11-29 11:07:51+00:00"
    },
    {
@@ -1788,10 +1788,10 @@
     "committers": 0,
     "triage": 15,
     "active_recent": 13,
-    "maintainer_actions_recent": 2002,
+    "maintainer_actions_recent": 1998,
     "committer_actions_recent": 0,
     "triage_actions_recent": 165,
-    "actions_recent": 2167,
+    "actions_recent": 2163,
     "last_active": "2026-10-20 22:18:47+00:00"
    },
    {
@@ -1849,9 +1849,9 @@
     "triage": 11,
     "active_recent": 14,
     "maintainer_actions_recent": 850,
-    "committer_actions_recent": 79,
-    "triage_actions_recent": 57,
-    "actions_recent": 986,
+    "committer_actions_recent": 77,
+    "triage_actions_recent": 55,
+    "actions_recent": 982,
     "last_active": "2026-12-10 15:42:21+00:00"
    },
    {
@@ -1860,10 +1860,10 @@
     "committers": 52,
     "triage": 0,
     "active_recent": 46,
-    "maintainer_actions_recent": 797,
-    "committer_actions_recent": 158,
+    "maintainer_actions_recent": 758,
+    "committer_actions_recent": 153,
     "triage_actions_recent": 0,
-    "actions_recent": 955,
+    "actions_recent": 911,
     "last_active": "2026-12-10 10:03:17+00:00"
    },
    {
@@ -1884,10 +1884,10 @@
     "committers": 77,
     "triage": 0,
     "active_recent": 21,
-    "maintainer_actions_recent": 431,
+    "maintainer_actions_recent": 422,
     "committer_actions_recent": 273,
     "triage_actions_recent": 0,
-    "actions_recent": 704,
+    "actions_recent": 695,
     "last_active": "2026-12-09 18:16:00+00:00"
    },
    {
@@ -1897,9 +1897,9 @@
     "triage": 8,
     "active_recent": 12,
     "maintainer_actions_recent": 483,
-    "committer_actions_recent": 119,
+    "committer_actions_recent": 117,
     "triage_actions_recent": 37,
-    "actions_recent": 639,
+    "actions_recent": 637,
     "last_active": "2026-12-11 14:37:00+00:00"
    },
    {
@@ -1907,11 +1907,11 @@
     "maintainers": 5,
     "committers": 2,
     "triage": 10,
-    "active_recent": 15,
-    "maintainer_actions_recent": 567,
+    "active_recent": 14,
+    "maintainer_actions_recent": 560,
     "committer_actions_recent": 43,
     "triage_actions_recent": 28,
-    "actions_recent": 638,
+    "actions_recent": 631,
     "last_active": "2026-12-10 10:43:22+00:00"
    },
    {
@@ -1932,10 +1932,10 @@
     "committers": 5,
     "triage": 6,
     "active_recent": 11,
-    "maintainer_actions_recent": 308,
+    "maintainer_actions_recent": 305,
     "committer_actions_recent": 94,
     "triage_actions_recent": 42,
-    "actions_recent": 444,
+    "actions_recent": 441,
     "last_active": "2026-10-26 11:39:42+00:00"
    },
    {
@@ -1992,10 +1992,10 @@
     "committers": 2,
     "triage": 0,
     "active_recent": 6,
-    "maintainer_actions_recent": 161,
+    "maintainer_actions_recent": 159,
     "committer_actions_recent": 6,
     "triage_actions_recent": 0,
-    "actions_recent": 167,
+    "actions_recent": 165,
     "last_active": "2026-09-30 06:42:32+00:00"
    },
    {
@@ -2004,10 +2004,10 @@
     "committers": 2,
     "triage": 0,
     "active_recent": 4,
-    "maintainer_actions_recent": 107,
+    "maintainer_actions_recent": 106,
     "committer_actions_recent": 0,
     "triage_actions_recent": 0,
-    "actions_recent": 107,
+    "actions_recent": 106,
     "last_active": "2026-11-18 15:08:19+00:00"
    },
    {
@@ -2016,10 +2016,10 @@
     "committers": 0,
     "triage": 0,
     "active_recent": 3,
-    "maintainer_actions_recent": 106,
+    "maintainer_actions_recent": 105,
     "committer_actions_recent": 0,
     "triage_actions_recent": 0,
-    "actions_recent": 106,
+    "actions_recent": 105,
     "last_active": "2026-12-11 23:33:41+00:00"
    },
    {
@@ -2059,18 +2059,6 @@
     "last_active": "2026-12-03 14:31:23+00:00"
    },
    {
-    "repo": "hiero-did-sdk-js",
-    "maintainers": 9,
-    "committers": 2,
-    "triage": 0,
-    "active_recent": 4,
-    "maintainer_actions_recent": 38,
-    "committer_actions_recent": 11,
-    "triage_actions_recent": 0,
-    "actions_recent": 49,
-    "last_active": "2026-06-04 23:58:38+00:00"
-   },
-   {
     "repo": ".github",
     "maintainers": 16,
     "committers": 0,
@@ -2081,6 +2069,18 @@
     "triage_actions_recent": 0,
     "actions_recent": 44,
     "last_active": "2026-11-17 22:34:51+00:00"
+   },
+   {
+    "repo": "hiero-did-sdk-js",
+    "maintainers": 9,
+    "committers": 2,
+    "triage": 0,
+    "active_recent": 3,
+    "maintainer_actions_recent": 31,
+    "committer_actions_recent": 11,
+    "triage_actions_recent": 0,
+    "actions_recent": 42,
+    "last_active": "2026-06-04 23:58:38+00:00"
    },
    {
     "repo": "hiero-did-sdk-python",
@@ -2100,10 +2100,10 @@
     "committers": 0,
     "triage": 0,
     "active_recent": 6,
-    "maintainer_actions_recent": 35,
+    "maintainer_actions_recent": 32,
     "committer_actions_recent": 0,
     "triage_actions_recent": 0,
-    "actions_recent": 35,
+    "actions_recent": 32,
     "last_active": "2026-10-20 15:54:59+00:00"
    },
    {
@@ -2148,10 +2148,10 @@
     "committers": 1,
     "triage": 0,
     "active_recent": 3,
-    "maintainer_actions_recent": 27,
+    "maintainer_actions_recent": 24,
     "committer_actions_recent": 0,
     "triage_actions_recent": 0,
-    "actions_recent": 27,
+    "actions_recent": 24,
     "last_active": "2026-06-23 12:43:16+00:00"
    },
    {
