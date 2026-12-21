@@ -2,7 +2,6 @@
  "id": "hip-unknown",
  "title": "Unknown HIP numbers (review)",
  "description": "References to numbers absent from the spec inventory \u2014 typically HIP numbers assigned to in-flight proposals whose spec file has not merged yet, legacy pre-migration numbers, or the occasional false positive. Kept for review instead of being counted.",
- "group": "Evidence",
  "source": "hip_unknown_references.csv",
  "columns": [
   {
@@ -64,7 +63,8 @@
   }
  ],
  "row_count": 5,
- "generated_at": "2026-12-16T19:29:52.992474+00:00",
+ "generated_at": "2026-12-21T18:46:23.432321+00:00",
  "stale": false,
+ "group": "Evidence",
  "macro": "HIPs"
 }

@@ -2,7 +2,6 @@
  "id": "teamdiversity",
  "title": "Team organisation concentration",
  "description": "Per governance team: how many members resolve to an employer, how many distinct employers they span, the largest employer and its share, and the concentration (HHI, 10000 = one employer). 'single employer' = one employer holds every resolved seat \u2014 a capture / bus-factor risk, most serious for admin, release, security, and maintainer teams; teams with more unmapped than resolved members are never flagged. 'unknown' is how many members aren't in the affiliations map (mostly non-maintainers), so read a flag on a mostly-unknown team with caution. Most concentrated first.",
- "group": "Organisation diversity",
  "source": "team_affiliation_diversity.csv",
  "columns": [
   {
@@ -74,14 +73,14 @@
   {
    "team": "lf-staff",
    "members": 9,
-   "resolved": 8,
+   "resolved": 9,
    "distinct_orgs": 1,
    "top_org": "Linux Foundation",
    "top_org_pct": 100,
    "hhi": 10000,
-   "unknown": 1,
+   "unknown": 0,
    "single_employer": true,
-   "organisations": "Linux Foundation 8"
+   "organisations": "Linux Foundation 9"
   },
   {
    "team": "hiero-consensus-node-devops-codeowners",
@@ -456,6 +455,18 @@
    "organisations": "Hashgraph 6, Independent 1"
   },
   {
+   "team": "hiero-cli-committers",
+   "members": 7,
+   "resolved": 7,
+   "distinct_orgs": 2,
+   "top_org": "BlockyDevs",
+   "top_org_pct": 86,
+   "hhi": 7551,
+   "unknown": 0,
+   "single_employer": false,
+   "organisations": "BlockyDevs 6, Hashgraph 1"
+  },
+  {
    "team": "hiero-consensus-node-foundation-codeowners",
    "members": 7,
    "resolved": 7,
@@ -466,18 +477,6 @@
    "unknown": 0,
    "single_employer": false,
    "organisations": "Hashgraph 6, LimeChain 1"
-  },
-  {
-   "team": "hiero-cli-committers",
-   "members": 7,
-   "resolved": 6,
-   "distinct_orgs": 2,
-   "top_org": "BlockyDevs",
-   "top_org_pct": 83,
-   "hhi": 7222,
-   "unknown": 1,
-   "single_employer": false,
-   "organisations": "BlockyDevs 5, Hashgraph 1"
   },
   {
    "team": "hiero-cryptography-committers",
@@ -696,6 +695,18 @@
    "organisations": "Hashgraph 7, LimeChain 3"
   },
   {
+   "team": "hiero-cli-maintainers",
+   "members": 6,
+   "resolved": 6,
+   "distinct_orgs": 2,
+   "top_org": "BlockyDevs",
+   "top_org_pct": 67,
+   "hhi": 5556,
+   "unknown": 0,
+   "single_employer": false,
+   "organisations": "BlockyDevs 4, Hashgraph 2"
+  },
+  {
    "team": "hiero-did-sdk-committers",
    "members": 4,
    "resolved": 3,
@@ -838,18 +849,6 @@
    "unknown": 2,
    "single_employer": false,
    "organisations": "Hashgraph 7, LimeChain 1, DevLabs 1, Independent 1"
-  },
-  {
-   "team": "hiero-cli-maintainers",
-   "members": 6,
-   "resolved": 5,
-   "distinct_orgs": 2,
-   "top_org": "BlockyDevs",
-   "top_org_pct": 60,
-   "hhi": 5200,
-   "unknown": 1,
-   "single_employer": false,
-   "organisations": "BlockyDevs 3, Hashgraph 2"
   },
   {
    "team": "hiero-contracts-maintainers",
@@ -1417,7 +1416,8 @@
   }
  ],
  "row_count": 114,
- "generated_at": "2026-12-16T19:28:32.031087+00:00",
+ "generated_at": "2026-12-21T18:45:00.716944+00:00",
  "stale": false,
+ "group": "Organisation diversity",
  "macro": "Governance"
 }
