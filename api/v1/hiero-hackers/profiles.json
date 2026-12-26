@@ -46,24 +46,14 @@
  ],
  "rows": [
   {
-   "contributor": "iron-prog",
-   "prs_opened": 12,
-   "reviews_given": 21,
-   "merges_done": 0,
-   "issues_opened": 7,
-   "labels_applied": 7,
-   "repos_touched": 1,
-   "last_active": "2026-12-21 18:00:32+00:00"
-  },
-  {
    "contributor": "exploreriii",
    "prs_opened": 143,
    "reviews_given": 475,
    "merges_done": 392,
    "issues_opened": 339,
-   "labels_applied": 456,
+   "labels_applied": 470,
    "repos_touched": 16,
-   "last_active": "2026-12-21 13:55:57+00:00"
+   "last_active": "2026-12-26 10:35:49+00:00"
   },
   {
    "contributor": "phillip-nyinomujuni",
@@ -71,9 +61,19 @@
    "reviews_given": 13,
    "merges_done": 2,
    "issues_opened": 12,
-   "labels_applied": 20,
+   "labels_applied": 28,
    "repos_touched": 2,
-   "last_active": "2026-12-21 10:23:53+00:00"
+   "last_active": "2026-12-26 09:50:02+00:00"
+  },
+  {
+   "contributor": "iron-prog",
+   "prs_opened": 12,
+   "reviews_given": 21,
+   "merges_done": 0,
+   "issues_opened": 7,
+   "labels_applied": 11,
+   "repos_touched": 1,
+   "last_active": "2026-12-24 13:01:11+00:00"
   },
   {
    "contributor": "Jexsie",
@@ -577,45 +577,45 @@
   }
  ],
  "row_count": 53,
- "generated_at": "2026-12-21T18:47:10.084450+00:00",
+ "generated_at": "2026-12-26T15:38:43.843977+00:00",
  "stale": false,
  "periods": {
   "7d": [
-   {
-    "contributor": "iron-prog",
-    "prs_opened": 4,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 1,
-    "labels_applied": 1,
-    "repos_touched": 1,
-    "last_active": "2026-12-21 18:00:32+00:00"
-   },
    {
     "contributor": "exploreriii",
     "prs_opened": 0,
     "reviews_given": 26,
     "merges_done": 25,
     "issues_opened": 0,
-    "labels_applied": 0,
+    "labels_applied": 14,
     "repos_touched": 9,
-    "last_active": "2026-12-21 13:55:57+00:00"
+    "last_active": "2026-12-26 10:35:49+00:00"
    },
    {
     "contributor": "phillip-nyinomujuni",
-    "prs_opened": 2,
-    "reviews_given": 4,
-    "merges_done": 2,
+    "prs_opened": 1,
+    "reviews_given": 0,
+    "merges_done": 0,
     "issues_opened": 5,
-    "labels_applied": 14,
+    "labels_applied": 22,
     "repos_touched": 1,
-    "last_active": "2026-12-21 10:23:53+00:00"
+    "last_active": "2026-12-26 09:50:02+00:00"
+   },
+   {
+    "contributor": "iron-prog",
+    "prs_opened": 2,
+    "reviews_given": 0,
+    "merges_done": 0,
+    "issues_opened": 1,
+    "labels_applied": 5,
+    "repos_touched": 1,
+    "last_active": "2026-12-24 13:01:11+00:00"
    },
    {
     "contributor": "Jexsie",
     "prs_opened": 0,
-    "reviews_given": 3,
-    "merges_done": 3,
+    "reviews_given": 1,
+    "merges_done": 1,
     "issues_opened": 0,
     "labels_applied": 0,
     "repos_touched": 1,
@@ -630,38 +630,18 @@
     "labels_applied": 0,
     "repos_touched": 1,
     "last_active": "2026-12-20 09:35:28+00:00"
-   },
-   {
-    "contributor": "MonaaEid",
-    "prs_opened": 0,
-    "reviews_given": 2,
-    "merges_done": 2,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-12-14 21:38:20+00:00"
    }
   ],
   "30d": [
    {
-    "contributor": "iron-prog",
-    "prs_opened": 5,
-    "reviews_given": 6,
-    "merges_done": 0,
-    "issues_opened": 1,
-    "labels_applied": 1,
-    "repos_touched": 1,
-    "last_active": "2026-12-21 18:00:32+00:00"
-   },
-   {
     "contributor": "exploreriii",
     "prs_opened": 0,
-    "reviews_given": 27,
-    "merges_done": 26,
+    "reviews_given": 26,
+    "merges_done": 25,
     "issues_opened": 0,
-    "labels_applied": 0,
+    "labels_applied": 14,
     "repos_touched": 9,
-    "last_active": "2026-12-21 13:55:57+00:00"
+    "last_active": "2026-12-26 10:35:49+00:00"
    },
    {
     "contributor": "phillip-nyinomujuni",
@@ -669,17 +649,27 @@
     "reviews_given": 5,
     "merges_done": 2,
     "issues_opened": 8,
-    "labels_applied": 17,
+    "labels_applied": 25,
     "repos_touched": 1,
-    "last_active": "2026-12-21 10:23:53+00:00"
+    "last_active": "2026-12-26 09:50:02+00:00"
+   },
+   {
+    "contributor": "iron-prog",
+    "prs_opened": 5,
+    "reviews_given": 6,
+    "merges_done": 0,
+    "issues_opened": 1,
+    "labels_applied": 5,
+    "repos_touched": 1,
+    "last_active": "2026-12-24 13:01:11+00:00"
    },
    {
     "contributor": "Jexsie",
-    "prs_opened": 25,
-    "reviews_given": 24,
-    "merges_done": 51,
-    "issues_opened": 17,
-    "labels_applied": 57,
+    "prs_opened": 15,
+    "reviews_given": 22,
+    "merges_done": 35,
+    "issues_opened": 13,
+    "labels_applied": 43,
     "repos_touched": 1,
     "last_active": "2026-12-20 13:26:01+00:00"
    },
@@ -716,8 +706,8 @@
    {
     "contributor": "danielmarv",
     "prs_opened": 1,
-    "reviews_given": 43,
-    "merges_done": 38,
+    "reviews_given": 38,
+    "merges_done": 34,
     "issues_opened": 0,
     "labels_applied": 2,
     "repos_touched": 2,
@@ -752,38 +742,18 @@
     "labels_applied": 0,
     "repos_touched": 2,
     "last_active": "2026-11-30 18:51:35+00:00"
-   },
-   {
-    "contributor": "HousniAbdellatife",
-    "prs_opened": 1,
-    "reviews_given": 0,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "repos_touched": 1,
-    "last_active": "2026-11-25 11:23:42+00:00"
    }
   ],
   "365d": [
-   {
-    "contributor": "iron-prog",
-    "prs_opened": 12,
-    "reviews_given": 21,
-    "merges_done": 0,
-    "issues_opened": 7,
-    "labels_applied": 7,
-    "repos_touched": 1,
-    "last_active": "2026-12-21 18:00:32+00:00"
-   },
    {
     "contributor": "exploreriii",
     "prs_opened": 143,
     "reviews_given": 475,
     "merges_done": 392,
     "issues_opened": 339,
-    "labels_applied": 456,
+    "labels_applied": 470,
     "repos_touched": 16,
-    "last_active": "2026-12-21 13:55:57+00:00"
+    "last_active": "2026-12-26 10:35:49+00:00"
    },
    {
     "contributor": "phillip-nyinomujuni",
@@ -791,9 +761,19 @@
     "reviews_given": 13,
     "merges_done": 2,
     "issues_opened": 12,
-    "labels_applied": 20,
+    "labels_applied": 28,
     "repos_touched": 2,
-    "last_active": "2026-12-21 10:23:53+00:00"
+    "last_active": "2026-12-26 09:50:02+00:00"
+   },
+   {
+    "contributor": "iron-prog",
+    "prs_opened": 12,
+    "reviews_given": 21,
+    "merges_done": 0,
+    "issues_opened": 7,
+    "labels_applied": 11,
+    "repos_touched": 1,
+    "last_active": "2026-12-24 13:01:11+00:00"
    },
    {
     "contributor": "Jexsie",

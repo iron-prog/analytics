@@ -607,7 +607,7 @@
    "cells": [
     {
      "key": "hiero-ledger/hiero-consensus-node",
-     "merged": 11,
+     "merged": 12,
      "open": 0
     },
     {
@@ -13817,6 +13817,6 @@
  ],
  "evidence_section": "hip-evidence",
  "macro": "HIPs",
- "generated_at": "2026-12-21T18:46:23.434235+00:00",
+ "generated_at": "2026-12-26T15:38:22.382992+00:00",
  "stale": false
 }
