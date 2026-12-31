@@ -52,6 +52,13 @@
    "triage": 3
   },
   {
+   "repo": "homebrew-tools",
+   "maintainers": 5,
+   "active_maintainers": 0,
+   "committers": 2,
+   "triage": 0
+  },
+  {
    "repo": "awesome-contributions",
    "maintainers": 7,
    "active_maintainers": 0,
@@ -101,6 +108,13 @@
    "triage": 0
   },
   {
+   "repo": "hiero-sdk-cpp",
+   "maintainers": 3,
+   "active_maintainers": 1,
+   "committers": 0,
+   "triage": 15
+  },
+  {
    "repo": "tsc-eligibility-check",
    "maintainers": 3,
    "active_maintainers": 1,
@@ -143,8 +157,8 @@
    "triage": 0
   }
  ],
- "row_count": 16,
- "generated_at": "2026-12-26T15:36:57.175206+00:00",
+ "row_count": 18,
+ "generated_at": "2026-12-31T17:04:02.199859+00:00",
  "stale": false,
  "periods": {
   "7d": [
@@ -184,13 +198,6 @@
     "triage": 0
    },
    {
-    "repo": "hiero-enterprise-java",
-    "maintainers": 3,
-    "active_maintainers": 0,
-    "committers": 2,
-    "triage": 12
-   },
-   {
     "repo": "hiero-sdk-swift",
     "maintainers": 3,
     "active_maintainers": 0,
@@ -226,11 +233,18 @@
     "triage": 0
    },
    {
-    "repo": "hiero-sdk-tck",
+    "repo": "hiero-block-node",
+    "maintainers": 4,
+    "active_maintainers": 0,
+    "committers": 11,
+    "triage": 2
+   },
+   {
+    "repo": "hiero-sdk-java",
     "maintainers": 4,
     "active_maintainers": 0,
     "committers": 5,
-    "triage": 8
+    "triage": 11
    },
    {
     "repo": "solo-build-actions",
@@ -373,11 +387,11 @@
     "triage": 0
    },
    {
-    "repo": "hiero-improvement-proposals",
-    "maintainers": 4,
+    "repo": "hiero-enterprise-java",
+    "maintainers": 3,
     "active_maintainers": 1,
-    "committers": 77,
-    "triage": 0
+    "committers": 2,
+    "triage": 12
    },
    {
     "repo": "solo",
@@ -387,11 +401,18 @@
     "triage": 1
    },
    {
-    "repo": "hiero-sdk-java",
+    "repo": "hiero-cryptography",
     "maintainers": 4,
     "active_maintainers": 1,
     "committers": 5,
-    "triage": 11
+    "triage": 0
+   },
+   {
+    "repo": "hiero-sdk-tck",
+    "maintainers": 4,
+    "active_maintainers": 1,
+    "committers": 5,
+    "triage": 8
    },
    {
     "repo": "heka-identity-platform",
@@ -401,25 +422,18 @@
     "triage": 0
    },
    {
-    "repo": "hiero-website",
-    "maintainers": 4,
-    "active_maintainers": 1,
-    "committers": 1,
-    "triage": 5
-   },
-   {
-    "repo": "hiero-sdk-js",
-    "maintainers": 6,
-    "active_maintainers": 1,
-    "committers": 2,
-    "triage": 14
-   },
-   {
     "repo": "hiero-json-rpc-relay",
     "maintainers": 7,
     "active_maintainers": 1,
     "committers": 14,
     "triage": 2
+   },
+   {
+    "repo": "hiero-consensus-node",
+    "maintainers": 16,
+    "active_maintainers": 1,
+    "committers": 59,
+    "triage": 4
    }
   ],
   "30d": [
@@ -457,6 +471,13 @@
     "active_maintainers": 0,
     "committers": 1,
     "triage": 15
+   },
+   {
+    "repo": "hiero-docs",
+    "maintainers": 3,
+    "active_maintainers": 0,
+    "committers": 0,
+    "triage": 0
    },
    {
     "repo": "hiero-sdk-cpp",
@@ -543,17 +564,10 @@
     "triage": 0
    },
    {
-    "repo": "hiero-docs",
+    "repo": "hiero-solo-action",
     "maintainers": 3,
     "active_maintainers": 1,
     "committers": 0,
-    "triage": 0
-   },
-   {
-    "repo": "hiero-improvement-proposals",
-    "maintainers": 4,
-    "active_maintainers": 1,
-    "committers": 77,
     "triage": 0
    },
    {
@@ -590,6 +604,13 @@
     "active_maintainers": 1,
     "committers": 2,
     "triage": 10
+   },
+   {
+    "repo": "hiero-cli",
+    "maintainers": 6,
+    "active_maintainers": 1,
+    "committers": 2,
+    "triage": 0
    },
    {
     "repo": "hiero-did-sdk-python",

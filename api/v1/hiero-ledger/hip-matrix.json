@@ -794,12 +794,12 @@
     {
      "key": "hiero-ledger/hiero-sdk-java",
      "merged": 2,
-     "open": 0
+     "open": 1
     },
     {
      "key": "hiero-ledger/hiero-sdk-go",
      "merged": 2,
-     "open": 0
+     "open": 1
     },
     {
      "key": "hiero-ledger/hiero-sdk-js",
@@ -2029,7 +2029,7 @@
    "key": 1485,
    "label": "HIP-1485",
    "sublabel": "EVM Debug APIs",
-   "status": "Last Call",
+   "status": "Approved",
    "cells": [
     {
      "key": "hiero-ledger/hiero-consensus-node",
@@ -13807,7 +13807,6 @@
   "Active",
   "Approved",
   "Accepted",
-  "Last Call",
   "Review",
   "Deferred",
   "Stagnant",
@@ -13817,6 +13816,6 @@
  ],
  "evidence_section": "hip-evidence",
  "macro": "HIPs",
- "generated_at": "2026-12-26T15:38:22.382992+00:00",
+ "generated_at": "2026-12-31T17:05:29.327237+00:00",
  "stale": false
 }
