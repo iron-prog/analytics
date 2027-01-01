@@ -1,7 +1,7 @@
 repo,distinct_hips_merged,matched_prs,total_prs
 hiero-ledger/hiero-consensus-node,40,237,5895
 hiero-ledger/hiero-mirror-node,38,203,4072
-hiero-ledger/hiero-sdk-js,15,41,1384
+hiero-ledger/hiero-sdk-js,15,41,1389
 hiero-ledger/hiero-sdk-go,15,26,544
 hiero-ledger/solo,14,14,2688
 hiero-ledger/hiero-json-rpc-relay,14,17,1555
@@ -14,7 +14,7 @@ hiero-ledger/hiero-sdk-rust,9,10,279
 hiero-ledger/hiero-sdk-tck,7,4,408
 hiero-ledger/hiero-block-node,5,13,1835
 hiero-ledger/hiero-sdk-python,5,5,1155
-hiero-ledger/hiero-website,4,4,483
+hiero-ledger/hiero-website,4,4,490
 hiero-ledger/hiero-contracts,4,4,126
 hiero-ledger/governance,3,4,568
 hiero-ledger/hiero-cli,2,2,566

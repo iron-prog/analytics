@@ -341,10 +341,10 @@
  "issues_url": "https://github.com/hiero-hackers/analytics/issues",
  "wip": true,
  "version": "v1",
- "generated_at": "2026-12-31T17:06:26.497406+00:00",
+ "generated_at": "2027-01-01T17:13:39.112132+00:00",
  "provenance": {
   "git_sha": "8fd9548",
-  "data_as_of": "2026-12-31T16:59:41.754682+00:00"
+  "data_as_of": "2026-12-31T17:01:04.338676+00:00"
  },
  "orgs": {
   "hiero-ledger": {
@@ -1093,7 +1093,7 @@
      "download": {
       "name": "hip_adoption_funnel.csv",
       "path": "hiero-ledger/hip_adoption_funnel.csv",
-      "generated_at": "2026-12-31T17:05:29.331267+00:00"
+      "generated_at": "2027-01-01T17:13:01.927726+00:00"
      }
     },
     {
@@ -1167,7 +1167,7 @@
      "download": {
       "name": "hip_repo_engagement.csv",
       "path": "hiero-ledger/hip_repo_engagement.csv",
-      "generated_at": "2026-12-31T17:05:29.327889+00:00"
+      "generated_at": "2027-01-01T17:13:01.923877+00:00"
      }
     },
     {
@@ -1899,7 +1899,7 @@
      },
      {
       "label": "active last month %",
-      "value": "28%",
+      "value": "26%",
       "note": "The share of all-time contributors who did something in the last 30 days \u2014 a staleness check on the contributor base, not a measure of output.",
       "methodology": [
        "Take the 30-day activity table, which lists exactly the contributors active in that window.",

@@ -1265,7 +1265,7 @@
   }
  ],
  "row_count": 111,
- "generated_at": "2026-12-31T17:04:08.245072+00:00",
+ "generated_at": "2027-01-01T17:11:40.481665+00:00",
  "stale": false,
  "periods": {
   "7d": [],
@@ -1313,17 +1313,6 @@
     "issues_opened": 0,
     "labels_applied": 0,
     "last_active": "2026-12-16 15:05:20+00:00"
-   },
-   {
-    "account": "stoqnkpL",
-    "repo": "hiero-ledger/hiero-consensus-node",
-    "repo_role": "committer",
-    "prs_opened": 0,
-    "reviews_given": 1,
-    "merges_done": 0,
-    "issues_opened": 0,
-    "labels_applied": 0,
-    "last_active": "2026-12-02 11:23:42+00:00"
    }
   ],
   "365d": [
